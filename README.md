@@ -13,7 +13,9 @@
 |---|---|
 | `index.html` | 한 장 소개 페이지 (모든 스타일·마크업 포함) |
 | `assets/profile-web.jpg` | 대표 프로필 사진 1600×2400 (다운로드용 원본) |
-| `assets/logo-square-512.png` | 정사각 로고 (파비콘·OG) |
+| `assets/logo-square-512.png` | 정사각 로고 (512×512 원본) |
+| `assets/logo-mark-256.png` | 파비콘용 로고 마크 |
+| `assets/apple-touch-icon.png` | iOS 홈 화면 아이콘 |
 | `assets/logo-wide-transparent.png` | 손글씨 로고 (투명 배경) |
 | `assets/og-1200x630.png` | 카카오톡·SNS 링크 미리보기 카드 |
 

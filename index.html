@@ -23,8 +23,8 @@
 <meta name="twitter:description" content="성경에 밑줄 긋듯, 말씀과 함께 걷는 시간. 비영리 성경교육단체 라인바이블.">
 <meta name="twitter:image" content="https://linebible.github.io/assets/og-1200x630.png">
 
-<link rel="icon" type="image/png" sizes="512x512" href="assets/logo-square-512.png">
-<link rel="apple-touch-icon" href="assets/logo-square-512.png">
+<link rel="icon" type="image/png" sizes="256x256" href="assets/logo-mark-256.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,6 +38,7 @@
     --cream:#F6F1E4;
     --cream-deep:#EFE7D5;
     --gold:#C9A227;
+    --gold-ink:#8A6D0F;
     --gold-light:#E3CB74;
     --white:#FFFFFF;
     --ink:#22303C;
@@ -51,7 +52,7 @@
 
   *,*::before,*::after{box-sizing:border-box}
 
-  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:70px}
 
   body{
     margin:0;
@@ -62,6 +63,8 @@
     line-height:1.75;
     letter-spacing:-.01em;
     -webkit-font-smoothing:antialiased;
+    word-break:keep-all;
+    overflow-wrap:break-word;
   }
 
   img{max-width:100%;display:block}
@@ -122,12 +125,7 @@
     font-family:var(--serif);font-weight:700;
     color:var(--navy);font-size:16px;letter-spacing:-.01em;
   }
-  .brand img{width:34px;height:34px;border-radius:9px}
-  .brand span small{
-    display:block;font-family:var(--sans);font-weight:500;
-    font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;
-    color:var(--gold);line-height:1.6;
-  }
+  .brand span small{display:block;font-family:var(--sans);font-weight:500;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);line-height:1.6}
   .head-link{
     font-size:13.5px;font-weight:500;color:var(--navy);
     border:1px solid var(--line);
@@ -259,7 +257,7 @@
     border:1px solid rgba(27,58,92,.07);
   }
   .portrait-card img{
-    width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:50% 22%;
+    width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 16%;
   }
   .portrait-card::after{
     content:"";
@@ -379,7 +377,7 @@
     font-size:11.5px;
     font-weight:500;
     letter-spacing:.04em;
-    color:var(--gold);
+    color:var(--gold-ink);
     text-transform:uppercase;
   }
   .book-meta.muted{color:var(--ink-soft)}
@@ -434,7 +432,7 @@
     font-weight:700;
     letter-spacing:.16em;
     text-transform:uppercase;
-    color:var(--gold);
+    color:var(--gold-ink);
     margin-bottom:4px;
     transition:.25s ease;
   }
@@ -578,7 +576,6 @@
     color:rgba(255,255,255,.8);
     font-family:var(--serif);font-weight:700;font-size:14px;
   }
-  .foot-brand img{width:26px;height:26px;border-radius:7px;opacity:.95}
 
   /* ───────── 반응형 ───────── */
   @media (max-width:900px){
@@ -591,8 +588,7 @@
     .wrap{padding:0 20px}
     .hero{padding-top:118px}
     .site-head{padding:16px 0}
-    .brand{font-size:14px}
-    .brand img{width:30px;height:30px}
+    .brand{font-size:15px}
     .head-link{font-size:12px;padding:7px 14px}
     .pillars{gap:9px}
     .pillars li{padding:16px 10px;font-size:12.5px}
@@ -616,7 +612,6 @@
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="라인바이블 홈">
-      <img src="assets/logo-square-512.png" alt="라인바이블 로고" width="34" height="34">
       <span>라인바이블<small>Line Bible</small></span>
     </a>
     <a class="head-link" href="#contact">사경회 · 강의 문의</a>
@@ -947,10 +942,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <div class="foot-inner">
-      <div class="foot-brand">
-        <img src="assets/logo-square-512.png" alt="" width="26" height="26">
-        라인바이블 (Line Bible)
-      </div>
+      <div class="foot-brand">라인바이블 (Line Bible)</div>
       <div>
         비영리 성경교육단체 · 고유번호 216-82-76760 · 임의단체 승인 (2026. 12. 9.)<br>
         © 2026 Line Bible. 성경에 밑줄 긋듯, 말씀과 함께 걷는 시간.
