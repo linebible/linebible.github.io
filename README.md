@@ -1,0 +1,20 @@
+# 라인바이블 (Line Bible)
+
+성경에 밑줄 긋듯, 말씀과 함께 걷는 시간.
+
+비영리 성경교육단체 라인바이블의 공식 소개 페이지입니다.
+→ https://linebible.github.io/
+
+- 대표: 김강현 (광신대학교 교수 · 사경회 전문강사)
+- 고유번호: 216-82-76760 (임의단체 승인 2026. 12. 9.)
+- 사경회·강의 문의: biblelover@kakao.com
+
+| 경로 | 내용 |
+|---|---|
+| `index.html` | 한 장 소개 페이지 (모든 스타일·마크업 포함) |
+| `assets/profile-web.jpg` | 대표 프로필 사진 1600×2400 (다운로드용 원본) |
+| `assets/logo-square-512.png` | 정사각 로고 (파비콘·OG) |
+| `assets/logo-wide-transparent.png` | 손글씨 로고 (투명 배경) |
+| `assets/og-1200x630.png` | 카카오톡·SNS 링크 미리보기 카드 |
+
+GitHub Pages: `main` 브랜치 루트(`/`)에서 게시합니다.
