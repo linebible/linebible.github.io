@@ -472,6 +472,33 @@
   }
   .press-note strong{color:var(--navy);font-weight:500}
 
+  .press-sub{
+    margin:-6px 0 12px;
+    font-size:12px;
+    font-weight:400;
+    color:var(--ink-soft);
+    letter-spacing:.02em;
+  }
+  .press-sub-other{margin:30px 0 12px}
+  .press-more-wrap{display:flex;justify-content:center;margin:14px 0 0}
+  .press-more-btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:11px 24px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:var(--white);
+    color:var(--navy);
+    font-family:var(--sans);
+    font-size:13.5px;font-weight:500;letter-spacing:-.01em;
+    cursor:pointer;
+    transition:.25s ease;
+  }
+  .press-more-btn:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
+  .press-more-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .press-more-btn .press-more-arrow{display:inline-block;font-size:10px;line-height:1;transition:transform .25s ease}
+  .press-more-btn[aria-expanded="true"] .press-more-arrow{transform:rotate(180deg)}
+  .press-list li[hidden]{display:none}
+
   /* ───────── 채널 ───────── */
   .channels{background:var(--cream)}
   .channel-grid{
@@ -747,39 +774,261 @@
         <div class="press-group-head">
           <h3>국민일보</h3>
           <span class="rule"></span>
-          <span class="count">2026 <span aria-hidden="true">·</span> 4건</span>
+          <span class="count">2026 <span aria-hidden="true">·</span> 26건</span>
         </div>
-        <ul class="press-list">
+
+        <p class="press-sub">오늘의 QT 연재 <span aria-hidden="true">·</span> 2026년 9월 1일~30일</p>
+        <ul class="press-list" id="kmib-qt-list">
           <li>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260929502393" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 이렇게 끝난다고?</span>
+              </span>
+              <span class="press-date">2026. 09. 30.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260928501796" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 나부터 살자?</span>
+              </span>
+              <span class="press-date">2026. 09. 29.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260927501472" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 왜 이리 더딘가요?</span>
+              </span>
+              <span class="press-date">2026. 09. 28.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260923501672" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 때론 혼자만의 시간을</span>
+              </span>
+              <span class="press-date">2026. 09. 24.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
             <a class="press-card" href="https://www.kmib.co.kr/article/20260922501879" target="_blank" rel="noopener">
               <span class="press-body">
                 <span class="press-outlet">오늘의 QT · 연재</span>
                 <span class="press-title">[오늘의 QT] 지금 이 상황에?</span>
               </span>
+              <span class="press-date">2026. 09. 23.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260921502183" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 이걸 어쩌나</span>
+              </span>
               <span class="press-date">2026. 09. 22.</span>
               <span class="press-arrow" aria-hidden="true">↗</span>
             </a>
           </li>
-          <li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260920501930" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 따라만 한다고?</span>
+              </span>
+              <span class="press-date">2026. 09. 21.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260918500987" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 날마다 똑같은데요?</span>
+              </span>
+              <span class="press-date">2026. 09. 19.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260917502127" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 드디어 기회가 왔는데요?</span>
+              </span>
+              <span class="press-date">2026. 09. 18.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260916502499" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 이 정도는 견디라고?</span>
+              </span>
+              <span class="press-date">2026. 09. 17.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260915502562" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 겨우 몇 사람인가요?</span>
+              </span>
+              <span class="press-date">2026. 09. 16.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260914502096" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 몰아서 하시나요?</span>
+              </span>
+              <span class="press-date">2026. 09. 15.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260913501480" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 짧다고요?</span>
+              </span>
+              <span class="press-date">2026. 09. 14.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260912500011" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 할 만해야 하지요</span>
+              </span>
+              <span class="press-date">2026. 09. 12.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
             <a class="press-card" href="https://www.kmib.co.kr/article/20260910502156" target="_blank" rel="noopener">
               <span class="press-body">
                 <span class="press-outlet">오늘의 QT · 연재</span>
                 <span class="press-title">[오늘의 QT] 왜 자꾸 막히죠?</span>
               </span>
+              <span class="press-date">2026. 09. 11.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260909501963" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 팀이 깨졌나요</span>
+              </span>
               <span class="press-date">2026. 09. 10.</span>
               <span class="press-arrow" aria-hidden="true">↗</span>
             </a>
           </li>
-          <li>
-            <a class="press-card" href="https://n.news.naver.com/article/005/0001841388?sid=103" target="_blank" rel="noopener">
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260908502022" target="_blank" rel="noopener">
               <span class="press-body">
-                <span class="press-outlet">오늘의 설교</span>
-                <span class="press-title">나의 계획, 하나님의 인도</span>
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 회의가 지겹나요</span>
               </span>
-              <span class="press-date">2026. 04. 06.</span>
+              <span class="press-date">2026. 09. 09.</span>
               <span class="press-arrow" aria-hidden="true">↗</span>
             </a>
           </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260907502042" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 주어는 확인하셨나요</span>
+              </span>
+              <span class="press-date">2026. 09. 08.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260906501344" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 그 길로 다시 가라고요?</span>
+              </span>
+              <span class="press-date">2026. 09. 07.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260904500626" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 드디어 나를 알아보네?</span>
+              </span>
+              <span class="press-date">2026. 09. 05.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260903501874" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 그 말, 어디서 들으셨나요</span>
+              </span>
+              <span class="press-date">2026. 09. 04.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260902502241" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 말이 안 통하나요</span>
+              </span>
+              <span class="press-date">2026. 09. 03.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260901501889" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 그 사람만 없으면 좋을 것 같나요</span>
+              </span>
+              <span class="press-date">2026. 09. 02.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-more-item" hidden>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260831501822" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 QT · 연재</span>
+                <span class="press-title">[오늘의 QT] 하필 지금이요</span>
+              </span>
+              <span class="press-date">2026. 09. 01.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+        <div class="press-more-wrap">
+          <button type="button" class="press-more-btn" id="kmib-qt-more" aria-expanded="false" aria-controls="kmib-qt-list" data-total="24">
+            <span class="press-more-label">더보기 (총 24편)</span>
+            <span class="press-more-arrow" aria-hidden="true">▾</span>
+          </button>
+        </div>
+
+        <p class="press-sub press-sub-other">국민일보 다른 기사</p>
+        <ul class="press-list">
           <li>
             <a class="press-card" href="https://www.kmib.co.kr/article/20260511500002" target="_blank" rel="noopener">
               <span class="press-body">
@@ -787,6 +1036,16 @@
                 <span class="press-title">선교의 야성 회복하게 하소서</span>
               </span>
               <span class="press-date">2026. 05. 11.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-card" href="https://www.kmib.co.kr/article/20260406500144" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">오늘의 설교</span>
+                <span class="press-title">나의 계획, 하나님의 인도</span>
+              </span>
+              <span class="press-date">2026. 04. 06.</span>
               <span class="press-arrow" aria-hidden="true">↗</span>
             </a>
           </li>
@@ -864,7 +1123,7 @@
       </div>
 
       <p class="press-note">
-        <strong>국민일보 [오늘의 QT] 2026년 9~10월 연재</strong>를 비롯해,
+        <strong>국민일보 [오늘의 QT] 2026년 9월 연재(총 24편)</strong>를 비롯해,
         국민일보 [오늘의 설교]·[365 기도 ON], 주간기독신문 인터뷰,
         스페셜타임스 출간 보도로 사역과 저술이 소개되었습니다.
       </p>
@@ -952,5 +1211,27 @@
   </div>
 </footer>
 
+
+<script>
+(function(){
+  var btn=document.getElementById('kmib-qt-more');
+  var list=document.getElementById('kmib-qt-list');
+  if(!btn||!list){return;}
+  var items=list.querySelectorAll('.press-more-item');
+  var label=btn.querySelector('.press-more-label');
+  var total=btn.getAttribute('data-total')||String(items.length+3);
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  btn.addEventListener('click',function(){
+    var expanded=btn.getAttribute('aria-expanded')==='true';
+    for(var i=0;i<items.length;i++){
+      if(expanded){items[i].setAttribute('hidden','');}
+      else{items[i].removeAttribute('hidden');}
+    }
+    btn.setAttribute('aria-expanded',expanded?'false':'true');
+    if(label){label.textContent=expanded?'더보기 (총 '+total+'편)':'접기';}
+    if(expanded){btn.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});}
+  });
+})();
+</script>
 </body>
 </html>
