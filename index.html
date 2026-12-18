@@ -748,10 +748,39 @@
   .schedule-event strong{font-weight:700}
   .schedule-place{
     display:inline-block;
-    margin-left:6px;
+    margin-left:2px;
     font-size:13px;font-weight:300;color:var(--ink-soft);
     letter-spacing:0;
   }
+  .schedule-group + .schedule-group{margin-top:46px}
+  .schedule-group-head{
+    display:flex;align-items:center;gap:12px;
+    margin:0 0 16px;
+  }
+  .schedule-group-head h3{
+    font-family:var(--serif);
+    font-size:17px;font-weight:700;color:var(--navy);
+    margin:0;letter-spacing:-.01em;line-height:1.45;
+  }
+  .schedule-group-head h3 .range{
+    font-family:var(--sans);
+    font-size:12.5px;font-weight:400;color:var(--ink-soft);
+    letter-spacing:0;
+  }
+  .schedule-group-head .rule{flex:1;height:1px;background:var(--line)}
+  .schedule-group--past{
+    padding-top:38px;
+    border-top:1px solid var(--line);
+  }
+  .schedule-group--past .schedule-group-head h3{color:var(--navy-soft)}
+  .schedule-list--past .schedule-item{
+    background:rgba(255,255,255,.62);
+    border-left-color:rgba(27,58,92,.3);
+    box-shadow:none;
+  }
+  .schedule-list--past .schedule-date{color:var(--ink-soft)}
+  .schedule-list--past .schedule-event{color:var(--navy-soft)}
+  .schedule-list--past .schedule-event strong{color:var(--navy)}
   .schedule-actions{display:flex;justify-content:center;margin:30px 0 0}
   .schedule-btn{
     display:inline-flex;align-items:center;justify-content:center;gap:10px;
@@ -907,6 +936,11 @@
     .book-grid--series{grid-template-columns:1fr}
     .contact p{font-size:13.5px}
     .apply-btn{width:100%;justify-content:center;padding:16px 22px;font-size:15.5px}
+    .schedule-group + .schedule-group{margin-top:36px}
+    .schedule-group--past{padding-top:28px}
+    .schedule-group-head{gap:10px}
+    .schedule-group-head h3{font-size:15.5px}
+    .schedule-group-head h3 .range{font-size:11.5px}
     .schedule-item{padding:15px 16px}
     .schedule-date{font-size:13.5px}
     .schedule-event{font-size:14.5px}
@@ -1596,40 +1630,87 @@
       <h2 class="section-title" id="schedule-title">2026–2027 사역 일정</h2>
       <p class="section-lead">초청 가능 일정 확인 및 문의는 아래 신청서를 이용해 주세요.</p>
 
-      <ol class="schedule-list">
-        <li class="schedule-item">
-          <span class="schedule-date">2026. 12. 21.(월) ~ 12. 22.(화)</span>
-          <span class="schedule-event"><strong>광신대학교 직원 세미나</strong><span class="schedule-place">(고흥)</span></span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-date">2027. 1. 10.(주일) 14:00</span>
-          <span class="schedule-event"><strong>예산서지방회 사경회</strong></span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-date">2027. 1. 10.(주일) ~ 1. 13.(수)</span>
-          <span class="schedule-event"><strong>충주서지방 사경회</strong></span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-date">2027. 1. 19.(화) 20:00</span>
-          <span class="schedule-event"><strong>광주전도협회 신년교사강습회</strong><span class="schedule-place">(광주겨자씨교회)</span></span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-date">2027. 1. 28.(목) 17:30</span>
-          <span class="schedule-event"><strong>칠원중앙교회 목요찬양</strong><span class="schedule-place">(평택)</span></span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-date">2027. 1. 31.(주일) 20:00</span>
-          <span class="schedule-event"><strong>대전교회 제직헌신예배</strong></span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-date">2027. 2. 22.(월) ~ 2. 24.(수)</span>
-          <span class="schedule-event"><strong>손불면 연합집회</strong><span class="schedule-place">(대성교회)</span></span>
-        </li>
-        <li class="schedule-item">
-          <span class="schedule-date">2027. 3. 12.(금) ~ 3. 14.(주일)</span>
-          <span class="schedule-event"><strong>동관한인교회(중국) 집회</strong></span>
-        </li>
-      </ol>
+      <div class="schedule-group">
+        <div class="schedule-group-head">
+          <h3>예정된 사역 일정</h3>
+          <span class="rule" aria-hidden="true"></span>
+        </div>
+        <ol class="schedule-list">
+          <li class="schedule-item">
+            <span class="schedule-date">2026. 12. 21.(월) ~ 12. 22.(화)</span>
+            <span class="schedule-event"><strong>광신대학교 직원 세미나</strong> <span class="schedule-place">(고흥)</span></span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2027. 1. 10.(주일) 14:00</span>
+            <span class="schedule-event"><strong>기독교대한감리회 충청연회 예산서지방회 사경회</strong></span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2027. 1. 10.(주일) ~ 1. 13.(수)</span>
+            <span class="schedule-event"><strong>기독교대한감리회 충북연회 충주서지방회 사경회</strong></span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2027. 1. 19.(화) 20:00</span>
+            <span class="schedule-event"><strong>광주전도협회 신년교사강습회</strong> <span class="schedule-place">(광주겨자씨교회)</span></span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2027. 1. 28.(목) 17:30</span>
+            <span class="schedule-event"><strong>칠원중앙교회 목요찬양</strong> <span class="schedule-place">(평택 · 권영광 목사)</span></span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2027. 1. 31.(주일) 20:00</span>
+            <span class="schedule-event"><strong>대전교회 제직헌신예배</strong> <span class="schedule-place">(이은웅 목사)</span></span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2027. 2. 22.(월) ~ 2. 24.(수)</span>
+            <span class="schedule-event"><strong>함평군 손불면 연합집회</strong> <span class="schedule-place">(대성교회)</span></span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2027. 3. 12.(금) ~ 3. 14.(주일)</span>
+            <span class="schedule-event"><strong>[중국]</strong> <strong>동관한인교회 집회</strong> <span class="schedule-place">(정성수 목사)</span></span>
+          </li>
+        </ol>
+      </div>
+
+      <div class="schedule-group schedule-group--past">
+        <div class="schedule-group-head">
+          <h3>지난 사역 · 방송 기록 <span class="range">(2026. 10 ~ 11)</span></h3>
+          <span class="rule" aria-hidden="true"></span>
+        </div>
+        <ol class="schedule-list schedule-list--past">
+          <li class="schedule-item">
+            <span class="schedule-date">2026. 10. 9.(금) ~ 10. 27.(화)</span>
+            <span class="schedule-event"><strong>[독일]</strong> 더사랑교회 설교, 강의 <span class="schedule-place">(임용탁 목사)</span></span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2026. 11. 3.(화)</span>
+            <span class="schedule-event">충북CBS(청주) 「정오의 가스펠」 출연</span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2026. 11. 4.(수)</span>
+            <span class="schedule-event">포항극동방송 「뜰안의 책방」 전화 인터뷰</span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2026. 11. 9.(월) ~ 11. 11.(수)</span>
+            <span class="schedule-event">기독교대한감리회 서울남연회 영등포지방회 신약 사경회</span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2026. 11. 15.(주일) ~ 11. 18.(수)</span>
+            <span class="schedule-event">여수 목양교회 구약 사경회 <span class="schedule-place">(김경중 목사)</span></span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2026. 11. 22.(주일)</span>
+            <span class="schedule-event">황금종교회 설교 <span class="schedule-place">(최광 목사)</span></span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2026. 11. 25.(수)</span>
+            <span class="schedule-event">광주극동방송 「사랑의 뜰안」 전화 인터뷰</span>
+          </li>
+          <li class="schedule-item">
+            <span class="schedule-date">2026. 11. 29.(주일)</span>
+            <span class="schedule-event">광명 화평교회 설교 <span class="schedule-place">(김관영 목사)</span></span>
+          </li>
+        </ol>
+      </div>
 
       <div class="schedule-actions">
         <a class="schedule-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">
