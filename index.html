@@ -773,14 +773,41 @@
     border-top:1px solid var(--line);
   }
   .schedule-group--past .schedule-group-head h3{color:var(--navy-soft)}
-  .schedule-list--past .schedule-item{
+  .schedule-group[hidden]{display:none}
+  .schedule-item--past{
     background:rgba(255,255,255,.62);
     border-left-color:rgba(27,58,92,.3);
     box-shadow:none;
   }
-  .schedule-list--past .schedule-date{color:var(--ink-soft)}
-  .schedule-list--past .schedule-event{color:var(--navy-soft)}
-  .schedule-list--past .schedule-event strong{color:var(--navy)}
+  .schedule-item--past .schedule-date{color:var(--ink-soft)}
+  .schedule-item--past .schedule-event{color:var(--navy-soft)}
+  .schedule-item--past .schedule-event strong{color:var(--navy)}
+  .schedule-item--active{
+    background:linear-gradient(0deg,rgba(200,155,60,.08),rgba(200,155,60,.08)),var(--white);
+    border:1.5px solid var(--gold);
+    border-left:5px solid var(--gold);
+    box-shadow:0 16px 34px -24px rgba(138,109,15,.55);
+  }
+  .schedule-item--active .schedule-date{color:var(--gold-ink)}
+  .schedule-badge{
+    display:inline-flex;align-items:center;gap:5px;
+    margin-right:8px;padding:2px 10px 2px 8px;
+    border-radius:999px;
+    background:var(--gold);color:var(--navy-deep);
+    font-family:var(--sans);font-size:11.5px;font-weight:700;
+    letter-spacing:.02em;line-height:1.55;
+    vertical-align:middle;transform:translateY(-1.5px);
+    box-shadow:0 4px 10px -6px rgba(138,109,15,.75);
+  }
+  .schedule-badge::before{
+    content:"";width:6px;height:6px;border-radius:50%;
+    background:var(--navy-deep);
+    animation:schedulePulse 1.8s ease-in-out infinite;
+  }
+  @keyframes schedulePulse{
+    0%,100%{opacity:1;transform:scale(1)}
+    50%{opacity:.35;transform:scale(.8)}
+  }
   .schedule-actions{display:flex;justify-content:center;margin:30px 0 0}
   .schedule-btn{
     display:inline-flex;align-items:center;justify-content:center;gap:10px;
@@ -1635,36 +1662,36 @@
           <h3>예정된 사역 일정</h3>
           <span class="rule" aria-hidden="true"></span>
         </div>
-        <ol class="schedule-list">
-          <li class="schedule-item">
+        <ol class="schedule-list schedule-list--upcoming" id="schedule-upcoming">
+          <li class="schedule-item" data-start="2026-12-21" data-end="2026-12-22">
             <span class="schedule-date">2026. 12. 21.(월) ~ 12. 22.(화)</span>
             <span class="schedule-event"><strong>광신대학교 직원 세미나</strong> <span class="schedule-place">(고흥)</span></span>
           </li>
-          <li class="schedule-item">
+          <li class="schedule-item" data-start="2027-01-10" data-end="2027-01-10">
             <span class="schedule-date">2027. 1. 10.(주일) 14:00</span>
             <span class="schedule-event"><strong>기독교대한감리회 충청연회 예산서지방회 사경회</strong></span>
           </li>
-          <li class="schedule-item">
+          <li class="schedule-item" data-start="2027-01-10" data-end="2027-01-13">
             <span class="schedule-date">2027. 1. 10.(주일) ~ 1. 13.(수)</span>
             <span class="schedule-event"><strong>기독교대한감리회 충북연회 충주서지방회 사경회</strong></span>
           </li>
-          <li class="schedule-item">
+          <li class="schedule-item" data-start="2027-01-19" data-end="2027-01-19">
             <span class="schedule-date">2027. 1. 19.(화) 20:00</span>
             <span class="schedule-event"><strong>광주전도협회 신년교사강습회</strong> <span class="schedule-place">(광주겨자씨교회)</span></span>
           </li>
-          <li class="schedule-item">
+          <li class="schedule-item" data-start="2027-01-28" data-end="2027-01-28">
             <span class="schedule-date">2027. 1. 28.(목) 17:30</span>
             <span class="schedule-event"><strong>칠원중앙교회 목요찬양</strong> <span class="schedule-place">(평택 · 권영광 목사)</span></span>
           </li>
-          <li class="schedule-item">
+          <li class="schedule-item" data-start="2027-01-31" data-end="2027-01-31">
             <span class="schedule-date">2027. 1. 31.(주일) 20:00</span>
             <span class="schedule-event"><strong>대전교회 제직헌신예배</strong> <span class="schedule-place">(이은웅 목사)</span></span>
           </li>
-          <li class="schedule-item">
+          <li class="schedule-item" data-start="2027-02-22" data-end="2027-02-24">
             <span class="schedule-date">2027. 2. 22.(월) ~ 2. 24.(수)</span>
             <span class="schedule-event"><strong>함평군 손불면 연합집회</strong> <span class="schedule-place">(대성교회)</span></span>
           </li>
-          <li class="schedule-item">
+          <li class="schedule-item" data-start="2027-03-12" data-end="2027-03-14">
             <span class="schedule-date">2027. 3. 12.(금) ~ 3. 14.(주일)</span>
             <span class="schedule-event"><strong>[중국]</strong> <strong>동관한인교회 집회</strong> <span class="schedule-place">(정성수 목사)</span></span>
           </li>
@@ -1676,38 +1703,38 @@
           <h3>지난 사역 · 방송 기록 <span class="range">(2026. 10 ~ 11)</span></h3>
           <span class="rule" aria-hidden="true"></span>
         </div>
-        <ol class="schedule-list schedule-list--past">
-          <li class="schedule-item">
-            <span class="schedule-date">2026. 10. 9.(금) ~ 10. 27.(화)</span>
-            <span class="schedule-event"><strong>[독일]</strong> 더사랑교회 설교, 강의 <span class="schedule-place">(임용탁 목사)</span></span>
+        <ol class="schedule-list schedule-list--past" id="schedule-past">
+          <li class="schedule-item schedule-item--past" data-start="2026-11-29" data-end="2026-11-29">
+            <span class="schedule-date">2026. 11. 29.(주일)</span>
+            <span class="schedule-event">광명 화평교회 설교 <span class="schedule-place">(김관영 목사)</span></span>
           </li>
-          <li class="schedule-item">
-            <span class="schedule-date">2026. 11. 3.(화)</span>
-            <span class="schedule-event">충북CBS(청주) 「정오의 가스펠」 출연</span>
-          </li>
-          <li class="schedule-item">
-            <span class="schedule-date">2026. 11. 4.(수)</span>
-            <span class="schedule-event">포항극동방송 「뜰안의 책방」 전화 인터뷰</span>
-          </li>
-          <li class="schedule-item">
-            <span class="schedule-date">2026. 11. 9.(월) ~ 11. 11.(수)</span>
-            <span class="schedule-event">기독교대한감리회 서울남연회 영등포지방회 신약 사경회</span>
-          </li>
-          <li class="schedule-item">
-            <span class="schedule-date">2026. 11. 15.(주일) ~ 11. 18.(수)</span>
-            <span class="schedule-event">여수 목양교회 구약 사경회 <span class="schedule-place">(김경중 목사)</span></span>
-          </li>
-          <li class="schedule-item">
-            <span class="schedule-date">2026. 11. 22.(주일)</span>
-            <span class="schedule-event">황금종교회 설교 <span class="schedule-place">(최광 목사)</span></span>
-          </li>
-          <li class="schedule-item">
+          <li class="schedule-item schedule-item--past" data-start="2026-11-25" data-end="2026-11-25">
             <span class="schedule-date">2026. 11. 25.(수)</span>
             <span class="schedule-event">광주극동방송 「사랑의 뜰안」 전화 인터뷰</span>
           </li>
-          <li class="schedule-item">
-            <span class="schedule-date">2026. 11. 29.(주일)</span>
-            <span class="schedule-event">광명 화평교회 설교 <span class="schedule-place">(김관영 목사)</span></span>
+          <li class="schedule-item schedule-item--past" data-start="2026-11-22" data-end="2026-11-22">
+            <span class="schedule-date">2026. 11. 22.(주일)</span>
+            <span class="schedule-event">황금종교회 설교 <span class="schedule-place">(최광 목사)</span></span>
+          </li>
+          <li class="schedule-item schedule-item--past" data-start="2026-11-15" data-end="2026-11-18">
+            <span class="schedule-date">2026. 11. 15.(주일) ~ 11. 18.(수)</span>
+            <span class="schedule-event">여수 목양교회 구약 사경회 <span class="schedule-place">(김경중 목사)</span></span>
+          </li>
+          <li class="schedule-item schedule-item--past" data-start="2026-11-09" data-end="2026-11-11">
+            <span class="schedule-date">2026. 11. 9.(월) ~ 11. 11.(수)</span>
+            <span class="schedule-event">기독교대한감리회 서울남연회 영등포지방회 신약 사경회</span>
+          </li>
+          <li class="schedule-item schedule-item--past" data-start="2026-11-04" data-end="2026-11-04">
+            <span class="schedule-date">2026. 11. 4.(수)</span>
+            <span class="schedule-event">포항극동방송 「뜰안의 책방」 전화 인터뷰</span>
+          </li>
+          <li class="schedule-item schedule-item--past" data-start="2026-11-03" data-end="2026-11-03">
+            <span class="schedule-date">2026. 11. 3.(화)</span>
+            <span class="schedule-event">충북CBS(청주) 「정오의 가스펠」 출연</span>
+          </li>
+          <li class="schedule-item schedule-item--past" data-start="2026-10-09" data-end="2026-10-27">
+            <span class="schedule-date">2026. 10. 9.(금) ~ 10. 27.(화)</span>
+            <span class="schedule-event"><strong>[독일]</strong> 더사랑교회 설교, 강의 <span class="schedule-place">(임용탁 목사)</span></span>
           </li>
         </ol>
       </div>
@@ -1796,6 +1823,94 @@
     if(label){label.textContent=expanded?'더보기 (총 '+total+'편)':'접기';}
     if(expanded){btn.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});}
   });
+})();
+</script>
+
+<script>
+/* 사역 일정: 서울 날짜 기준으로 예정/지난 일정 자동 분류·정렬, 진행 중 표시 */
+(function(){
+  var section=document.getElementById('schedule');
+  if(!section){return;}
+  var upcomingList=document.getElementById('schedule-upcoming');
+  var pastList=document.getElementById('schedule-past');
+  if(!upcomingList||!pastList){return;}
+  var upcomingGroup=upcomingList.parentNode;
+  var pastGroup=pastList.parentNode;
+  var rangeEl=pastGroup.querySelector('.range');
+
+  function todaySeoul(){
+    /* 검증용: ?preview_date=YYYY-MM-DD 로 날짜를 미리 볼 수 있다 (기본 동작에는 영향 없음) */
+    var m=/[?&]preview_date=(\d{4}-\d{2}-\d{2})(?:&|$)/.exec(window.location.search);
+    if(m){return m[1];}
+    try{
+      return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+    }catch(e){
+      return new Date().toISOString().slice(0,10);
+    }
+  }
+
+  var today=todaySeoul();
+  var items=Array.prototype.slice.call(section.querySelectorAll('.schedule-item[data-start][data-end]'));
+  var upcoming=[];
+  var past=[];
+
+  items.forEach(function(item){
+    var start=item.getAttribute('data-start');
+    var end=item.getAttribute('data-end');
+    var badge=item.querySelector('.schedule-badge');
+    if(badge){badge.parentNode.removeChild(badge);}
+    item.classList.remove('schedule-item--active','schedule-item--past');
+    if(end>=today){upcoming.push(item);}else{past.push(item);}
+  });
+
+  function byStartAsc(a,b){
+    var x=a.getAttribute('data-start'),y=b.getAttribute('data-start');
+    if(x!==y){return x<y?-1:1;}
+    var xe=a.getAttribute('data-end'),ye=b.getAttribute('data-end');
+    if(xe!==ye){return xe<ye?-1:1;}
+    return 0;
+  }
+  upcoming.sort(byStartAsc);
+  past.sort(function(a,b){return -byStartAsc(a,b);});
+
+  upcoming.forEach(function(item){
+    upcomingList.appendChild(item);
+    var start=item.getAttribute('data-start');
+    var end=item.getAttribute('data-end');
+    if(start<=today&&today<=end){
+      item.classList.add('schedule-item--active');
+      var badge=document.createElement('span');
+      badge.className='schedule-badge';
+      badge.textContent='진행 중';
+      var eventEl=item.querySelector('.schedule-event');
+      if(eventEl){eventEl.insertBefore(badge,eventEl.firstChild);}
+      else{item.insertBefore(badge,item.firstChild);}
+    }
+  });
+  past.forEach(function(item){
+    item.classList.add('schedule-item--past');
+    pastList.appendChild(item);
+  });
+
+  upcomingGroup.hidden=upcoming.length===0;
+  pastGroup.hidden=past.length===0;
+
+  if(rangeEl&&past.length){
+    var firstStart=past[past.length-1].getAttribute('data-start');
+    var lastEnd=past[0].getAttribute('data-end');
+    for(var i=1;i<past.length;i++){
+      var e=past[i].getAttribute('data-end');
+      if(e>lastEnd){lastEnd=e;}
+    }
+    var a=firstStart.split('-');
+    var b=lastEnd.split('-');
+    var ay=parseInt(a[0],10),am=parseInt(a[1],10);
+    var by=parseInt(b[0],10),bm=parseInt(b[1],10);
+    var label;
+    if(ay===by&&am===bm){label='('+ay+'. '+am+')';}
+    else{label='('+ay+'. '+am+' ~ '+(ay===by?'':by+'. ')+bm+')';}
+    rangeEl.textContent=label;
+  }
 })();
 </script>
 </body>
