@@ -404,9 +404,24 @@
   .book-link.kakao{border-color:rgba(201,162,39,.55);color:var(--gold-ink)}
   .book-link.kakao:hover{background:var(--gold);border-color:var(--gold);color:var(--white)}
   .books-note{
-    margin:20px 0 0;
+    margin:16px 0 0;
     font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.7;
   }
+  .books-group + .books-group{margin-top:36px}
+  .books-group-head{
+    display:flex;align-items:center;gap:12px;
+    margin:0 0 16px;
+  }
+  .books-group-head h3{
+    font-family:var(--serif);
+    font-size:17px;
+    font-weight:700;
+    color:var(--navy);
+    margin:0;
+    letter-spacing:-.01em;
+    white-space:nowrap;
+  }
+  .books-group-head .rule{flex:1;height:1px;background:var(--line)}
 
   /* ───────── 언론 ───────── */
   .press{background:var(--white)}
@@ -651,6 +666,7 @@
     .press-date{display:none}
     .press-outlet{font-size:10px}
     .book{padding:18px}
+    .books-group-head h3{font-size:15.5px}
     .contact p{font-size:13.5px}
     .mail-btn{width:100%;justify-content:center;padding:15px 20px}
     .foot-inner{flex-direction:column;align-items:flex-start}
@@ -754,90 +770,126 @@
     <div class="wrap">
       <p class="kicker">Books &amp; Editorial</p>
       <h2 class="section-title">저서 및 편찬</h2>
-      <p class="section-lead">성경을 처음 만나는 사람과 오래 읽어 온 사람 모두를 위해 쓴 책들입니다. 책 이름 아래 버튼을 누르면 서점에서 바로 구매할 수 있습니다.</p>
+      <p class="section-lead">성경을 처음 만나는 사람과 오래 읽어 온 사람 모두를 위해 쓴 책들입니다. 출간된 책은 이름 아래 버튼으로 서점에서 바로 구매할 수 있습니다.</p>
 
-      <ul class="book-grid">
-        <li class="book">
-          <div class="book-info">
-            <span class="book-title">『그 책이 이루어 놓은 사실』</span>
-            <span class="book-meta">저서</span>
-          </div>
-          <div class="book-links">
-            <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000202408660" target="_blank" rel="noopener" aria-label="『그 책이 이루어 놓은 사실』 교보문고">교보문고<span class="arr" aria-hidden="true">↗</span></a>
-            <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=317488263" target="_blank" rel="noopener" aria-label="『그 책이 이루어 놓은 사실』 알라딘">알라딘<span class="arr" aria-hidden="true">↗</span></a>
-          </div>
-        </li>
-        <li class="book">
-          <div class="book-info">
-            <span class="book-title">『최소한의 성경』</span>
-            <span class="book-meta">저서</span>
-          </div>
-          <div class="book-links">
-            <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000220161368" target="_blank" rel="noopener" aria-label="『최소한의 성경』 교보문고">교보문고<span class="arr" aria-hidden="true">↗</span></a>
-            <a class="book-link" href="https://www.yes24.com/product/goods/191216199" target="_blank" rel="noopener" aria-label="『최소한의 성경』 예스24">예스24<span class="arr" aria-hidden="true">↗</span></a>
-            <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=394745723" target="_blank" rel="noopener" aria-label="『최소한의 성경』 알라딘">알라딘<span class="arr" aria-hidden="true">↗</span></a>
-          </div>
-        </li>
-        <li class="book">
-          <div class="book-info">
-            <span class="book-title">『걸어서 신약 속으로』</span>
-            <span class="book-meta">저서</span>
-          </div>
-          <div class="book-links">
-            <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000221162670" target="_blank" rel="noopener" aria-label="『걸어서 신약 속으로』 교보문고">교보문고<span class="arr" aria-hidden="true">↗</span></a>
-            <a class="book-link" href="https://www.yes24.com/product/goods/195955991" target="_blank" rel="noopener" aria-label="『걸어서 신약 속으로』 예스24">예스24<span class="arr" aria-hidden="true">↗</span></a>
-            <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=401411407" target="_blank" rel="noopener" aria-label="『걸어서 신약 속으로』 알라딘">알라딘<span class="arr" aria-hidden="true">↗</span></a>
-          </div>
-        </li>
-        <li class="book">
-          <div class="book-info">
-            <span class="book-title">『걸어서 구약 속으로』</span>
-            <span class="book-meta">2027년 2월 말 출간 예정</span>
-          </div>
-          <div class="book-links">
-            <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『걸어서 구약 속으로』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
-          </div>
-        </li>
-        <li class="book">
-          <div class="book-info">
-            <span class="book-title">『라인 따라 걷는 신약 지도』</span>
-            <span class="book-meta">출간 준비 중</span>
-            <p class="book-desc">예수님의 생애부터 사도행전·서신서·요한계시록까지 신약 27권의 동선과 현대 지명을 따라가는 성경 지도 워크북</p>
-          </div>
-        </li>
-        <li class="book">
-          <div class="book-info">
-            <span class="book-title en">Early Korean Protestant Colporteurs:<br>A Theological-Intellectual History</span>
-            <span class="book-meta">영문 저서</span>
-          </div>
-          <div class="book-links">
-            <a class="book-link" href="https://www.amazon.com/dp/1964871107" target="_blank" rel="noopener" aria-label="Early Korean Protestant Colporteurs Amazon">Amazon<span class="arr" aria-hidden="true">↗</span></a>
-          </div>
-        </li>
-        <li class="book">
-          <div class="book-info">
-            <span class="book-title">『어? 성경!』</span>
-            <span class="book-meta">성경책 · 책임편찬</span>
-          </div>
-          <div class="book-links">
-            <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000001983269" target="_blank" rel="noopener" aria-label="『어? 성경!』 교보문고">교보문고<span class="arr" aria-hidden="true">↗</span></a>
-            <a class="book-link" href="https://www.yes24.com/product/goods/106401246" target="_blank" rel="noopener" aria-label="『어? 성경!』 예스24">예스24<span class="arr" aria-hidden="true">↗</span></a>
-            <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=287379185" target="_blank" rel="noopener" aria-label="『어? 성경!』 알라딘">알라딘<span class="arr" aria-hidden="true">↗</span></a>
-          </div>
-        </li>
-        <li class="book">
-          <div class="book-info">
-            <span class="book-title">『다함께 1년 1독』 1~12권</span>
-            <span class="book-meta">책임편찬</span>
-          </div>
-          <div class="book-links">
-            <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000215112613" target="_blank" rel="noopener" aria-label="『다함께 1년 1독』 1권 교보문고">교보문고<span class="arr" aria-hidden="true">↗</span></a>
-            <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=355191793" target="_blank" rel="noopener" aria-label="『다함께 1년 1독』 1권 알라딘">알라딘<span class="arr" aria-hidden="true">↗</span></a>
-          </div>
-        </li>
-      </ul>
+      <div class="books-group">
+        <div class="books-group-head">
+          <h3>출간 도서</h3>
+          <span class="rule"></span>
+        </div>
+        <ul class="book-grid">
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">『그 책이 이루어 놓은 사실』</span>
+              <span class="book-meta">저서</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000202408660" target="_blank" rel="noopener" aria-label="『그 책이 이루어 놓은 사실』 교보문고">교보문고<span class="arr" aria-hidden="true">↗</span></a>
+              <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=317488263" target="_blank" rel="noopener" aria-label="『그 책이 이루어 놓은 사실』 알라딘">알라딘<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">『최소한의 성경』</span>
+              <span class="book-meta">저서</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000220161368" target="_blank" rel="noopener" aria-label="『최소한의 성경』 교보문고">교보문고<span class="arr" aria-hidden="true">↗</span></a>
+              <a class="book-link" href="https://www.yes24.com/product/goods/191216199" target="_blank" rel="noopener" aria-label="『최소한의 성경』 예스24">예스24<span class="arr" aria-hidden="true">↗</span></a>
+              <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=394745723" target="_blank" rel="noopener" aria-label="『최소한의 성경』 알라딘">알라딘<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">『걸어서 신약 속으로』</span>
+              <span class="book-meta">저서</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000221162670" target="_blank" rel="noopener" aria-label="『걸어서 신약 속으로』 교보문고">교보문고<span class="arr" aria-hidden="true">↗</span></a>
+              <a class="book-link" href="https://www.yes24.com/product/goods/195955991" target="_blank" rel="noopener" aria-label="『걸어서 신약 속으로』 예스24">예스24<span class="arr" aria-hidden="true">↗</span></a>
+              <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=401411407" target="_blank" rel="noopener" aria-label="『걸어서 신약 속으로』 알라딘">알라딘<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title en">Early Korean Protestant Colporteurs:<br>A Theological-Intellectual History</span>
+              <span class="book-meta">영문 저서</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link" href="https://www.amazon.com/dp/1964871107" target="_blank" rel="noopener" aria-label="Early Korean Protestant Colporteurs Amazon">Amazon<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">『어? 성경!』</span>
+              <span class="book-meta">성경책 · 책임편찬</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000001983269" target="_blank" rel="noopener" aria-label="『어? 성경!』 교보문고">교보문고<span class="arr" aria-hidden="true">↗</span></a>
+              <a class="book-link" href="https://www.yes24.com/product/goods/106401246" target="_blank" rel="noopener" aria-label="『어? 성경!』 예스24">예스24<span class="arr" aria-hidden="true">↗</span></a>
+              <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=287379185" target="_blank" rel="noopener" aria-label="『어? 성경!』 알라딘">알라딘<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">『다함께 1년 1독』 1~12권</span>
+              <span class="book-meta">책임편찬</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000215112613" target="_blank" rel="noopener" aria-label="『다함께 1년 1독』 1권 교보문고">교보문고<span class="arr" aria-hidden="true">↗</span></a>
+              <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=355191793" target="_blank" rel="noopener" aria-label="『다함께 1년 1독』 1권 알라딘">알라딘<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+        </ul>
 
-      <p class="books-note">『다함께 1년 1독』은 1권 페이지에서 1~12권을 모두 살펴볼 수 있습니다. 『어? 성경!』은 버건디·다크브라운 두 가지 판본이 있습니다.</p>
+        <p class="books-note">『다함께 1년 1독』은 1권 페이지에서 1~12권을 모두 살펴볼 수 있습니다. 『어? 성경!』은 버건디·다크브라운 두 가지 판본이 있습니다.</p>
+      </div>
+
+      <div class="books-group">
+        <div class="books-group-head">
+          <h3>출간 중 · 예정</h3>
+          <span class="rule"></span>
+        </div>
+        <ul class="book-grid">
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">『걸어서 구약 속으로』</span>
+              <span class="book-meta">2027년 2월 말 출간 예정</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『걸어서 구약 속으로』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">『라인 따라 걷는 신약 지도』</span>
+              <span class="book-meta">출간 준비 중</span>
+              <p class="book-desc">예수님의 생애부터 사도행전·서신서·요한계시록까지 신약 27권의 동선과 현대 지명을 따라가는 성경 지도 워크북</p>
+            </div>
+            <div class="book-links">
+              <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 신약 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">『라인 따라 걷는 구약 지도』</span>
+              <span class="book-meta">출간 준비 중</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">『라인 따라 걷는 중간사 지도』</span>
+              <span class="book-meta">출간 준비 중</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 중간사 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+        </ul>
+      </div>
     </div>
   </section>
 
