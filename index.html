@@ -136,6 +136,9 @@
     transition:.25s ease;
   }
   .head-link:hover{background:var(--navy);color:var(--white);border-color:var(--navy)}
+  .head-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+  .head-link--gold{border-color:rgba(201,162,39,.55);color:var(--gold-ink);background:rgba(253,247,226,.9)}
+  .head-link--gold:hover{background:var(--gold);border-color:var(--gold);color:var(--navy-deep)}
 
   /* ───────── 히어로 ───────── */
   .hero{
@@ -575,6 +578,100 @@
     transition:.28s ease;
   }
 
+  /* ───────── 사역 동역 · 정기 후원 ───────── */
+  .support{background:var(--white)}
+  .support-card{
+    padding:clamp(24px,4vw,40px);
+    background:linear-gradient(180deg,#FFFDF7,#F7F2E6);
+    border:1px solid rgba(27,58,92,.09);
+    border-top:3px solid var(--gold);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+  }
+  .support-receipt{
+    display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;
+    padding:15px 20px;
+    margin:0 0 26px;
+    background:linear-gradient(90deg,rgba(201,162,39,.18),rgba(201,162,39,.05));
+    border:1px solid rgba(201,162,39,.45);
+    border-radius:14px;
+  }
+  .support-receipt-tag{
+    display:inline-block;
+    padding:4px 12px;
+    border-radius:999px;
+    background:var(--navy);
+    color:var(--gold-light);
+    font-size:11.5px;font-weight:700;letter-spacing:.08em;
+    white-space:nowrap;
+  }
+  .support-receipt-text{
+    margin:0;
+    font-size:15px;font-weight:500;color:var(--navy);
+    line-height:1.6;letter-spacing:-.01em;
+  }
+  .support-receipt-text strong{font-weight:700;color:var(--gold-ink)}
+  .support-message{
+    margin:0 0 12px;
+    font-family:var(--serif);
+    font-size:clamp(17px,2.3vw,20px);
+    font-weight:700;
+    color:var(--navy);
+    line-height:1.7;
+    letter-spacing:-.01em;
+  }
+  .support-message strong{color:var(--gold-ink);font-weight:700}
+  .support-open{
+    margin:0 0 28px;
+    font-size:14.5px;font-weight:300;color:var(--ink-soft);line-height:1.8;
+  }
+  .support-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+  .support-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:11px;
+    padding:17px 36px;
+    border-radius:999px;
+    background:var(--gold);
+    color:var(--navy-deep);
+    font-size:16px;font-weight:700;
+    letter-spacing:.01em;
+    box-shadow:0 18px 36px -22px rgba(138,109,15,.65);
+    transition:.28s ease;
+  }
+  .support-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .support-btn .arr{font-size:15px;font-weight:400}
+  .support-note{
+    margin:14px 0 0;
+    font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.75;
+  }
+  .support-note strong{color:var(--navy);font-weight:500}
+  .support-account{
+    margin-top:28px;
+    padding:20px 22px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.1);
+    border-left:3px solid var(--navy-soft);
+    border-radius:12px;
+  }
+  .support-account-label{
+    display:block;
+    font-size:11.5px;font-weight:700;letter-spacing:.18em;
+    color:var(--ink-soft);
+    margin-bottom:6px;
+  }
+  .support-account-num{
+    margin:0;
+    font-size:16px;font-weight:500;color:var(--navy);
+    line-height:1.6;letter-spacing:.01em;
+  }
+  .support-account-num .num{font-weight:700}
+  .support-account-holder{font-size:13.5px;font-weight:300;color:var(--ink-soft)}
+  .support-account-caution{
+    margin:10px 0 0;
+    padding-top:10px;
+    border-top:1px dashed rgba(27,58,92,.16);
+    font-size:13px;font-weight:500;color:var(--gold-ink);line-height:1.7;
+  }
+
   /* ───────── 문의 ───────── */
   .contact{
     background:linear-gradient(165deg,var(--navy) 0%,var(--navy-deep) 100%);
@@ -687,6 +784,14 @@
     .press-date{display:none}
     .press-outlet{font-size:10px}
     .book{padding:18px}
+    .head-nav{gap:6px}
+    .head-link{font-size:11.5px;padding:7px 11px}
+    .support-card{padding:22px 18px}
+    .support-receipt{padding:13px 15px;margin-bottom:22px}
+    .support-receipt-text{font-size:13.5px}
+    .support-btn{width:100%;justify-content:center;padding:16px 22px;font-size:15px}
+    .support-account{padding:16px 16px}
+    .support-account-num{font-size:15px}
     .books-group-head h3{font-size:15.5px}
     .book-grid--series{grid-template-columns:1fr}
     .contact p{font-size:13.5px}
@@ -708,7 +813,10 @@
     <a class="brand" href="#top" aria-label="라인바이블 홈">
       <span>라인바이블<small>Line Bible</small></span>
     </a>
-    <a class="head-link" href="#contact">사경회 · 설교 초청</a>
+    <nav class="head-nav" aria-label="주요 메뉴">
+      <a class="head-link head-link--gold" href="#support">사역 후원</a>
+      <a class="head-link" href="#contact">사경회 · 설교 초청</a>
+    </nav>
   </div>
 </header>
 
@@ -1329,6 +1437,42 @@
           </a>
         </li>
       </ul>
+    </div>
+  </section>
+
+  <!-- ══════ 사역 동역 · 정기 후원 ══════ -->
+  <section class="support" id="support" aria-labelledby="support-title">
+    <div class="wrap">
+      <p class="kicker">Partnership</p>
+      <h2 class="section-title" id="support-title">사역 동역 · 정기 후원</h2>
+      <p class="section-lead">말씀으로 다음 세대와 선교 현장을 세우는 라인바이블 사역에 정기 후원으로 동역해 주세요.</p>
+
+      <div class="support-card">
+        <div class="support-receipt">
+          <span class="support-receipt-tag">기부금 영수증</span>
+          <p class="support-receipt-text"><strong>연말정산 세액공제 가능</strong> · 종교단체 기부금(41번) 영수증 발급</p>
+        </div>
+
+        <p class="support-message">
+          작은 정성이라도 꾸준히 이어 주실 때, 성경 사역으로 <strong>영혼 · 열방 · 다음 세대</strong>를 살리는 일에 큰 힘이 됩니다.
+        </p>
+        <p class="support-open">개인 성도님뿐 아니라 교회 · 기관 · 단체의 정기 후원 및 선교 동역도 환영합니다.</p>
+
+        <div class="support-actions">
+          <a class="support-btn" href="https://go.missionfund.org/linebible" target="_blank" rel="noopener">
+            미션펀드 정기 · 일시 후원하기 <span class="arr" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <p class="support-note">
+          미션펀드를 통한 후원은 <strong>‘미션펀드’ 이름으로 결제</strong>되며, <strong>연초 일괄 기부금 영수증</strong>이 발급됩니다.
+        </p>
+
+        <div class="support-account">
+          <span class="support-account-label">일반 계좌 안내</span>
+          <p class="support-account-num">NH농협 <span class="num">301-0394-2241-11</span> <span class="support-account-holder">(예금주: 라인바이블)</span></p>
+          <p class="support-account-caution">기부금 영수증 처리를 원하실 경우 반드시 위 미션펀드를 통해 후원해 주세요.</p>
+        </div>
+      </div>
     </div>
   </section>
 
