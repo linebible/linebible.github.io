@@ -407,6 +407,10 @@
     margin:16px 0 0;
     font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.7;
   }
+  .book-grid--series{grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media (min-width:1100px){
+    .book-grid--series{grid-template-columns:repeat(4,minmax(0,1fr))}
+  }
   .books-group + .books-group{margin-top:36px}
   .books-group-head{
     display:flex;align-items:center;gap:12px;
@@ -667,6 +671,7 @@
     .press-outlet{font-size:10px}
     .book{padding:18px}
     .books-group-head h3{font-size:15.5px}
+    .book-grid--series{grid-template-columns:1fr}
     .contact p{font-size:13.5px}
     .mail-btn{width:100%;justify-content:center;padding:15px 20px}
     .foot-inner{flex-direction:column;align-items:flex-start}
@@ -850,7 +855,7 @@
           <h3>출간 중 · 예정</h3>
           <span class="rule"></span>
         </div>
-        <ul class="book-grid">
+        <ul class="book-grid book-grid--series">
           <li class="book">
             <div class="book-info">
               <span class="book-title">『걸어서 구약 속으로』</span>
