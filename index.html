@@ -720,6 +720,52 @@
     font-size:13px;font-weight:500;color:var(--gold-ink);line-height:1.7;
   }
 
+  /* ───────── 사역 일정 ───────── */
+  .schedule{background:var(--cream)}
+  .schedule-list{
+    display:grid;gap:10px;
+    margin:0;padding:0;list-style:none;
+  }
+  .schedule-item{
+    display:grid;
+    grid-template-columns:minmax(0,280px) minmax(0,1fr);
+    align-items:center;gap:4px 24px;
+    padding:18px 24px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.08);
+    border-left:3px solid var(--gold);
+    border-radius:12px;
+    box-shadow:0 12px 28px -26px rgba(20,44,70,.5);
+  }
+  .schedule-date{
+    font-size:14.5px;font-weight:600;color:var(--navy);
+    letter-spacing:.01em;line-height:1.6;
+  }
+  .schedule-event{
+    font-size:15.5px;font-weight:500;color:var(--navy);
+    line-height:1.55;letter-spacing:-.01em;
+  }
+  .schedule-event strong{font-weight:700}
+  .schedule-place{
+    display:inline-block;
+    margin-left:6px;
+    font-size:13px;font-weight:300;color:var(--ink-soft);
+    letter-spacing:0;
+  }
+  .schedule-actions{display:flex;justify-content:center;margin:30px 0 0}
+  .schedule-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:16px 36px;
+    border-radius:999px;
+    background:var(--gold);
+    color:var(--navy-deep);
+    font-size:15.5px;font-weight:700;letter-spacing:.01em;
+    box-shadow:0 18px 36px -24px rgba(138,109,15,.65);
+    transition:.28s ease;
+  }
+  .schedule-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .schedule-btn .arr{font-size:14px;font-weight:400}
+
   /* ───────── 문의 ───────── */
   .contact{
     background:linear-gradient(165deg,var(--navy) 0%,var(--navy-deep) 100%);
@@ -776,6 +822,13 @@
   }
   .apply-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
   .apply-btn .arr{font-size:15px;font-weight:400}
+  .apply-btn--en{
+    background:transparent;
+    color:var(--white);
+    border:1.5px solid rgba(227,203,116,.7);
+    box-shadow:none;
+  }
+  .apply-btn--en:hover{background:rgba(227,203,116,.14);border-color:var(--gold-light);color:var(--white)}
   .contact-links{
     display:flex;flex-wrap:wrap;justify-content:center;gap:10px;
     margin-top:14px;
@@ -827,6 +880,7 @@
     .profile-grid{grid-template-columns:1fr;gap:32px}
     .portrait-card{max-width:360px;margin:0 auto}
     .photo-action{max-width:360px;margin:14px auto 0}
+    .schedule-item{grid-template-columns:1fr;gap:4px}
   }
   @media (max-width:560px){
     .wrap{padding:0 20px}
@@ -853,6 +907,10 @@
     .book-grid--series{grid-template-columns:1fr}
     .contact p{font-size:13.5px}
     .apply-btn{width:100%;justify-content:center;padding:16px 22px;font-size:15.5px}
+    .schedule-item{padding:15px 16px}
+    .schedule-date{font-size:13.5px}
+    .schedule-event{font-size:14.5px}
+    .schedule-btn{width:100%;padding:15px 22px;font-size:15px}
     .contact-links{flex-direction:column;align-items:center}
     .ghost-btn{justify-content:center;padding:11px 20px}
     .foot-inner{flex-direction:column;align-items:flex-start}
@@ -872,6 +930,7 @@
     </a>
     <nav class="head-nav" aria-label="주요 메뉴">
       <a class="head-link head-link--gold" href="#support">사역 후원</a>
+      <a class="head-link" href="#schedule">사역 일정</a>
       <a class="head-link" href="#contact">사경회 · 설교 초청</a>
     </nav>
   </div>
@@ -1530,6 +1589,56 @@
     </div>
   </section>
 
+  <!-- ══════ 사역 일정 ══════ -->
+  <section class="schedule" id="schedule" aria-labelledby="schedule-title">
+    <div class="wrap">
+      <p class="kicker">Ministry Schedule</p>
+      <h2 class="section-title" id="schedule-title">2026–2027 사역 일정</h2>
+      <p class="section-lead">초청 가능 일정 확인 및 문의는 아래 신청서를 이용해 주세요.</p>
+
+      <ol class="schedule-list">
+        <li class="schedule-item">
+          <span class="schedule-date">2026. 12. 21.(월) ~ 12. 22.(화)</span>
+          <span class="schedule-event"><strong>광신대학교 직원 세미나</strong><span class="schedule-place">(고흥)</span></span>
+        </li>
+        <li class="schedule-item">
+          <span class="schedule-date">2027. 1. 10.(주일) 14:00</span>
+          <span class="schedule-event"><strong>예산서지방회 사경회</strong></span>
+        </li>
+        <li class="schedule-item">
+          <span class="schedule-date">2027. 1. 10.(주일) ~ 1. 13.(수)</span>
+          <span class="schedule-event"><strong>충주서지방 사경회</strong></span>
+        </li>
+        <li class="schedule-item">
+          <span class="schedule-date">2027. 1. 19.(화) 20:00</span>
+          <span class="schedule-event"><strong>광주전도협회 신년교사강습회</strong><span class="schedule-place">(광주겨자씨교회)</span></span>
+        </li>
+        <li class="schedule-item">
+          <span class="schedule-date">2027. 1. 28.(목) 17:30</span>
+          <span class="schedule-event"><strong>칠원중앙교회 목요찬양</strong><span class="schedule-place">(평택)</span></span>
+        </li>
+        <li class="schedule-item">
+          <span class="schedule-date">2027. 1. 31.(주일) 20:00</span>
+          <span class="schedule-event"><strong>대전교회 제직헌신예배</strong></span>
+        </li>
+        <li class="schedule-item">
+          <span class="schedule-date">2027. 2. 22.(월) ~ 2. 24.(수)</span>
+          <span class="schedule-event"><strong>손불면 연합집회</strong><span class="schedule-place">(대성교회)</span></span>
+        </li>
+        <li class="schedule-item">
+          <span class="schedule-date">2027. 3. 12.(금) ~ 3. 14.(주일)</span>
+          <span class="schedule-event"><strong>동관한인교회(중국) 집회</strong></span>
+        </li>
+      </ol>
+
+      <div class="schedule-actions">
+        <a class="schedule-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">
+          사경회 · 세미나 · 특강 초청 신청 <span class="arr" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- ══════ 문의 ══════ -->
   <section class="contact" id="contact">
     <div class="wrap narrow">
@@ -1543,6 +1652,9 @@
       <div class="contact-actions">
         <a class="apply-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">
           사경회 · 특강 · 설교 초청 신청서 <span class="arr" aria-hidden="true">↗</span>
+        </a>
+        <a class="apply-btn apply-btn--en" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener" hreflang="en">
+          Global Invitation (English) <span class="arr" aria-hidden="true">↗</span>
         </a>
       </div>
       <div class="contact-links">
