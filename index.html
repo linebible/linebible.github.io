@@ -183,11 +183,14 @@
   }
   .tagline{
     font-family:var(--serif);
-    font-size:clamp(17px,2.5vw,22px);
-    color:var(--navy-soft);
+    font-weight:700;
+    font-size:clamp(20px,3vw,28px);
+    color:var(--navy);
     margin:26px 0 0;
-    line-height:1.7;
+    line-height:1.55;
+    letter-spacing:-.02em;
   }
+  .tagline span{display:block}
   .hero-desc{
     max-width:610px;
     margin:22px auto 0;
@@ -242,6 +245,50 @@
     letter-spacing:.2em;
     font-weight:700;
     margin-bottom:8px;
+  }
+
+  /* ───────── 이름의 뜻 ───────── */
+  .creed{
+    position:relative;
+    background:linear-gradient(165deg,var(--navy) 0%,var(--navy-deep) 100%);
+    color:var(--white);
+    text-align:center;
+    padding:clamp(50px,6.5vw,76px) 0;
+    overflow:hidden;
+  }
+  .creed::before{
+    content:"";
+    position:absolute;top:-170px;left:50%;transform:translateX(-50%);
+    width:min(620px,90%);height:340px;border-radius:50%;
+    background:radial-gradient(circle,rgba(201,162,39,.16),transparent 70%);
+  }
+  .creed .wrap{position:relative;z-index:2}
+  .creed-text{
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:clamp(23px,3.6vw,32px);
+    line-height:1.5;
+    letter-spacing:-.02em;
+    color:var(--white);
+    margin:0;
+  }
+  .creed-text span{display:block}
+  .creed-text .accent{color:var(--gold-light)}
+  .creed-sub{
+    max-width:620px;
+    margin:22px auto 0;
+    font-size:clamp(13.5px,1.7vw,15px);
+    font-weight:300;
+    color:rgba(255,255,255,.74);
+    line-height:1.95;
+    letter-spacing:-.01em;
+  }
+  .creed-sub::before{
+    content:"";
+    display:block;
+    width:1px;height:26px;
+    margin:0 auto 18px;
+    background:linear-gradient(180deg,var(--gold),rgba(201,162,39,0));
   }
 
   /* ───────── 대표 프로필 ───────── */
@@ -703,6 +750,15 @@
     max-width:520px;
     line-height:1.9;
   }
+  .contact p.contact-creed{
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:clamp(20px,2.6vw,25px);
+    color:var(--gold-light);
+    letter-spacing:-.01em;
+    line-height:1.6;
+    margin:0 auto 14px;
+  }
   .contact-actions{
     display:flex;flex-wrap:wrap;justify-content:center;gap:12px;
   }
@@ -827,7 +883,7 @@
     <div class="wrap hero-inner">
       <img class="hero-logo" src="assets/logo-wide-transparent.png" alt="라인바이블" width="360" height="130">
       <h1><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">라인바이블</span><em>Line Bible</em></h1>
-      <p class="tagline">성경과 잇고, 성경으로 이어가는 성경 사역 전문기관</p>
+      <p class="tagline"><span>성경에 잇습니다.</span><span>성경으로 이어갑니다.</span></p>
       <p class="hero-desc">
         라인바이블은 성경을 처음부터 끝까지 함께 읽는 성경 사역 전문기관입니다.
         성경 개관 강좌 · 사경회 · 온라인 말씀 콘텐츠 · 성경 교육 교재 연구로
@@ -839,6 +895,14 @@
         <li><b>03</b>온라인 말씀 콘텐츠</li>
         <li><b>04</b>성경 교육 교재 연구</li>
       </ul>
+    </div>
+  </section>
+
+  <!-- ══════ 이름의 뜻 ══════ -->
+  <section class="creed" aria-labelledby="creed-title">
+    <div class="wrap">
+      <h2 class="creed-text" id="creed-title"><span>이으면 길입니다.</span><span class="accent">이어야 길입니다.</span></h2>
+      <p class="creed-sub">신앙의 선후배를, 부모 세대와 자녀 세대를, 민족과 열방을 성경으로 잇습니다.</p>
     </div>
   </section>
 
@@ -1470,6 +1534,7 @@
     <div class="wrap narrow">
       <p class="kicker">Invitation</p>
       <h2>사경회 · 특강 · 설교 초청 문의</h2>
+      <p class="contact-creed">말씀이 일하십니다!</p>
       <p>
         사경회 · 세미나 · 특강 · 설교 초청은 아래 초청 신청서로 신청해 주시면 확인 후 빠르게 연락드리겠습니다.
         간단한 문의는 메일이나 카카오톡 채널로도 보내 주세요.
