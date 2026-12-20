@@ -525,6 +525,12 @@
     white-space:nowrap;
   }
   .books-group-head .rule{flex:1;height:1px;background:var(--line)}
+  .books-group-head .books-group-count{
+    font-family:var(--sans);
+    font-size:11.5px;font-weight:500;letter-spacing:.08em;
+    color:var(--gold-ink);white-space:nowrap;
+  }
+  .book-grid--single{grid-template-columns:minmax(0,460px)}
 
   /* ───────── 언론 ───────── */
   .press{background:var(--white)}
@@ -615,6 +621,33 @@
     line-height:1.85;
   }
   .press-note strong{color:var(--navy);font-weight:500}
+
+  .press-tabs{
+    display:flex;flex-wrap:wrap;gap:8px;
+    margin:0 0 20px;
+  }
+  .press-tab{
+    display:inline-flex;align-items:center;gap:4px;
+    padding:10px 20px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:var(--cream);
+    color:var(--navy-soft);
+    font-family:var(--sans);font-size:14px;font-weight:500;
+    letter-spacing:-.01em;line-height:1.4;
+    cursor:pointer;white-space:nowrap;
+    transition:.22s ease;
+  }
+  .press-tab:hover{background:var(--white);color:var(--navy);border-color:rgba(27,58,92,.3)}
+  .press-tab[aria-selected="true"]{
+    background:var(--navy);border-color:var(--navy);color:var(--white);
+    font-weight:700;
+    box-shadow:0 12px 24px -18px rgba(20,44,70,.65);
+  }
+  .press-tab .count{font-size:12.5px;font-weight:400;opacity:.82}
+  .press-tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .press-panel[hidden]{display:none}
+  .press-panel:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:12px}
 
   .press-sub{
     margin:-6px 0 12px;
@@ -737,6 +770,18 @@
   }
   .support-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
   .support-btn .arr{font-size:15px;font-weight:400}
+  .support-badge{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:12px 20px;
+    border-radius:999px;
+    background:var(--navy);
+    border:1.5px solid var(--navy);
+    color:var(--gold-light);
+    font-size:14.5px;font-weight:700;letter-spacing:-.01em;
+    line-height:1.4;white-space:nowrap;
+    box-shadow:0 14px 28px -20px rgba(20,44,70,.75);
+  }
+  .support-badge svg{width:17px;height:17px;flex:none}
   .support-note{
     margin:14px 0 0;
     font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.75;
@@ -898,6 +943,125 @@
   }
   .schedule-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
   .schedule-btn .arr{font-size:14px;font-weight:400}
+
+  /* ───────── 폰 촬영 갤러리 ───────── */
+  .gallery{background:var(--cream)}
+  .gallery-tabs{
+    display:flex;flex-wrap:wrap;gap:8px;
+    margin:0 0 24px;
+  }
+  .gallery-tab{
+    display:inline-flex;align-items:center;gap:4px;
+    padding:10px 20px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:rgba(255,255,255,.72);
+    color:var(--navy-soft);
+    font-family:var(--sans);font-size:14px;font-weight:500;
+    letter-spacing:-.01em;line-height:1.4;
+    cursor:pointer;white-space:nowrap;
+    transition:.22s ease;
+  }
+  .gallery-tab:hover{background:var(--white);color:var(--navy);border-color:rgba(27,58,92,.3)}
+  .gallery-tab[aria-pressed="true"]{
+    background:var(--navy);border-color:var(--navy);color:var(--white);
+    font-weight:700;
+    box-shadow:0 12px 24px -18px rgba(20,44,70,.65);
+  }
+  .gallery-tab .count{font-size:12.5px;font-weight:400;opacity:.82}
+  .gallery-tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .gallery-grid{
+    column-count:4;column-gap:16px;
+    margin:0;padding:0;list-style:none;
+  }
+  .gallery-item{break-inside:avoid;margin:0 0 16px}
+  .gallery-item[hidden]{display:none}
+  .gallery-card{
+    display:block;width:100%;
+    padding:0;border:0;background:var(--white);
+    border-radius:14px;overflow:hidden;
+    box-shadow:0 14px 30px -24px rgba(20,44,70,.5);
+    cursor:zoom-in;text-align:left;font:inherit;color:inherit;
+    transition:transform .3s ease, box-shadow .3s ease;
+  }
+  .gallery-card:hover{transform:translateY(-3px);box-shadow:0 22px 38px -24px rgba(20,44,70,.5)}
+  .gallery-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .gallery-card img{
+    width:100%;height:auto;display:block;
+    transition:transform .55s ease;
+  }
+  .gallery-card:hover img{transform:scale(1.035)}
+  .gallery-meta{
+    display:flex;flex-direction:column;gap:5px;
+    padding:12px 14px 14px;
+    border-top:1px solid rgba(27,58,92,.07);
+  }
+  .gallery-tag{
+    font-size:10.5px;font-weight:700;letter-spacing:.1em;
+    color:var(--gold-ink);
+  }
+  .gallery-caption{
+    font-family:var(--serif);
+    font-size:13.5px;font-weight:700;color:var(--navy);
+    line-height:1.5;letter-spacing:-.01em;
+  }
+  .gallery-note{
+    margin:22px 0 0;
+    font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.8;
+  }
+  .gallery-note strong{color:var(--navy);font-weight:500}
+
+  /* 라이트박스 */
+  body.lb-open{overflow:hidden}
+  .lightbox{
+    position:fixed;inset:0;z-index:120;
+    display:flex;align-items:center;justify-content:center;
+    padding:24px;
+    background:rgba(9,20,33,.94);
+  }
+  .lightbox[hidden]{display:none}
+  .lightbox-figure{
+    margin:0;
+    max-width:min(1100px,92vw);max-height:92vh;
+    display:flex;flex-direction:column;align-items:center;gap:14px;
+  }
+  .lightbox-img{
+    display:block;width:auto;height:auto;
+    max-width:100%;max-height:calc(90vh - 84px);
+    border-radius:10px;
+    box-shadow:0 30px 60px -30px rgba(0,0,0,.85);
+    background:#0d1a28;
+  }
+  .lightbox-cap{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+    gap:8px 12px;color:var(--white);text-align:center;
+  }
+  .lightbox-tag{
+    font-size:11px;font-weight:700;letter-spacing:.1em;
+    color:var(--navy-deep);background:var(--gold-light);
+    border-radius:999px;padding:3px 11px;
+  }
+  .lightbox-text{
+    font-family:var(--serif);
+    font-size:15px;font-weight:700;letter-spacing:-.01em;
+  }
+  .lightbox-count{font-size:12px;font-weight:400;color:rgba(255,255,255,.66)}
+  .lightbox-btn{
+    position:fixed;
+    display:inline-flex;align-items:center;justify-content:center;
+    width:46px;height:46px;border-radius:50%;
+    border:1px solid rgba(255,255,255,.38);
+    background:rgba(20,44,70,.72);
+    color:var(--white);
+    font-family:var(--sans);font-size:26px;line-height:1;
+    cursor:pointer;
+    transition:background .2s ease, color .2s ease, border-color .2s ease;
+  }
+  .lightbox-btn:hover{background:var(--gold);border-color:var(--gold);color:var(--navy-deep)}
+  .lightbox-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .lightbox-close{top:20px;right:20px;font-size:28px}
+  .lightbox-prev{left:20px;top:50%;transform:translateY(-50%)}
+  .lightbox-next{right:20px;top:50%;transform:translateY(-50%)}
 
   /* ───────── 문의 ───────── */
   .contact{
@@ -1206,6 +1370,7 @@
     .schedule-item{grid-template-columns:1fr;gap:4px}
     .resource-grid{grid-template-columns:1fr}
     .resource-preview{flex-basis:190px}
+    .gallery-grid{column-count:3;column-gap:14px}
   }
   @media (max-width:560px){
     .wrap{padding:0 20px}
@@ -1248,6 +1413,25 @@
     .schedule-tabs::-webkit-scrollbar{display:none}
     .schedule-tab{flex:0 0 auto;padding:9px 15px;font-size:13px}
     .schedule-tab .count{font-size:11.5px}
+    .press-tabs{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:0 0 16px;padding:2px 0 4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .press-tabs::-webkit-scrollbar{display:none}
+    .press-tab{flex:0 0 auto;padding:9px 15px;font-size:13px}
+    .press-tab .count{font-size:11.5px}
+    .gallery-tabs{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:0 -20px 18px;padding:2px 20px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .gallery-tabs::-webkit-scrollbar{display:none}
+    .gallery-tab{flex:0 0 auto;padding:9px 15px;font-size:13px}
+    .gallery-tab .count{font-size:11.5px}
+    .gallery-grid{column-count:2;column-gap:12px}
+    .gallery-item{margin-bottom:12px}
+    .gallery-meta{padding:9px 10px 11px}
+    .gallery-caption{font-size:12.5px}
+    .support-badge{width:100%;justify-content:center;padding:11px 16px;font-size:13.5px}
+    .lightbox{padding:12px}
+    .lightbox-btn{width:42px;height:42px;font-size:24px}
+    .lightbox-close{top:12px;right:12px}
+    .lightbox-prev{left:14px;top:auto;bottom:16px;transform:none}
+    .lightbox-next{right:14px;top:auto;bottom:16px;transform:none}
+    .lightbox-img{max-height:calc(100vh - 170px)}
     .schedule-item{padding:15px 16px}
     .schedule-date{font-size:13.5px}
     .schedule-event{font-size:14.5px}
@@ -1525,25 +1709,106 @@
           </li>
         </ul>
       </div>
+
+      <div class="books-group">
+        <div class="books-group-head">
+          <h3>학술 논문</h3>
+          <span class="rule"></span>
+          <span class="books-group-count">Google Scholar</span>
+        </div>
+        <ul class="book-grid book-grid--single">
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title en">Kang Hyun Kim · ORCID 0000-0002-9347-5050</span>
+              <span class="book-meta">학술 프로필</span>
+              <p class="book-desc">학술 논문 목록과 인용 정보는 Google Scholar 프로필에서 확인하실 수 있습니다.</p>
+            </div>
+            <div class="book-links">
+              <a class="book-link" href="https://scholar.google.com/citations?hl=ko&amp;user=0ywcBeAAAAAJ" target="_blank" rel="noopener" aria-label="Kang Hyun Kim Google Scholar 학술 프로필">Google Scholar<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <!-- ══════ 언론 · 칼럼 · 학술 ══════ -->
-  <section class="press" id="press">
+  <!-- ══════ 언론 ══════ -->
+  <section class="press" id="press" aria-labelledby="press-title">
     <div class="wrap">
-      <p class="kicker">Press &amp; Academic</p>
-      <h2 class="section-title">언론 보도 · 칼럼 · 학술</h2>
-      <p class="section-lead">국민일보 · 주간기독신문 · 스페셜타임스 · 컬처피플 · 뉴스와이어 · 기독일보에 실린 기사와 칼럼, 그리고 학술 프로필입니다. 제목을 누르면 해당 기사가 새 창에서 열립니다.</p>
+      <p class="kicker">Press</p>
+      <h2 class="section-title" id="press-title">언론</h2>
+      <p class="section-lead">신문 매체에 소개된 인터뷰와 보도, 그리고 국민일보에 연재한 칼럼과 묵상 글을 모았습니다. 제목을 누르면 해당 기사가 새 창에서 열립니다.</p>
 
-      <div class="press-group">
-        <div class="press-group-head">
-          <h3>국민일보</h3>
-          <span class="rule"></span>
-          <span class="count">2026 <span aria-hidden="true">·</span> 26건</span>
-        </div>
+      <div class="press-tabs" role="tablist" aria-label="언론 기사 분류">
+        <button type="button" class="press-tab" role="tab" id="press-tab-coverage" aria-controls="press-panel-coverage" aria-selected="true">인터뷰 · 보도 <span class="count">(5)</span></button>
+        <button type="button" class="press-tab" role="tab" id="press-tab-columns" aria-controls="press-panel-columns" aria-selected="false" tabindex="-1">칼럼 · 묵상 <span class="count">(26)</span></button>
+      </div>
 
-        <p class="press-sub">오늘의 QT 연재 <span aria-hidden="true">·</span> 2026년 9월 1일~30일</p>
-        <ul class="press-list" id="kmib-qt-list">
+      <div class="press-panel" id="press-panel-coverage" role="tabpanel" aria-labelledby="press-tab-coverage" tabindex="0">
+        <ul class="press-list">
+          <li>
+            <a class="press-card" href="https://www.specialtimes.co.kr/news/articleView.html?idxno=460416" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">스페셜타임스 · 출간 보도</span>
+                <span class="press-title">신약 27권 흐름 잇는 개관서 『걸어서 신약 속으로』 펴내</span>
+              </span>
+              <span class="press-date">2026. 09. 09.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-card" href="https://www.kidok.com/news/articleView.html?idxno=507690" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">주간기독신문 · 인터뷰</span>
+                <span class="press-title"><span class="quote">“성경 통독 높은 장벽, 넘도록 도와드립니다”</span></span>
+              </span>
+              <span class="press-date">2026. 06. 16.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-card" href="https://culturepeople.co.kr/article/3678" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">컬처피플 · 출간 보도</span>
+                <span class="press-title">성경 입문서 '최소한의 성경' 출간으로 독자들에게 새로운 접근 방식 제시</span>
+              </span>
+              <span class="press-date">2026. 06. 16.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-card" href="https://www.newswire.co.kr/newsRead.php?no=1035928" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">뉴스와이어 · 출간 보도</span>
+                <span class="press-title">좋은땅출판사 ‘최소한의 성경’ 출간</span>
+              </span>
+              <span class="press-date">2026. 06. 08.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="press-card" href="https://www.christiandaily.co.kr/news/125450" target="_blank" rel="noopener">
+              <span class="press-body">
+                <span class="press-outlet">기독일보 · 작가의 말</span>
+                <span class="press-title">〈5월, 작가들의 말말말〉</span>
+              </span>
+              <span class="press-date">2023. 05. 26.</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="press-panel" id="press-panel-columns" role="tabpanel" aria-labelledby="press-tab-columns" tabindex="0" hidden>
+        <div class="press-group">
+          <div class="press-group-head">
+            <h3>국민일보</h3>
+            <span class="rule"></span>
+            <span class="count">2026 <span aria-hidden="true">·</span> 26건</span>
+          </div>
+
+          <p class="press-sub">오늘의 QT 연재 <span aria-hidden="true">·</span> 2026년 9월 1일~30일</p>
+<ul class="press-list" id="kmib-qt-list">
           <li>
             <a class="press-card" href="https://www.kmib.co.kr/article/20260929502393" target="_blank" rel="noopener">
               <span class="press-body">
@@ -1785,15 +2050,15 @@
             </a>
           </li>
         </ul>
-        <div class="press-more-wrap">
+<div class="press-more-wrap">
           <button type="button" class="press-more-btn" id="kmib-qt-more" aria-expanded="false" aria-controls="kmib-qt-list" data-total="24">
             <span class="press-more-label">더보기 (총 24편)</span>
             <span class="press-more-arrow" aria-hidden="true">▾</span>
           </button>
         </div>
 
-        <p class="press-sub press-sub-other">국민일보 다른 기사</p>
-        <ul class="press-list">
+          <p class="press-sub press-sub-other">국민일보 다른 기사</p>
+<ul class="press-list">
           <li>
             <a class="press-card" href="https://www.kmib.co.kr/article/20260511500002" target="_blank" rel="noopener">
               <span class="press-body">
@@ -1815,126 +2080,7 @@
             </a>
           </li>
         </ul>
-      </div>
-
-      <div class="press-group">
-        <div class="press-group-head">
-          <h3>주간기독신문</h3>
-          <span class="rule"></span>
-          <span class="count">인터뷰 <span aria-hidden="true">·</span> 1건</span>
         </div>
-        <ul class="press-list">
-          <li>
-            <a class="press-card" href="https://www.kidok.com/news/articleView.html?idxno=507690" target="_blank" rel="noopener">
-              <span class="press-body">
-                <span class="press-outlet">인터뷰 · 『최소한의 성경』</span>
-                <span class="press-title"><span class="quote">“성경 통독 높은 장벽, 넘도록 도와드립니다”</span></span>
-              </span>
-              <span class="press-date">2026. 06. 16.</span>
-              <span class="press-arrow" aria-hidden="true">↗</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <div class="press-group">
-        <div class="press-group-head">
-          <h3>스페셜타임스</h3>
-          <span class="rule"></span>
-          <span class="count">보도 <span aria-hidden="true">·</span> 1건</span>
-        </div>
-        <ul class="press-list">
-          <li>
-            <a class="press-card" href="https://www.specialtimes.co.kr/news/articleView.html?idxno=460416" target="_blank" rel="noopener">
-              <span class="press-body">
-                <span class="press-outlet">출간 보도</span>
-                <span class="press-title">신약 27권 흐름 잇는 개관서 『걸어서 신약 속으로』 펴내</span>
-              </span>
-              <span class="press-date">2026. 09. 09.</span>
-              <span class="press-arrow" aria-hidden="true">↗</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <div class="press-group">
-        <div class="press-group-head">
-          <h3>컬처피플</h3>
-          <span class="rule"></span>
-          <span class="count">보도 <span aria-hidden="true">·</span> 1건</span>
-        </div>
-        <ul class="press-list">
-          <li>
-            <a class="press-card" href="https://culturepeople.co.kr/article/3678" target="_blank" rel="noopener">
-              <span class="press-body">
-                <span class="press-outlet">출간 보도 · 『최소한의 성경』</span>
-                <span class="press-title">성경 입문서 '최소한의 성경' 출간으로 독자들에게 새로운 접근 방식 제시</span>
-              </span>
-              <span class="press-date">2026. 06. 16.</span>
-              <span class="press-arrow" aria-hidden="true">↗</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <div class="press-group">
-        <div class="press-group-head">
-          <h3>뉴스와이어</h3>
-          <span class="rule"></span>
-          <span class="count">보도 <span aria-hidden="true">·</span> 1건</span>
-        </div>
-        <ul class="press-list">
-          <li>
-            <a class="press-card" href="https://www.newswire.co.kr/newsRead.php?no=1035928" target="_blank" rel="noopener">
-              <span class="press-body">
-                <span class="press-outlet">출간 보도 · 『최소한의 성경』</span>
-                <span class="press-title">좋은땅출판사 ‘최소한의 성경’ 출간</span>
-              </span>
-              <span class="press-date">2026. 06. 08.</span>
-              <span class="press-arrow" aria-hidden="true">↗</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <div class="press-group">
-        <div class="press-group-head">
-          <h3>기독일보</h3>
-          <span class="rule"></span>
-          <span class="count">보도 <span aria-hidden="true">·</span> 1건</span>
-        </div>
-        <ul class="press-list">
-          <li>
-            <a class="press-card" href="https://www.christiandaily.co.kr/news/125450" target="_blank" rel="noopener">
-              <span class="press-body">
-                <span class="press-outlet">작가의 말 · 『그 책이 이루어 놓은 사실』</span>
-                <span class="press-title">〈5월, 작가들의 말말말〉</span>
-              </span>
-              <span class="press-date">2023. 05. 26.</span>
-              <span class="press-arrow" aria-hidden="true">↗</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <div class="press-group">
-        <div class="press-group-head">
-          <h3>학술 논문</h3>
-          <span class="rule"></span>
-          <span class="count">Google Scholar</span>
-        </div>
-        <ul class="press-list">
-          <li>
-            <a class="press-card" href="https://scholar.google.com/citations?hl=ko&amp;user=0ywcBeAAAAAJ" target="_blank" rel="noopener">
-              <span class="press-body">
-                <span class="press-outlet">학술 프로필</span>
-                <span class="press-title">Kang Hyun Kim · ORCID 0000-0002-9347-5050</span>
-              </span>
-              <span class="press-date">Google Scholar</span>
-              <span class="press-arrow" aria-hidden="true">↗</span>
-            </a>
-          </li>
-        </ul>
       </div>
 
       <p class="press-note">
@@ -2053,6 +2199,13 @@
           <a class="support-btn" href="https://go.missionfund.org/linebible" target="_blank" rel="noopener">
             미션펀드 정기 · 일시 후원하기 <span class="arr" aria-hidden="true">↗</span>
           </a>
+          <span class="support-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/>
+              <path d="M9 8h6"/><path d="M9 12h6"/><path d="M9 16h3"/>
+            </svg>
+            기부금 영수증 발급
+          </span>
         </div>
         <p class="support-note">
           미션펀드를 통한 후원은 <strong>‘미션펀드’ 이름으로 결제</strong>되며, <strong>연초 일괄 기부금 영수증</strong>이 발급됩니다.
@@ -2529,6 +2682,259 @@
     </div>
   </section>
 
+  <!-- ══════ 폰 촬영 포토 갤러리 ══════ -->
+  <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <p class="kicker">Gallery</p>
+      <h2 class="section-title" id="gallery-title">휴대폰으로 담은 풍경</h2>
+      <p class="section-lead">여기에 실린 사진들은 모두 휴대폰으로 직접 촬영한 사진들입니다. 길 위에서 만난 성지와 풍경, 계절의 한 컷, 그리고 직접 쓴 캘리그라피를 사진을 눌러 크게 감상하실 수 있습니다.</p>
+
+      <div class="gallery-tabs" role="group" aria-label="사진 분류 선택">
+        <button type="button" class="gallery-tab" data-filter="all" aria-pressed="true">전체 <span class="count">(24)</span></button>
+        <button type="button" class="gallery-tab" data-filter="holy" aria-pressed="false">성지·종교개혁 <span class="count">(6)</span></button>
+        <button type="button" class="gallery-tab" data-filter="world" aria-pressed="false">해외 풍경 <span class="count">(6)</span></button>
+        <button type="button" class="gallery-tab" data-filter="local" aria-pressed="false">국내·계절 <span class="count">(6)</span></button>
+        <button type="button" class="gallery-tab" data-filter="calli" aria-pressed="false">친필 캘리 <span class="count">(6)</span></button>
+      </div>
+
+      <ul class="gallery-grid" id="gallery-grid">
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="성지·종교개혁" data-caption="그리스 고린도 · 아폴론 신전">
+            <img src="assets/gallery/corinth-apollo-temple.jpg" alt="푸른 하늘 아래 서 있는 고린도 아폴론 신전의 도리아식 기둥들" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">성지·종교개혁</span>
+              <span class="gallery-caption">그리스 고린도 · 아폴론 신전</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="스코틀랜드 하이랜드 · 산과 계곡">
+            <img src="assets/gallery/scottish-highlands.jpg" alt="구름 낀 스코틀랜드 하이랜드의 푸른 산과 계곡" width="1200" height="610" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">해외 풍경</span>
+              <span class="gallery-caption">스코틀랜드 하이랜드 · 산과 계곡</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="바다 위 황금빛 일출">
+            <img src="assets/gallery/sunrise-sea.jpg" alt="잔잔한 바다 위로 떠오르는 황금빛 해와 날아가는 새" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">국내·계절</span>
+              <span class="gallery-caption">바다 위 황금빛 일출</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="calli">
+          <button type="button" class="gallery-card" data-category-label="친필 캘리" data-caption="다시 시작 — 아직 끝이 아니다">
+            <img src="assets/gallery/calli-start-again.jpg" alt="붓글씨 캘리그라피 ‘다시 시작 — 아직 끝이 아니다’" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">친필 캘리</span>
+              <span class="gallery-caption">다시 시작 — 아직 끝이 아니다</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="성지·종교개혁" data-caption="그리스 고린도 운하">
+            <img src="assets/gallery/corinth-canal.jpg" alt="절벽 사이로 곧게 뻗은 고린도 운하" width="1200" height="679" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">성지·종교개혁</span>
+              <span class="gallery-caption">그리스 고린도 운하</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="호주 시드니 오페라하우스">
+            <img src="assets/gallery/sydney-opera-house.jpg" alt="푸른 하늘 아래 시드니 오페라하우스의 흰 조개껍질 지붕" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">해외 풍경</span>
+              <span class="gallery-caption">호주 시드니 오페라하우스</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="한옥 기와 위로 지는 해">
+            <img src="assets/gallery/hanok-sunset.jpg" alt="분홍빛 노을 하늘과 한옥의 기와 지붕 위로 걸린 해" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">국내·계절</span>
+              <span class="gallery-caption">한옥 기와 위로 지는 해</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="calli">
+          <button type="button" class="gallery-card" data-category-label="친필 캘리" data-caption="기쁘다 구주 오셨네">
+            <img src="assets/gallery/calli-joyful-savior.jpg" alt="붉은 인장이 찍힌 붓글씨 캘리그라피 ‘기쁘다 구주 오셨네’" width="1200" height="625" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">친필 캘리</span>
+              <span class="gallery-caption">기쁘다 구주 오셨네</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="성지·종교개혁" data-caption="그리스 메테오라 · 바위 위의 수도원">
+            <img src="assets/gallery/meteora-monastery.jpg" alt="하늘로 솟은 메테오라의 바위 기둥 위에 자리한 수도원" width="1200" height="405" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">성지·종교개혁</span>
+              <span class="gallery-caption">그리스 메테오라 · 바위 위의 수도원</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="호주 시드니 하버 브리지">
+            <img src="assets/gallery/sydney-harbour-bridge.jpg" alt="해 질 녘 불빛이 들어오는 시드니 하버 브리지와 유람선" width="1200" height="802" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">해외 풍경</span>
+              <span class="gallery-caption">호주 시드니 하버 브리지</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="늦가을 감나무">
+            <img src="assets/gallery/persimmon-tree.jpg" alt="짙은 파란 하늘을 배경으로 주렁주렁 달린 감" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">국내·계절</span>
+              <span class="gallery-caption">늦가을 감나무</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="calli">
+          <button type="button" class="gallery-card" data-category-label="친필 캘리" data-caption="동행">
+            <img src="assets/gallery/calli-companion.jpg" alt="붓글씨 캘리그라피 ‘동행 — 함께 가는 사람의 발끝을 맞아야 한다’" width="1200" height="913" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">친필 캘리</span>
+              <span class="gallery-caption">동행</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="성지·종교개혁" data-caption="튀르키예 파묵칼레 · 하얀 석회 온천 계단">
+            <img src="assets/gallery/pamukkale-terraces.jpg" alt="하얗게 층층이 빛나는 파묵칼레의 석회 온천 계단과 청록빛 물" width="1200" height="567" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">성지·종교개혁</span>
+              <span class="gallery-caption">튀르키예 파묵칼레 · 하얀 석회 온천 계단</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="프랑스 파리 · 에펠탑">
+            <img src="assets/gallery/paris-eiffel-tower.jpg" alt="구름 흐르는 파란 하늘 아래 우뚝 선 파리 에펠탑" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">해외 풍경</span>
+              <span class="gallery-caption">프랑스 파리 · 에펠탑</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="잘린 나무에서 돋은 새 순">
+            <img src="assets/gallery/new-sprout.jpg" alt="잘린 나무줄기 끝에서 힘차게 돋아난 새 순" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">국내·계절</span>
+              <span class="gallery-caption">잘린 나무에서 돋은 새 순</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="calli">
+          <button type="button" class="gallery-card" data-category-label="친필 캘리" data-caption="빛">
+            <img src="assets/gallery/calli-light.jpg" alt="세로로 길게 쓴 붓글씨 캘리그라피 ‘빛’" width="617" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">친필 캘리</span>
+              <span class="gallery-caption">빛</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="성지·종교개혁" data-caption="프랑스 누아용 · 장 칼빈 친필 서명">
+            <img src="assets/gallery/calvin-signature.jpg" alt="장 칼빈의 친필 서명이 담긴 누아용 장 칼빈 박물관 소장 자료" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">성지·종교개혁</span>
+              <span class="gallery-caption">프랑스 누아용 · 장 칼빈 친필 서명</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="프랑스 스트라스부르 · 쁘띠 프랑스">
+            <img src="assets/gallery/strasbourg-petite-france.jpg" alt="운하와 반목조 가옥이 어우러진 스트라스부르 쁘띠 프랑스" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">해외 풍경</span>
+              <span class="gallery-caption">프랑스 스트라스부르 · 쁘띠 프랑스</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="설악산 · 바위 틈 너머 봉우리">
+            <img src="assets/gallery/seoraksan-rocks.jpg" alt="설악산 바위 틈 사이로 보이는 웅장한 봉우리" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">국내·계절</span>
+              <span class="gallery-caption">설악산 · 바위 틈 너머 봉우리</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="calli">
+          <button type="button" class="gallery-card" data-category-label="친필 캘리" data-caption="소망">
+            <img src="assets/gallery/calli-hope.jpg" alt="붓글씨 캘리그라피 ‘소망’" width="853" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">친필 캘리</span>
+              <span class="gallery-caption">소망</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="성지·종교개혁" data-caption="독일 하이델베르크 · 성령교회 내부">
+            <img src="assets/gallery/heidelberg-heiliggeistkirche.jpg" alt="하이델베르크 성령교회의 고딕 천장과 돌기둥, 나무 의자들" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">성지·종교개혁</span>
+              <span class="gallery-caption">독일 하이델베르크 · 성령교회 내부</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="독일 로텐부르크 · 크리스마스 마을">
+            <img src="assets/gallery/rothenburg-christmas-tree.jpg" alt="로텐부르크 크리스마스 마을의 거대한 흰 트리와 장식들" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">해외 풍경</span>
+              <span class="gallery-caption">독일 로텐부르크 · 크리스마스 마을</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="가을 호수와 하늘">
+            <img src="assets/gallery/autumn-lake.jpg" alt="단풍 든 나무와 구름이 잔잔한 호수에 그대로 비친 풍경" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">국내·계절</span>
+              <span class="gallery-caption">가을 호수와 하늘</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="calli">
+          <button type="button" class="gallery-card" data-category-label="친필 캘리" data-caption="삶은 여행입니다">
+            <img src="assets/gallery/calli-life-journey.jpg" alt="붓글씨 ‘삶’과 ‘삶은 여행입니다’ 서명이 담긴 캘리그라피" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">친필 캘리</span>
+              <span class="gallery-caption">삶은 여행입니다</span>
+            </span>
+          </button>
+        </li>
+      </ul>
+
+      <p class="gallery-note"><strong>사진을 누르면</strong> 크게 보실 수 있으며, 키보드의 <strong>← →</strong> 키로 이전 · 다음 사진을, <strong>ESC</strong> 키로 닫으실 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- 라이트박스 (갤러리 크게 보기) -->
+  <div class="lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="사진 크게 보기" hidden>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-cap">
+        <span class="lightbox-tag" id="lightbox-tag"></span>
+        <span class="lightbox-text" id="lightbox-caption"></span>
+        <span class="lightbox-count" id="lightbox-count"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox-btn lightbox-close" id="lightbox-close" aria-label="닫기">×</button>
+    <button type="button" class="lightbox-btn lightbox-prev" id="lightbox-prev" aria-label="이전 사진">‹</button>
+    <button type="button" class="lightbox-btn lightbox-next" id="lightbox-next" aria-label="다음 사진">›</button>
+  </div>
+
   <!-- ══════ 문의 ══════ -->
   <section class="contact" id="contact">
     <div class="wrap narrow">
@@ -2728,6 +3134,150 @@
       btn.parentNode.replaceChild(wrap,btn);
     });
   });
+})();
+</script>
+
+<script>
+/* 언론: 인터뷰·보도 / 칼럼·묵상 탭 전환 */
+(function(){
+  var section=document.getElementById('press');
+  if(!section){return;}
+  var tabs=Array.prototype.slice.call(section.querySelectorAll('.press-tab'));
+  var panels=Array.prototype.slice.call(section.querySelectorAll('.press-panel'));
+  if(!tabs.length||!panels.length){return;}
+
+  function activate(tab,focus){
+    tabs.forEach(function(t){
+      var on=(t===tab);
+      t.setAttribute('aria-selected',on?'true':'false');
+      t.tabIndex=on?0:-1;
+    });
+    panels.forEach(function(panel){
+      if(panel.id===tab.getAttribute('aria-controls')){panel.removeAttribute('hidden');}
+      else{panel.setAttribute('hidden','');}
+    });
+    if(focus){tab.focus();}
+  }
+
+  tabs.forEach(function(tab,index){
+    tab.addEventListener('click',function(){activate(tab,false);});
+    tab.addEventListener('keydown',function(e){
+      var next=null;
+      if(e.key==='ArrowRight'){next=(index+1)%tabs.length;}
+      else if(e.key==='ArrowLeft'){next=(index-1+tabs.length)%tabs.length;}
+      else if(e.key==='Home'){next=0;}
+      else if(e.key==='End'){next=tabs.length-1;}
+      if(next!==null){e.preventDefault();activate(tabs[next],true);}
+    });
+  });
+
+  var initial=tabs.filter(function(t){return t.getAttribute('aria-selected')==='true';})[0]||tabs[0];
+  activate(initial,false);
+})();
+</script>
+
+<script>
+/* 포토 갤러리: 카테고리 필터 + 라이트박스(이전/다음/닫기/ESC/방향키) */
+(function(){
+  var section=document.getElementById('gallery');
+  if(!section){return;}
+  var cards=Array.prototype.slice.call(section.querySelectorAll('.gallery-card'));
+  var items=cards.map(function(c){return c.closest('.gallery-item');});
+  var tabs=Array.prototype.slice.call(section.querySelectorAll('.gallery-tab'));
+  var lb=document.getElementById('gallery-lightbox');
+  var lbImg=document.getElementById('lightbox-img');
+  var lbTag=document.getElementById('lightbox-tag');
+  var lbCaption=document.getElementById('lightbox-caption');
+  var lbCount=document.getElementById('lightbox-count');
+  var btnClose=document.getElementById('lightbox-close');
+  var btnPrev=document.getElementById('lightbox-prev');
+  var btnNext=document.getElementById('lightbox-next');
+  if(!cards.length||!lb||!lbImg){return;}
+  var visible=[];
+  var current=0;
+  var lastFocus=null;
+
+  function refreshVisible(){
+    visible=cards.filter(function(c){return !c.closest('.gallery-item').hidden;});
+  }
+
+  function show(index){
+    if(!visible.length){return;}
+    current=(index+visible.length)%visible.length;
+    var card=visible[current];
+    var img=card.querySelector('img');
+    var cap=card.getAttribute('data-caption')||'';
+    var tag=card.getAttribute('data-category-label')||'';
+    lbImg.src=img.getAttribute('src');
+    lbImg.alt=img.getAttribute('alt')||cap;
+    lbTag.textContent=tag;
+    lbCaption.textContent=cap;
+    lbCount.textContent=(current+1)+' / '+visible.length;
+  }
+
+  function openLightbox(card){
+    refreshVisible();
+    var idx=visible.indexOf(card);
+    if(idx<0){idx=0;}
+    lastFocus=document.activeElement;
+    show(idx);
+    lb.removeAttribute('hidden');
+    document.body.classList.add('lb-open');
+    btnClose.focus();
+  }
+
+  function closeLightbox(){
+    if(lb.hidden){return;}
+    lb.setAttribute('hidden','');
+    document.body.classList.remove('lb-open');
+    lbImg.removeAttribute('src');
+    if(lastFocus&&typeof lastFocus.focus==='function'){lastFocus.focus();}
+  }
+
+  function step(delta){
+    if(lb.hidden){return;}
+    show(current+delta);
+  }
+
+  cards.forEach(function(card){
+    card.addEventListener('click',function(){openLightbox(card);});
+  });
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      var filter=tab.getAttribute('data-filter');
+      tabs.forEach(function(t){t.setAttribute('aria-pressed',(t===tab)?'true':'false');});
+      items.forEach(function(item){
+        var showItem=(filter==='all'||item.getAttribute('data-category')===filter);
+        if(showItem){item.removeAttribute('hidden');}
+        else{item.setAttribute('hidden','');}
+      });
+      refreshVisible();
+    });
+  });
+
+  btnClose.addEventListener('click',closeLightbox);
+  btnPrev.addEventListener('click',function(){step(-1);});
+  btnNext.addEventListener('click',function(){step(1);});
+  lb.addEventListener('click',function(e){
+    if(e.target===lb){closeLightbox();}
+  });
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden){return;}
+    if(e.key==='Escape'){e.preventDefault();closeLightbox();}
+    else if(e.key==='ArrowLeft'){e.preventDefault();step(-1);}
+    else if(e.key==='ArrowRight'){e.preventDefault();step(1);}
+    else if(e.key==='Tab'){
+      /* 라이트박스 안에서 포커스 순환 */
+      var focusables=[btnPrev,btnClose,btnNext];
+      var pos=focusables.indexOf(document.activeElement);
+      if(pos===-1){e.preventDefault();btnClose.focus();}
+      else if(e.shiftKey){e.preventDefault();focusables[(pos+focusables.length-1)%focusables.length].focus();}
+      else{e.preventDefault();focusables[(pos+1)%focusables.length].focus();}
+    }
+  });
+
+  refreshVisible();
 })();
 </script>
 </body>
