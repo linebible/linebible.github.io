@@ -319,23 +319,6 @@
   .portrait-card img{
     width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 16%;
   }
-  .portrait-card::after{
-    content:"";
-    position:absolute;inset:0;
-    background:linear-gradient(180deg,rgba(20,44,70,0) 55%,rgba(20,44,70,.42) 100%);
-    pointer-events:none;
-  }
-  .portrait-name{
-    position:absolute;left:0;right:0;bottom:0;
-    padding:22px 24px;
-    color:var(--white);z-index:2;
-  }
-  .portrait-name strong{
-    display:block;font-family:var(--serif);font-size:22px;font-weight:700;letter-spacing:.02em;
-  }
-  .portrait-name span{
-    display:block;font-size:12.5px;font-weight:300;opacity:.9;letter-spacing:.02em;margin-top:3px;
-  }
   .photo-action{
     margin-top:14px;
     display:flex;align-items:center;justify-content:center;gap:9px;
@@ -1112,17 +1095,13 @@
   <section class="profile" id="profile">
     <div class="wrap">
       <p class="kicker">Representative</p>
-      <h2 class="section-title">김강현 목사 · 라인바이블 대표 · 광신대학교 교수 · 사경회 전문강사</h2>
+      <h2 class="section-title">대표 소개</h2>
       <p class="section-lead">성경 전체의 흐름을 한눈에 보게 하는 강의로, 교회와 사경회 현장에서 말씀을 함께 읽어 왔습니다.</p>
 
       <div class="profile-grid">
         <div>
           <div class="portrait-card">
             <img src="assets/profile-web.jpg" alt="김강현 목사 프로필 사진" width="1600" height="2400">
-            <div class="portrait-name">
-              <strong>김강현 목사</strong>
-              <span>라인바이블 대표 · 광신대학교 교수 · 사경회 전문강사</span>
-            </div>
           </div>
           <a class="photo-action" href="assets/profile-web.jpg" download="김강현_대표_프로필.jpg">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
