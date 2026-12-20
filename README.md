@@ -14,6 +14,7 @@
 |---|---|
 | `index.html` | 한 장 소개 페이지 (모든 스타일·마크업 포함) |
 | `assets/profile-web.jpg` | 대표 프로필 사진 1600×2400 (다운로드용 원본) |
+| `assets/signature-kimkanghyun.png` | 대표 자필 서명 (투명 배경 1996×715) |
 | `assets/logo-square-512.png` | 정사각 로고 (512×512 원본) |
 | `assets/logo-mark-256.png` | 파비콘용 로고 마크 |
 | `assets/apple-touch-icon.png` | iOS 홈 화면 아이콘 |

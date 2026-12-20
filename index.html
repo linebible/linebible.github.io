@@ -366,13 +366,6 @@
     letter-spacing:.01em;
     margin:0 0 26px;
   }
-  .profile-text{
-    font-size:15px;
-    font-weight:300;
-    color:var(--ink-soft);
-    line-height:1.95;
-    margin:0 0 30px;
-  }
   .cv-block + .cv-block{margin-top:26px}
   .cv-block h3{
     font-size:12px;
@@ -399,6 +392,61 @@
     background:var(--gold-light);
   }
   .cv-list li small{color:var(--ink-soft);font-weight:300}
+
+  /* ───────── 대표 인사말 ───────── */
+  .greeting{
+    margin-top:clamp(36px,5vw,56px);
+    padding:clamp(26px,4.4vw,50px) clamp(22px,4.8vw,58px) clamp(24px,3.6vw,40px);
+    background:linear-gradient(180deg,#FFFDF7 0%,#F8F2E4 100%);
+    border:1px solid rgba(27,58,92,.09);
+    border-top:3px solid var(--gold);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+  }
+  .greeting-head{
+    display:flex;align-items:center;gap:12px;
+    margin:0 0 20px;
+  }
+  .greeting-head h3{
+    font-family:var(--serif);
+    font-size:17px;font-weight:700;color:var(--navy);
+    letter-spacing:-.01em;margin:0;white-space:nowrap;
+  }
+  .greeting-head .rule{flex:1;height:1px;background:var(--line)}
+  .greeting-text{
+    margin:0;
+    max-width:900px;
+    font-family:var(--serif);
+    font-size:clamp(15.5px,1.75vw,17.5px);
+    font-weight:400;
+    color:var(--ink);
+    line-height:2.0;
+    letter-spacing:-.01em;
+  }
+  .greeting-text p{margin:0}
+  .greeting-text p + p{margin-top:1.1em}
+  .greeting-sign{
+    display:flex;align-items:center;justify-content:flex-end;
+    gap:clamp(8px,1.3vw,14px);
+    margin:clamp(20px,3vw,30px) 0 0;
+  }
+  .greeting-sign::before{
+    content:"";flex:1;height:1px;
+    background:linear-gradient(90deg,rgba(27,58,92,0),var(--line));
+  }
+  .greeting-sign-role{
+    font-family:var(--serif);
+    font-size:clamp(15px,1.7vw,17px);
+    font-weight:700;
+    color:var(--navy);
+    letter-spacing:.1em;
+    line-height:1;
+  }
+  .greeting-sign img{
+    flex:none;
+    height:clamp(42px,5vw,54px);
+    width:auto;
+  }
 
   /* ───────── 저서 ───────── */
   .books{background:var(--cream)}
@@ -993,6 +1041,10 @@
     .support-card{padding:22px 18px}
     .support-receipt{padding:13px 15px;margin-bottom:22px}
     .support-receipt-text{font-size:13.5px}
+    .greeting{padding:22px 18px 20px}
+    .greeting-head h3{font-size:15.5px}
+    .greeting-head{margin-bottom:16px}
+    .greeting-sign img{height:40px}
     .support-btn{width:100%;justify-content:center;padding:16px 22px;font-size:15px}
     .support-account{padding:16px 16px}
     .support-account-num{font-size:15px}
@@ -1095,11 +1147,6 @@
         <div>
           <h3 class="profile-name">김강현 목사</h3>
           <p class="profile-role">라인바이블 대표 · 광신대학교 교수 · 사경회 전문강사</p>
-          <p class="profile-text">
-            성경을 ‘한 권의 책’으로 읽도록 돕는 일에 집중해 왔습니다. 구약과 신약의 흐름을
-            꿰뚫는 개관 강의와 통독 안내로, 처음 성경을 펼치는 분부터 오래 읽어 온 분까지
-            말씀 안에서 길을 찾도록 함께 걷습니다.
-          </p>
 
           <div class="cv-block">
             <h3>현직</h3>
@@ -1120,6 +1167,23 @@
           </div>
         </div>
       </div>
+
+      <section class="greeting" aria-labelledby="greeting-title">
+        <div class="greeting-head">
+          <h3 id="greeting-title">대표 인사말</h3>
+          <span class="rule" aria-hidden="true"></span>
+        </div>
+        <div class="greeting-text">
+          <p>성경을 가까이하고 싶지만 어디서부터, 어떻게 읽어야 할지 막막해하는 분들을 현장에서 많이 만났습니다. 라인바이블은 그 흩어진 말씀의 조각들을 하나의 흐름으로 이어 드리고 싶다는 마음에서 시작했습니다.</p>
+          <p>오랜 시간 국내외 개교회와 노회·지방회·연합회 등 다양한 현장을 성경으로 섬겨 오며, 말씀이 한 사람과 공동체를 세우는 힘을 보아 왔습니다. 앞으로도 사경회와 특강, 주일 메시지 등 말씀이 필요한 자리라면 기꺼이 함께하겠습니다.</p>
+          <p>교재 편찬과 온라인 말씀 콘텐츠를 통해 다음 세대와 선교 현장에 '성경의 사람'이 세워지는 일에도 힘을 보태겠습니다. 신앙의 선후배를, 부모와 자녀 세대를, 민족과 열방을 성경으로 잇는 이 걸음에 기도와 동역으로 함께해 주시길 바랍니다.</p>
+        </div>
+        <p class="greeting-sign">
+          <span class="greeting-sign-role">대표</span>
+          <img src="assets/signature-kimkanghyun.png" alt="김강현" width="1996" height="715">
+          <span class="greeting-sign-role">목사</span>
+        </p>
+      </section>
     </div>
   </section>
 
