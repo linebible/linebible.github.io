@@ -290,17 +290,83 @@
     background:radial-gradient(circle,rgba(201,162,39,.16),transparent 70%);
   }
   .creed .wrap{position:relative;z-index:2}
-  .creed-text{
-    font-family:var(--serif);
-    font-weight:700;
-    font-size:clamp(23px,3.6vw,32px);
-    line-height:1.5;
-    letter-spacing:-.02em;
-    color:var(--white);
-    margin:0;
+  .line-head{text-align:center;margin-bottom:clamp(26px,3.4vw,38px)}
+  .line-kicker{
+    font-size:11.5px;font-weight:500;letter-spacing:.24em;color:var(--gold-light);
+    text-transform:uppercase;
   }
-  .creed-text span{display:block}
-  .creed-text .accent{color:var(--gold-light)}
+  .line-title{
+    margin:10px 0 0;
+    font-family:var(--serif);font-weight:700;
+    font-size:clamp(22px,3.2vw,29px);
+    line-height:1.4;letter-spacing:-.01em;color:var(--white);
+  }
+  .line-title-en{color:var(--gold-light);letter-spacing:.08em}
+  .line-grid{
+    display:grid;
+    grid-template-columns:minmax(180px,230px) minmax(0,1fr);
+    gap:clamp(16px,2.6vw,30px);
+    align-items:stretch;
+  }
+  .line-tabs{display:flex;flex-direction:column;gap:10px}
+  .line-tab{
+    flex:1;
+    display:flex;align-items:center;gap:14px;
+    width:100%;padding:16px 20px;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,.15);
+    background:rgba(255,255,255,.05);
+    color:rgba(255,255,255,.82);
+    font:inherit;text-align:left;
+    cursor:pointer;
+    transition:background .25s ease,border-color .25s ease,color .25s ease,box-shadow .25s ease;
+  }
+  .line-tab:hover{background:rgba(255,255,255,.11);border-color:rgba(227,203,116,.55);color:#fff}
+  .line-tab:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
+  .line-tab.is-active{
+    background:var(--gold);
+    border-color:var(--gold);
+    color:var(--navy-deep);
+    box-shadow:0 20px 40px -26px rgba(0,0,0,.7);
+  }
+  .line-letter{
+    font-family:var(--serif);font-weight:800;
+    font-size:clamp(24px,2.6vw,30px);
+    line-height:1;letter-spacing:.02em;
+    color:var(--gold-light);min-width:1.05em;
+    transition:color .25s ease;
+  }
+  .line-tab.is-active .line-letter{color:var(--navy-deep)}
+  .line-word{
+    font-family:var(--sans);font-size:15px;font-weight:500;
+    letter-spacing:.1em;line-height:1;
+  }
+  .line-panels{position:relative;display:grid}
+  .line-panel{
+    grid-area:1 / 1;
+    display:flex;flex-direction:column;justify-content:center;
+    padding:clamp(24px,3.2vw,36px) clamp(22px,3.2vw,40px);
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,.13);
+    background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+    text-align:left;
+    opacity:0;visibility:hidden;transform:translateY(10px);
+    transition:opacity .35s ease,transform .35s ease,visibility .35s ease;
+  }
+  .line-panel.is-active{opacity:1;visibility:visible;transform:none}
+  .line-panel-eyebrow{
+    font-family:var(--serif);font-weight:700;
+    font-size:clamp(17px,2.1vw,21px);
+    letter-spacing:.05em;color:var(--gold-light);
+  }
+  .line-panel-text{
+    margin:14px 0 0;
+    font-family:var(--serif);font-weight:400;
+    font-size:clamp(16.5px,1.9vw,20px);
+    line-height:1.85;letter-spacing:-.01em;color:#F4F0E3;
+    word-break:keep-all;overflow-wrap:break-word;
+  }
+  .line-meaning .creed-sub{margin-top:clamp(26px,3.2vw,36px)}
   .creed-sub{
     max-width:620px;
     margin:22px auto 0;
@@ -1372,6 +1438,13 @@
     .resource-preview{flex-basis:190px}
     .gallery-grid{column-count:3;column-gap:14px}
   }
+  @media (max-width:760px){
+    .line-grid{grid-template-columns:1fr;gap:14px}
+    .line-tab{padding:13px 16px;border-radius:12px;gap:12px}
+    .line-word{font-size:14px}
+    .line-panel{padding:22px 20px;border-radius:16px}
+    .line-panel-text{font-size:16px;line-height:1.82}
+  }
   @media (max-width:560px){
     .wrap{padding:0 20px}
     .hero{padding-top:118px}
@@ -1392,6 +1465,10 @@
     .support-receipt{padding:13px 15px;margin-bottom:22px}
     .support-receipt-text{font-size:13.5px}
     .hero-actions{margin-top:26px}
+    .line-head{margin-bottom:24px}
+    .line-tab{padding:12px 15px}
+    .line-panel{padding:20px 18px}
+    .line-panel-text{font-size:15.5px;line-height:1.8}
     .hero-pdf-btn{width:100%;max-width:340px;padding:15px 20px;font-size:14.5px;gap:9px}
     .hero-pdf-btn svg{width:16px;height:16px}
     .pillars{margin-top:30px}
@@ -1509,10 +1586,47 @@
     </div>
   </section>
 
-  <!-- ══════ 이름의 뜻 ══════ -->
-  <section class="creed" aria-labelledby="creed-title">
+  <!-- ══════ 이름의 뜻 — L · I · N · E ══════ -->
+  <section class="creed line-meaning" id="line-meaning" aria-labelledby="creed-title">
     <div class="wrap">
-      <h2 class="creed-text" id="creed-title"><span>이으면 길입니다.</span><span class="accent">이어야 길입니다.</span></h2>
+      <div class="line-head">
+        <p class="line-kicker">NAME · 이름의 뜻</p>
+        <h2 class="line-title" id="creed-title"><span class="line-title-en">L · I · N · E</span> — 이름의 뜻</h2>
+      </div>
+      <div class="line-grid">
+        <div class="line-tabs" role="tablist" aria-orientation="vertical" aria-label="라인바이블 LINE 이름의 뜻">
+          <button class="line-tab is-active" id="line-tab-l" type="button" role="tab" aria-selected="true" aria-controls="line-panel-l" tabindex="0" data-line="l">
+            <span class="line-letter" aria-hidden="true">L</span><span class="line-word">Link</span>
+          </button>
+          <button class="line-tab" id="line-tab-i" type="button" role="tab" aria-selected="false" aria-controls="line-panel-i" tabindex="-1" data-line="i">
+            <span class="line-letter" aria-hidden="true">I</span><span class="line-word">Insight</span>
+          </button>
+          <button class="line-tab" id="line-tab-n" type="button" role="tab" aria-selected="false" aria-controls="line-panel-n" tabindex="-1" data-line="n">
+            <span class="line-letter" aria-hidden="true">N</span><span class="line-word">Next</span>
+          </button>
+          <button class="line-tab" id="line-tab-e" type="button" role="tab" aria-selected="false" aria-controls="line-panel-e" tabindex="-1" data-line="e">
+            <span class="line-letter" aria-hidden="true">E</span><span class="line-word">Everyone</span>
+          </button>
+        </div>
+        <div class="line-panels">
+          <article class="line-panel is-active" id="line-panel-l" role="tabpanel" aria-labelledby="line-tab-l" data-line="l">
+            <p class="line-panel-eyebrow">L · Link</p>
+            <p class="line-panel-text">단편적인 구절이 아니라 창세기부터 요한계시록까지 성경의 큰 줄거리를 하나로 잇습니다. 말씀이 삶과 일상으로 이어질 때, 비로소 걸어갈 길이 보입니다.</p>
+          </article>
+          <article class="line-panel" id="line-panel-i" role="tabpanel" aria-labelledby="line-tab-i" data-line="i" aria-hidden="true">
+            <p class="line-panel-eyebrow">I · Insight</p>
+            <p class="line-panel-text">지도와 역사·지리의 맥락 위에서 성경을 입체적으로 봅니다. 막연하던 본문이 한눈에 읽히고, 시대를 분별하는 말씀의 통찰이 열립니다.</p>
+          </article>
+          <article class="line-panel" id="line-panel-n" role="tabpanel" aria-labelledby="line-tab-n" data-line="n" aria-hidden="true">
+            <p class="line-panel-eyebrow">N · Next</p>
+            <p class="line-panel-text">오늘의 성도에서 멈추지 않고 다음 세대와 교회를 세웁니다. 가정과 교회, 선교 현장이 말씀 위에 든든히 서도록 다음 걸음을 준비합니다.</p>
+          </article>
+          <article class="line-panel" id="line-panel-e" role="tabpanel" aria-labelledby="line-tab-e" data-line="e" aria-hidden="true">
+            <p class="line-panel-eyebrow">E · Everyone</p>
+            <p class="line-panel-text">성경은 특정한 사람들만의 책이 아닙니다. 국경과 언어, 세대의 경계를 넘어 열방의 모든 이에게 말씀의 길을 열어 갑니다.</p>
+          </article>
+        </div>
+      </div>
       <p class="creed-sub">신앙의 선후배를, 부모 세대와 자녀 세대를, 민족과 열방을 성경으로 잇습니다.</p>
     </div>
   </section>
@@ -3277,6 +3391,51 @@
   });
 
   refreshVisible();
+})();
+</script>
+
+<script>
+/* 이름의 뜻 — L · I · N · E 세로 탭: 클릭·↑/↓ 방향키로 전환 */
+(function(){
+  var section=document.getElementById('line-meaning');
+  if(!section){return;}
+  var tablist=section.querySelector('[role="tablist"]');
+  var tabs=Array.prototype.slice.call(section.querySelectorAll('.line-tab'));
+  var panels=Array.prototype.slice.call(section.querySelectorAll('.line-panel'));
+  if(!tabs.length||!tablist){return;}
+
+  function select(index,focusTab){
+    index=(index+tabs.length)%tabs.length;
+    tabs.forEach(function(tab,i){
+      var on=(i===index);
+      tab.classList.toggle('is-active',on);
+      tab.setAttribute('aria-selected',on?'true':'false');
+      tab.setAttribute('tabindex',on?'0':'-1');
+      if(on&&focusTab){tab.focus();}
+    });
+    panels.forEach(function(panel,i){
+      var on=(i===index);
+      panel.classList.toggle('is-active',on);
+      if(on){panel.removeAttribute('aria-hidden');}
+      else{panel.setAttribute('aria-hidden','true');}
+    });
+  }
+
+  tabs.forEach(function(tab,i){
+    tab.addEventListener('click',function(){
+      select(i,false);
+      try{tab.focus({preventScroll:true});}catch(e){tab.focus();}
+    });
+  });
+
+  tablist.addEventListener('keydown',function(e){
+    var cur=tabs.indexOf(document.activeElement);
+    if(cur<0){return;}
+    if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();select(cur+1,true);}
+    else if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();select(cur-1,true);}
+    else if(e.key==='Home'){e.preventDefault();select(0,true);}
+    else if(e.key==='End'){e.preventDefault();select(tabs.length-1,true);}
+  });
 })();
 </script>
 </body>
