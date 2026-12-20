@@ -641,6 +641,22 @@
     font-size:11.5px;font-weight:500;letter-spacing:.08em;
     color:var(--gold-ink);white-space:nowrap;
   }
+  .books-group-head--note{flex-wrap:wrap}
+  .books-group-note{
+    margin:0;flex:0 1 auto;
+    display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:4px 10px;
+    font-family:var(--serif);
+    font-size:13.5px;font-weight:400;color:var(--navy-soft);
+    line-height:1.65;letter-spacing:-.01em;text-align:right;
+  }
+  .books-group-note a{
+    display:inline-flex;align-items:center;gap:4px;white-space:nowrap;
+    font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.02em;
+    color:var(--gold-ink);text-decoration:none;
+    border-bottom:1px solid rgba(201,162,39,.55);padding-bottom:1px;
+    transition:color .2s ease,border-color .2s ease;
+  }
+  .books-group-note a:hover{color:var(--navy);border-color:var(--navy)}
   .book-grid--single{grid-template-columns:minmax(0,460px)}
 
   /* ───────── 언론 ───────── */
@@ -1544,6 +1560,7 @@
     .support-account{padding:16px 16px}
     .support-account-num{font-size:15px}
     .books-group-head h3{font-size:15.5px}
+    .books-group-note{flex-basis:100%;justify-content:flex-start;text-align:left;font-size:13px;line-height:1.7}
     .book-grid--series{grid-template-columns:1fr}
     .book-grid--covers{grid-template-columns:1fr}
     .contact p{font-size:13.5px}
@@ -1849,9 +1866,10 @@
       </div>
 
       <div class="books-group">
-        <div class="books-group-head">
-          <h3>출간 중 · 예정</h3>
+        <div class="books-group-head books-group-head--note">
+          <h3>출간 예정</h3>
           <span class="rule"></span>
+          <p class="books-group-note">이 책들이 제때 세상에 나와 성도들의 손에 들릴 수 있도록 기도와 출판 후원으로 함께해 주세요. <a href="#support">사역 후원 <span aria-hidden="true">→</span></a></p>
         </div>
         <ul class="book-grid book-grid--series">
           <li class="book">
@@ -1866,7 +1884,7 @@
           <li class="book">
             <div class="book-info">
               <span class="book-title">『라인 따라 걷는 신약 지도』</span>
-              <span class="book-meta">출간 준비 중</span>
+              <span class="book-meta">출간 예정</span>
               <p class="book-desc">예수님의 생애부터 사도행전·서신서·요한계시록까지 신약 27권의 동선과 현대 지명을 따라가는 성경 지도 워크북</p>
             </div>
             <div class="book-links">
@@ -1876,7 +1894,7 @@
           <li class="book">
             <div class="book-info">
               <span class="book-title">『라인 따라 걷는 구약 지도』</span>
-              <span class="book-meta">출간 준비 중</span>
+              <span class="book-meta">출간 예정</span>
             </div>
             <div class="book-links">
               <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
@@ -1885,7 +1903,7 @@
           <li class="book">
             <div class="book-info">
               <span class="book-title">『라인 따라 걷는 중간사 지도』</span>
-              <span class="book-meta">출간 준비 중</span>
+              <span class="book-meta">출간 예정</span>
             </div>
             <div class="book-links">
               <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 중간사 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
