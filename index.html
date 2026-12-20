@@ -110,6 +110,20 @@
     margin:0 0 12px;
     line-height:1.35;
   }
+  h2.section-title .title-sub{
+    display:inline-block;
+    margin-left:16px;
+    padding-left:16px;
+    border-left:1px solid rgba(201,162,39,.55);
+    font-family:var(--sans);
+    font-size:clamp(13px,1.25vw,15px);
+    font-weight:500;
+    letter-spacing:.01em;
+    color:var(--gold-ink);
+    vertical-align:middle;
+    line-height:1.45;
+    white-space:nowrap;
+  }
   .section-lead{
     margin:0 0 40px;
     color:var(--ink-soft);
@@ -888,6 +902,8 @@
     border-top:1px dashed rgba(27,58,92,.16);
     font-size:13px;font-weight:500;color:var(--gold-ink);line-height:1.7;
   }
+  .support-account-caution .red-bold,
+  .support-badge .red-bold{color:#B91C1C;font-weight:800}
 
   /* ───────── 사역 일정 ───────── */
   .schedule{background:var(--cream)}
@@ -1454,6 +1470,7 @@
     .line-panel-text{font-size:16px;line-height:1.82}
   }
   @media (max-width:640px){
+    h2.section-title .title-sub{display:block;margin:6px 0 0;padding:0;border:0;white-space:normal}
     .support-btn{width:100%;justify-content:center}
     .support-badge{width:auto;margin:4px auto 0;justify-content:center;gap:6px}
     .support-badge::before{top:-7px;left:50%;transform:translateX(-50%) rotate(45deg);border:0;border-top:1px solid rgba(201,162,39,.55);border-left:1px solid rgba(201,162,39,.55);border-top-left-radius:2px}
@@ -2325,7 +2342,7 @@
               <circle class="badge-disc" cx="12" cy="12" r="12"/>
               <path class="badge-check" d="M6.7 12.4l3.5 3.5 7.1-7.6" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            기부금 영수증 발급 가능
+            기부금 영수증 발급 <strong class="red-bold">가능</strong>
           </span>
         </div>
         <p class="support-note">
@@ -2335,7 +2352,7 @@
         <div class="support-account">
           <span class="support-account-label">일반 계좌 안내</span>
           <p class="support-account-num">NH농협 <span class="num">301-0394-2241-11</span> <span class="support-account-holder">(예금주: 라인바이블)</span></p>
-          <p class="support-account-caution">기부금 영수증 처리를 원하실 경우 반드시 위 미션펀드를 통해 후원해 주세요.</p>
+          <p class="support-account-caution">일반 계좌 입금은 기부금 영수증 발급이 <strong class="red-bold">불가</strong>합니다. 기부금 영수증 처리를 원하실 경우 반드시 위 미션펀드를 통해 후원해 주세요.</p>
         </div>
       </div>
     </div>
@@ -2345,7 +2362,7 @@
   <section class="schedule" id="schedule" aria-labelledby="schedule-title">
     <div class="wrap">
       <p class="kicker">Ministry Schedule</p>
-      <h2 class="section-title" id="schedule-title">2026–2027 사역 일정</h2>
+      <h2 class="section-title" id="schedule-title">2026–2027 사역 일정 <span class="title-sub">기도로 사역을 이어주세요</span></h2>
       <p class="section-lead">초청 가능 일정 확인 및 문의는 아래 신청서를 이용해 주세요.</p>
 
       <div class="schedule-group">
@@ -2380,7 +2397,7 @@
           </li>
           <li class="schedule-item" data-start="2027-03-12" data-end="2027-03-14">
             <span class="schedule-date">2027. 3. 12.(금) ~ 3. 14.(주일)</span>
-            <span class="schedule-event"><strong>[중국]</strong> <strong>동관한인교회 집회</strong> <span class="schedule-place">(정성수 목사)</span></span>
+            <span class="schedule-event"><strong>[중국]</strong> <strong>동관한인교회 사경회</strong> <span class="schedule-place">(정성수 목사)</span></span>
           </li>
         </ol>
       </div>
@@ -2628,7 +2645,7 @@
             <span class="curriculum-no">01</span>
             <span class="curriculum-badge">4회 과정 · 별도</span>
           </div>
-          <h3 class="curriculum-title">구약 개관 사경회</h3>
+          <h3 class="curriculum-title">구약 사경회</h3>
           <p class="curriculum-desc">창세기부터 말라기까지 구약 39권의 큰 흐름을 성경 지도 위에 따라가며, 역사와 지리를 하나로 통합해 잇는 4회 개관 강의입니다.</p>
           <dl class="curriculum-meta">
             <div><dt>대상</dt><dd>개교회(전교인·부서), 노회·지방회·연합회, 교사·제직·청년·신우회</dd></div>
@@ -2642,7 +2659,7 @@
             <span class="curriculum-no">02</span>
             <span class="curriculum-badge">4회 과정 · 별도</span>
           </div>
-          <h3 class="curriculum-title">신약 개관 사경회</h3>
+          <h3 class="curriculum-title">신약 사경회</h3>
           <p class="curriculum-desc">예수님의 생애부터 사도행전·서신서·요한계시록까지, 신약 27권의 흐름을 복음서 → 사도행전 → 서신서 → 계시록 순으로 성경 지도 위에 잇는 4회 개관 강의입니다.</p>
           <dl class="curriculum-meta">
             <div><dt>대상</dt><dd>개교회(전교인·부서), 노회·지방회·연합회, 교사·제직·청년·신우회</dd></div>
