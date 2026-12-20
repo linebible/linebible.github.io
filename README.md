@@ -1,12 +1,12 @@
 # 라인바이블 (Line Bible)
 
-성경과 잇고, 성경으로 이어가는 성경 사역 전문기관.
+성경에 잇고, 성경으로 잇기, 이으면 길이다!
 
 성경 사역 전문기관 라인바이블의 공식 소개 페이지입니다.
 → https://linebible.github.io/
 
 - 대표: 김강현 목사 (광신대학교 교수 · 사경회 전문강사)
-- 고유번호: 216-82-76760 (임의단체 승인 2026. 12. 9.)
+- 고유번호: 216-82-76760 (승인 단체 · 2026. 12. 9.)
 - 사경회·강의 문의: biblelover@kakao.com
 - 사경회·세미나·특강·메시지 초청 신청서: https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform
 
