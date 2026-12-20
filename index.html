@@ -280,7 +280,7 @@
     background:linear-gradient(165deg,var(--navy) 0%,var(--navy-deep) 100%);
     color:var(--white);
     text-align:center;
-    padding:clamp(50px,6.5vw,76px) 0;
+    padding:clamp(60px,7.4vw,90px) 0 clamp(52px,6.4vw,74px);
     overflow:hidden;
   }
   .creed::before{
@@ -290,18 +290,6 @@
     background:radial-gradient(circle,rgba(201,162,39,.16),transparent 70%);
   }
   .creed .wrap{position:relative;z-index:2}
-  .line-head{text-align:center;margin-bottom:clamp(26px,3.4vw,38px)}
-  .line-kicker{
-    font-size:11.5px;font-weight:500;letter-spacing:.24em;color:var(--gold-light);
-    text-transform:uppercase;
-  }
-  .line-title{
-    margin:10px 0 0;
-    font-family:var(--serif);font-weight:700;
-    font-size:clamp(22px,3.2vw,29px);
-    line-height:1.4;letter-spacing:-.01em;color:var(--white);
-  }
-  .line-title-en{color:var(--gold-light);letter-spacing:.08em}
   .line-grid{
     display:grid;
     grid-template-columns:minmax(180px,230px) minmax(0,1fr);
@@ -331,16 +319,25 @@
   }
   .line-letter{
     font-family:var(--serif);font-weight:800;
-    font-size:clamp(24px,2.6vw,30px);
+    font-size:clamp(26px,2.8vw,32px);
     line-height:1;letter-spacing:.02em;
     color:var(--gold-light);min-width:1.05em;
     transition:color .25s ease;
   }
   .line-tab.is-active .line-letter{color:var(--navy-deep)}
+  .line-tab-copy{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
   .line-word{
     font-family:var(--sans);font-size:15px;font-weight:500;
     letter-spacing:.1em;line-height:1;
   }
+  .line-hint{
+    font-family:var(--sans);font-size:11.5px;font-weight:500;
+    letter-spacing:.1em;line-height:1;
+    color:rgba(227,203,116,.72);
+    transition:color .25s ease;
+  }
+  .line-tab:hover .line-hint{color:rgba(246,241,228,.86)}
+  .line-tab.is-active .line-hint{color:rgba(20,44,70,.72)}
   .line-panels{position:relative;display:grid}
   .line-panel{
     grid-area:1 / 1;
@@ -837,17 +834,28 @@
   .support-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
   .support-btn .arr{font-size:15px;font-weight:400}
   .support-badge{
+    position:relative;
     display:inline-flex;align-items:center;gap:8px;
-    padding:12px 20px;
-    border-radius:999px;
-    background:var(--navy);
-    border:1.5px solid var(--navy);
-    color:var(--gold-light);
+    padding:10px 16px;
+    border-radius:12px;
+    background:#FAF3DC;
+    border:1px solid rgba(201,162,39,.55);
+    color:var(--navy);
     font-size:14.5px;font-weight:700;letter-spacing:-.01em;
     line-height:1.4;white-space:nowrap;
-    box-shadow:0 14px 28px -20px rgba(20,44,70,.75);
   }
-  .support-badge svg{width:17px;height:17px;flex:none}
+  .support-badge::before{
+    content:"";position:absolute;left:-7px;top:50%;
+    width:12px;height:12px;
+    background:#FAF3DC;
+    border-left:1px solid rgba(201,162,39,.55);
+    border-bottom:1px solid rgba(201,162,39,.55);
+    border-bottom-left-radius:2px;
+    transform:translateY(-50%) rotate(45deg);
+  }
+  .support-badge svg{width:20px;height:20px;flex:none}
+  .support-badge .badge-disc{fill:var(--gold)}
+  .support-badge .badge-check{stroke:var(--navy-deep)}
   .support-note{
     margin:14px 0 0;
     font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.75;
@@ -1445,6 +1453,11 @@
     .line-panel{padding:22px 20px;border-radius:16px}
     .line-panel-text{font-size:16px;line-height:1.82}
   }
+  @media (max-width:640px){
+    .support-btn{width:100%;justify-content:center}
+    .support-badge{width:auto;margin:4px auto 0;justify-content:center;gap:6px}
+    .support-badge::before{top:-7px;left:50%;transform:translateX(-50%) rotate(45deg);border:0;border-top:1px solid rgba(201,162,39,.55);border-left:1px solid rgba(201,162,39,.55);border-top-left-radius:2px}
+  }
   @media (max-width:560px){
     .wrap{padding:0 20px}
     .hero{padding-top:118px}
@@ -1465,7 +1478,6 @@
     .support-receipt{padding:13px 15px;margin-bottom:22px}
     .support-receipt-text{font-size:13.5px}
     .hero-actions{margin-top:26px}
-    .line-head{margin-bottom:24px}
     .line-tab{padding:12px 15px}
     .line-panel{padding:20px 18px}
     .line-panel-text{font-size:15.5px;line-height:1.8}
@@ -1501,7 +1513,7 @@
     .gallery-item{margin-bottom:12px}
     .gallery-meta{padding:9px 10px 11px}
     .gallery-caption{font-size:12.5px}
-    .support-badge{width:100%;justify-content:center;padding:11px 16px;font-size:13.5px}
+    .support-badge{font-size:13.5px}
     .lightbox{padding:12px}
     .lightbox-btn{width:42px;height:42px;font-size:24px}
     .lightbox-close{top:12px;right:12px}
@@ -1587,25 +1599,21 @@
   </section>
 
   <!-- ══════ 이름의 뜻 — L · I · N · E ══════ -->
-  <section class="creed line-meaning" id="line-meaning" aria-labelledby="creed-title">
+  <section class="creed line-meaning" id="line-meaning" aria-label="L·I·N·E — 이름의 뜻">
     <div class="wrap">
-      <div class="line-head">
-        <p class="line-kicker">NAME · 이름의 뜻</p>
-        <h2 class="line-title" id="creed-title"><span class="line-title-en">L · I · N · E</span> — 이름의 뜻</h2>
-      </div>
       <div class="line-grid">
         <div class="line-tabs" role="tablist" aria-orientation="vertical" aria-label="라인바이블 LINE 이름의 뜻">
           <button class="line-tab is-active" id="line-tab-l" type="button" role="tab" aria-selected="true" aria-controls="line-panel-l" tabindex="0" data-line="l">
-            <span class="line-letter" aria-hidden="true">L</span><span class="line-word">Link</span>
+            <span class="line-letter" aria-hidden="true">L</span><span class="line-tab-copy"><span class="line-word">Link</span><span class="line-hint" aria-hidden="true">누르기</span></span>
           </button>
           <button class="line-tab" id="line-tab-i" type="button" role="tab" aria-selected="false" aria-controls="line-panel-i" tabindex="-1" data-line="i">
-            <span class="line-letter" aria-hidden="true">I</span><span class="line-word">Insight</span>
+            <span class="line-letter" aria-hidden="true">I</span><span class="line-tab-copy"><span class="line-word">Insight</span><span class="line-hint" aria-hidden="true">누르기</span></span>
           </button>
           <button class="line-tab" id="line-tab-n" type="button" role="tab" aria-selected="false" aria-controls="line-panel-n" tabindex="-1" data-line="n">
-            <span class="line-letter" aria-hidden="true">N</span><span class="line-word">Next</span>
+            <span class="line-letter" aria-hidden="true">N</span><span class="line-tab-copy"><span class="line-word">Next</span><span class="line-hint" aria-hidden="true">누르기</span></span>
           </button>
           <button class="line-tab" id="line-tab-e" type="button" role="tab" aria-selected="false" aria-controls="line-panel-e" tabindex="-1" data-line="e">
-            <span class="line-letter" aria-hidden="true">E</span><span class="line-word">Everyone</span>
+            <span class="line-letter" aria-hidden="true">E</span><span class="line-tab-copy"><span class="line-word">Everyone</span><span class="line-hint" aria-hidden="true">누르기</span></span>
           </button>
         </div>
         <div class="line-panels">
@@ -2313,11 +2321,11 @@
             미션펀드 정기 · 일시 후원하기 <span class="arr" aria-hidden="true">↗</span>
           </a>
           <span class="support-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3z"/>
-              <path d="M9 8h6"/><path d="M9 12h6"/><path d="M9 16h3"/>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle class="badge-disc" cx="12" cy="12" r="12"/>
+              <path class="badge-check" d="M6.7 12.4l3.5 3.5 7.1-7.6" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            기부금 영수증 발급
+            기부금 영수증 발급 가능
           </span>
         </div>
         <p class="support-note">
