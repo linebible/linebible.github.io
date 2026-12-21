@@ -18,7 +18,7 @@
 | `assets/logo-square-512.png` | 정사각 로고 (512×512 원본) |
 | `assets/logo-mark-256.png` | 파비콘용 로고 마크 |
 | `assets/apple-touch-icon.png` | iOS 홈 화면 아이콘 |
-| `assets/logo-wide-transparent.png` | 손글씨 로고 (투명 배경) |
+| `assets/logo-wide-transparent.png` | 공식 로고 LineBible 워드마크 (투명 배경, 971×181) |
 | `assets/og-1200x630.png` | 카카오톡·SNS 링크 미리보기 카드 |
 
 GitHub Pages: `main` 브랜치 루트(`/`)에서 게시합니다.
