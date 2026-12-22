@@ -1,0 +1,2775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) — LineBible site analytics (GA4). Visible only in the admin dashboard; no counter is shown on the page. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J7QP616RJY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J7QP616RJY');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LineBible — Connected to the Word, Continuing with the Word</title>
+<meta name="description" content="LineBible is a Bible ministry connecting people to the whole Word of God — from Genesis to Revelation — through Bible overview lectures, Bible conferences, online Word content, and study resources. Director of LineBible · Rev. Kang-Hyun Kim · Professor, Kwangshin University · Bible Conference Speaker.">
+<meta name="author" content="Kang-Hyun Kim">
+<meta name="theme-color" content="#1B3A5C">
+<link rel="canonical" href="https://linebible.github.io/en/">
+<link rel="alternate" hreflang="ko" href="https://linebible.github.io/">
+<link rel="alternate" hreflang="en" href="https://linebible.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://linebible.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:site_name" content="LineBible">
+<meta property="og:title" content="LineBible — Connected to the Word, Continuing with the Word">
+<meta property="og:description" content="Where We Connect, There Is the Way! Bible overview lectures, Bible conferences, online Word content, and study resources. Director of LineBible · Rev. Kang-Hyun Kim · Professor, Kwangshin University · Bible Conference Speaker.">
+<meta property="og:image" content="https://linebible.github.io/assets/og-en-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://linebible.github.io/en/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LineBible — Connected to the Word, Continuing with the Word">
+<meta name="twitter:description" content="Where We Connect, There Is the Way! Bible ministry — Bible overview lectures, Bible conferences, online Word content, and study resources.">
+<meta name="twitter:image" content="https://linebible.github.io/assets/og-en-1200x630.png">
+
+<link rel="icon" type="image/png" sizes="256x256" href="../assets/logo-mark-256.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+
+<style>
+  :root{
+    --navy:#1B3A5C;
+    --navy-deep:#142C46;
+    --navy-soft:#33587C;
+    --cream:#F6F1E4;
+    --cream-deep:#EFE7D5;
+    --gold:#C9A227;
+    --gold-ink:#8A6D0F;
+    --gold-light:#E3CB74;
+    --white:#FFFFFF;
+    --ink:#22303C;
+    --ink-soft:#5B6B7A;
+    --line:rgba(27,58,92,.14);
+    --shadow:0 18px 45px -28px rgba(20,44,70,.45);
+    --radius:18px;
+    --serif:"Cormorant Garamond","Noto Serif KR",Georgia,"Times New Roman",serif;
+    --sans:"Inter","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  }
+
+  *,*::before,*::after{box-sizing:border-box}
+
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:70px}
+
+  body{
+    margin:0;
+    font-family:var(--sans);
+    font-weight:400;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.78;
+    letter-spacing:0;
+    -webkit-font-smoothing:antialiased;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+  }
+
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+
+  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 24px}
+  .narrow{max-width:820px}
+
+  /* ───────── 공통 타이포 ───────── */
+  .kicker{
+    display:inline-block;
+    font-family:var(--sans);
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin:0 0 14px;
+  }
+  .kicker::before{
+    content:"";
+    display:inline-block;
+    width:22px;height:1px;
+    background:var(--gold);
+    vertical-align:middle;
+    margin-right:10px;
+  }
+  h2.section-title{
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:clamp(28px,3.6vw,40px);
+    color:var(--navy);
+    letter-spacing:-.01em;
+    margin:0 0 12px;
+    line-height:1.35;
+  }
+  h2.section-title .title-sub{
+    display:inline-block;
+    margin-left:16px;
+    padding-left:16px;
+    border-left:1px solid rgba(201,162,39,.55);
+    font-family:var(--sans);
+    font-size:clamp(13px,1.25vw,15px);
+    font-weight:500;
+    letter-spacing:.01em;
+    color:var(--gold-ink);
+    vertical-align:middle;
+    line-height:1.45;
+    white-space:nowrap;
+  }
+  .section-lead{
+    margin:0 0 40px;
+    color:var(--ink-soft);
+    font-size:16px;
+    font-weight:300;
+    letter-spacing:0;
+    max-width:660px;
+  }
+
+  section{padding:clamp(64px,9vw,104px) 0}
+
+  /* ───────── 헤더 ───────── */
+  .site-head{
+    position:absolute;top:0;left:0;right:0;
+    z-index:20;
+    padding:22px 0;
+  }
+  .site-head .wrap{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .brand{
+    display:flex;align-items:center;gap:11px;
+    font-family:var(--serif);font-weight:700;
+    color:var(--navy);font-size:16px;letter-spacing:-.01em;
+  }
+  .brand span small{display:block;font-family:var(--sans);font-weight:500;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-ink);line-height:1.6}
+  .head-link{
+    font-size:13.5px;font-weight:500;color:var(--navy);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:8px 18px;
+    background:rgba(255,255,255,.55);
+    transition:.25s ease;
+  }
+  .head-link:hover{background:var(--navy);color:var(--white);border-color:var(--navy)}
+  .head-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+  .head-link--gold{border-color:rgba(201,162,39,.55);color:var(--gold-ink);background:rgba(253,247,226,.9)}
+  .head-link--gold:hover{background:var(--gold);border-color:var(--gold);color:var(--navy-deep)}
+  .head-link--en{font-weight:700;letter-spacing:.08em;padding-left:15px;padding-right:15px;border-color:rgba(27,58,92,.45);background:rgba(255,255,255,.8)}
+
+  /* ───────── 히어로 ───────── */
+  .hero{
+    position:relative;
+    padding:clamp(130px,17vw,190px) 0 clamp(64px,8vw,96px);
+    background:
+      radial-gradient(120% 90% at 50% -10%, #FFFDF7 0%, rgba(255,253,247,0) 62%),
+      linear-gradient(180deg,var(--cream) 0%, var(--cream-deep) 100%);
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";
+    position:absolute;left:50%;bottom:-1px;transform:translateX(-50%);
+    width:min(1080px,92%);height:1px;
+    background:linear-gradient(90deg,transparent,var(--line),transparent);
+  }
+  .hero-inner{text-align:center;position:relative;z-index:2}
+  .hero-logo{
+    width:clamp(260px,46vw,420px);
+    height:auto;
+    margin:0 auto 26px;
+    filter:drop-shadow(0 12px 22px rgba(27,58,92,.10));
+  }
+  .hero h1{
+    font-family:var(--serif);
+    font-weight:800;
+    font-size:clamp(30px,5.4vw,46px);
+    color:var(--navy);
+    letter-spacing:-.03em;
+    margin:0 0 6px;
+    line-height:1.25;
+  }
+  .hero h1 em{
+    font-style:normal;
+    font-family:var(--sans);
+    font-weight:400;
+    font-size:.44em;
+    letter-spacing:.3em;
+    text-transform:uppercase;
+    color:var(--gold);
+    display:block;
+    margin-top:12px;
+  }
+  .tagline{
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:clamp(22px,3.3vw,33px);
+    color:var(--navy);
+    margin:26px 0 0;
+    line-height:1.42;
+    letter-spacing:0;
+  }
+  .tagline span{display:block}
+  .hero-desc{
+    max-width:660px;
+    margin:22px auto 0;
+    font-size:16px;
+    font-weight:300;
+    color:var(--ink-soft);
+    line-height:1.9;
+  }
+  .hero-actions{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:12px;
+    margin:32px 0 0;
+  }
+  .hero-pdf-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:11px;
+    padding:17px 36px;
+    border-radius:999px;
+    background:var(--gold);
+    color:var(--navy-deep);
+    font-size:16px;font-weight:700;
+    letter-spacing:.01em;
+    white-space:nowrap;
+    box-shadow:0 18px 36px -22px rgba(138,109,15,.65);
+    transition:.28s ease;
+  }
+  .hero-pdf-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .hero-pdf-btn:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+  .hero-pdf-btn svg{width:17px;height:17px;flex:none}
+  .hero-pdf-btn .arr{font-size:15px;font-weight:400;margin-left:-2px}
+  .hero-trial-btn{background:var(--navy);color:#FDF9EF;box-shadow:0 18px 36px -22px rgba(20,44,70,.7)}
+  .hero-trial-btn:hover{background:var(--navy-deep);color:#FDF9EF}
+  .hero-invite-btn{background:rgba(255,255,255,.45);color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(27,58,92,.5)}
+  .hero-invite-btn:hover{background:var(--navy);color:#FDF9EF;box-shadow:inset 0 0 0 1.5px var(--navy),0 18px 36px -22px rgba(20,44,70,.7)}
+  .badges{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:8px;
+    margin:30px 0 0;
+    padding:0;list-style:none;
+  }
+  .badges li{
+    font-size:12.5px;
+    color:var(--navy);
+    background:rgba(255,255,255,.72);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:6px 15px;
+    letter-spacing:-.01em;
+  }
+  .badges li.gold{
+    border-color:rgba(201,162,39,.45);
+    color:#8A6D0F;
+    background:rgba(253,247,226,.9);
+  }
+  .pillars{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+    margin:38px auto 0;
+    max-width:860px;
+    padding:0;list-style:none;
+  }
+  .pillars li{
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.08);
+    border-radius:14px;
+    padding:20px 12px;
+    font-size:13.5px;
+    font-weight:500;
+    color:var(--navy);
+    box-shadow:var(--shadow);
+    line-height:1.5;
+  }
+  .pillars li b{
+    display:block;
+    font-family:var(--serif);
+    color:var(--gold);
+    font-size:11px;
+    letter-spacing:.2em;
+    font-weight:700;
+    margin-bottom:8px;
+  }
+
+  /* ───────── 이름의 뜻 ───────── */
+  .creed{
+    position:relative;
+    background:linear-gradient(165deg,var(--navy) 0%,var(--navy-deep) 100%);
+    color:var(--white);
+    text-align:center;
+    padding:clamp(60px,7.4vw,90px) 0 clamp(52px,6.4vw,74px);
+    overflow:hidden;
+  }
+  .creed::before{
+    content:"";
+    position:absolute;top:-170px;left:50%;transform:translateX(-50%);
+    width:min(620px,90%);height:340px;border-radius:50%;
+    background:radial-gradient(circle,rgba(201,162,39,.16),transparent 70%);
+  }
+  .creed .wrap{position:relative;z-index:2}
+  .line-grid{
+    display:grid;
+    grid-template-columns:minmax(180px,230px) minmax(0,1fr);
+    gap:clamp(16px,2.6vw,30px);
+    align-items:stretch;
+  }
+  .line-tabs{display:flex;flex-direction:column;gap:10px}
+  .line-tab{
+    flex:1;
+    display:flex;align-items:center;gap:14px;
+    width:100%;padding:16px 20px;
+    border-radius:14px;
+    border:1px solid rgba(255,255,255,.15);
+    background:rgba(255,255,255,.05);
+    color:rgba(255,255,255,.82);
+    font:inherit;text-align:left;
+    cursor:pointer;
+    transition:background .25s ease,border-color .25s ease,color .25s ease,box-shadow .25s ease;
+  }
+  .line-tab:hover{background:rgba(255,255,255,.11);border-color:rgba(227,203,116,.55);color:#fff}
+  .line-tab:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
+  .line-tab.is-active{
+    background:var(--gold);
+    border-color:var(--gold);
+    color:var(--navy-deep);
+    box-shadow:0 20px 40px -26px rgba(0,0,0,.7);
+  }
+  .line-letter{
+    font-family:var(--serif);font-weight:800;
+    font-size:clamp(26px,2.8vw,32px);
+    line-height:1;letter-spacing:.02em;
+    color:var(--gold-light);min-width:1.05em;
+    transition:color .25s ease;
+  }
+  .line-tab.is-active .line-letter{color:var(--navy-deep)}
+  .line-tab-copy{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
+  .line-word{
+    font-family:var(--sans);font-size:15px;font-weight:500;
+    letter-spacing:.1em;line-height:1;
+  }
+  .line-hint{
+    font-family:var(--sans);font-size:11.5px;font-weight:500;
+    letter-spacing:.1em;line-height:1;
+    color:rgba(227,203,116,.72);
+    transition:color .25s ease;
+  }
+  .line-tab:hover .line-hint{color:rgba(246,241,228,.86)}
+  .line-tab.is-active .line-hint{color:rgba(20,44,70,.72)}
+  .line-panels{position:relative;display:grid}
+  .line-panel{
+    grid-area:1 / 1;
+    display:flex;flex-direction:column;justify-content:center;
+    padding:clamp(24px,3.2vw,36px) clamp(22px,3.2vw,40px);
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,.13);
+    background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+    text-align:left;
+    opacity:0;visibility:hidden;transform:translateY(10px);
+    transition:opacity .35s ease,transform .35s ease,visibility .35s ease;
+  }
+  .line-panel.is-active{opacity:1;visibility:visible;transform:none}
+  .line-panel-eyebrow{
+    font-family:var(--serif);font-weight:700;
+    font-size:clamp(17px,2.1vw,21px);
+    letter-spacing:.05em;color:var(--gold-light);
+  }
+  .line-panel-text{
+    margin:14px 0 0;
+    font-family:var(--serif);font-weight:400;
+    font-size:clamp(16.5px,1.9vw,20px);
+    line-height:1.85;letter-spacing:-.01em;color:#F4F0E3;
+    word-break:keep-all;overflow-wrap:break-word;
+  }
+  .line-meaning .creed-sub{margin-top:clamp(26px,3.2vw,36px)}
+  .creed-sub{
+    max-width:620px;
+    margin:22px auto 0;
+    font-size:clamp(13.5px,1.7vw,15px);
+    font-weight:300;
+    color:rgba(255,255,255,.74);
+    line-height:1.95;
+    letter-spacing:-.01em;
+  }
+  .creed-sub::before{
+    content:"";
+    display:block;
+    width:28px;height:1px;
+    margin:0 auto 20px;
+    background:var(--gold);
+    opacity:.75;
+  }
+
+  /* ───────── 대표 프로필 ───────── */
+  .profile{background:var(--white)}
+  .profile .kicker{margin-bottom:18px}
+  .profile-grid{
+    display:grid;
+    grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);
+    gap:clamp(28px,5vw,64px);
+    align-items:start;
+  }
+  .portrait-card{
+    position:relative;
+    border-radius:var(--radius);
+    overflow:hidden;
+    background:var(--cream);
+    box-shadow:0 30px 60px -40px rgba(20,44,70,.55);
+    border:1px solid rgba(27,58,92,.07);
+  }
+  .portrait-card img{
+    width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 16%;
+  }
+  .photo-action{
+    margin-top:14px;
+    display:flex;align-items:center;justify-content:center;gap:9px;
+    width:100%;
+    padding:13px 16px;
+    border-radius:12px;
+    border:1px solid var(--navy);
+    color:var(--navy);
+    background:var(--white);
+    font-size:13.5px;font-weight:500;
+    transition:.25s ease;
+  }
+  .photo-action:hover{background:var(--navy);color:var(--white)}
+  .photo-action svg{width:15px;height:15px}
+
+  .profile-name{
+    font-family:var(--serif);
+    font-size:clamp(32px,4.2vw,44px);
+    font-weight:700;
+    color:var(--navy);
+    margin:0 0 8px;
+    letter-spacing:-.01em;
+    line-height:1.2;
+  }
+  .cv-block + .cv-block{margin-top:26px}
+  .cv-block h3{
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--navy);
+    margin:0 0 12px;
+    padding-bottom:10px;
+    border-bottom:1px solid var(--line);
+  }
+  .cv-list{list-style:none;margin:0;padding:0}
+  .cv-list li{
+    position:relative;
+    padding-left:16px;
+    font-size:14.5px;
+    color:var(--ink);
+    line-height:1.8;
+  }
+  .cv-list li::before{
+    content:"";
+    position:absolute;left:0;top:.85em;
+    width:5px;height:5px;border-radius:50%;
+    background:var(--gold-light);
+  }
+  .cv-list li small{color:var(--ink-soft);font-weight:300}
+
+  /* ───────── 대표 인사말 ───────── */
+  .greeting{
+    margin-top:clamp(36px,5vw,56px);
+    padding:clamp(26px,4.4vw,50px) clamp(22px,4.8vw,58px) clamp(24px,3.6vw,40px);
+    background:linear-gradient(180deg,#FFFDF7 0%,#F8F2E4 100%);
+    border:1px solid rgba(27,58,92,.09);
+    border-top:3px solid var(--gold);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+  }
+  .greeting-text{
+    margin:0;
+    max-width:900px;
+    font-family:var(--serif);
+    font-size:clamp(16px,1.5vw,18px);
+    font-weight:400;
+    color:var(--ink);
+    line-height:1.9;
+    letter-spacing:0;
+  }
+  .greeting-text p{margin:0}
+  .greeting-text p + p{margin-top:1.1em}
+  .greeting-sign{
+    display:flex;align-items:center;justify-content:flex-end;
+    gap:clamp(8px,1.3vw,14px);
+    margin:clamp(20px,3vw,30px) 0 0;
+  }
+  .greeting-sign::before{
+    content:"";flex:1;height:1px;
+    background:linear-gradient(90deg,rgba(27,58,92,0),var(--line));
+  }
+  .greeting-sign img{
+    flex:none;
+    height:clamp(30px,2.6vw,32px);
+    width:auto;
+  }
+
+  /* ───────── 저서 ───────── */
+  .books{background:var(--cream)}
+  .book-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(258px,1fr));
+    gap:14px;
+    padding:0;margin:0;list-style:none;
+  }
+  .book{
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.08);
+    border-left:3px solid var(--gold);
+    border-radius:12px;
+    padding:22px 22px 20px;
+    box-shadow:0 12px 28px -24px rgba(20,44,70,.5);
+    display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+    transition:transform .3s ease, box-shadow .3s ease;
+  }
+  .book:hover{transform:translateY(-3px);box-shadow:0 22px 40px -26px rgba(20,44,70,.5)}
+  .book-title{
+    font-family:var(--serif);
+    font-size:19px;
+    font-weight:700;
+    color:var(--navy);
+    line-height:1.5;
+    letter-spacing:-.01em;
+  }
+  .book-title.en{
+    font-family:var(--sans);
+    font-size:14.5px;
+    font-weight:500;
+    line-height:1.6;
+  }
+  .book-meta{
+    font-size:11.5px;
+    font-weight:500;
+    letter-spacing:.04em;
+    color:var(--gold-ink);
+    text-transform:uppercase;
+  }
+  .book-meta.muted{color:var(--ink-soft)}
+  .book-info{display:flex;flex-direction:column;gap:8px}
+  .book-desc{
+    margin:0;
+    font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.65;
+  }
+  /* 표지가 있는 저서 카드 — 좌측 세로형 표지 + 우측 제목·버튼 */
+  .book--cover{
+    flex-direction:row;align-items:flex-start;justify-content:flex-start;
+    gap:15px;padding:18px 17px 16px 17px;
+  }
+  .book-cover{
+    flex:0 0 88px;width:88px;position:relative;
+    border-radius:2px 4px 4px 2px;overflow:hidden;background:var(--white);
+    box-shadow:0 1px 2px rgba(20,44,70,.28), 0 13px 20px -12px rgba(20,44,70,.55);
+  }
+  .book-cover::after{
+    content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
+    box-shadow:inset 6px 0 6px -5px rgba(0,0,0,.34), inset 0 0 0 1px rgba(20,44,70,.10);
+  }
+  .book-cover img{width:100%;height:auto;display:block}
+  .book-body{
+    flex:1 1 auto;min-width:0;
+    display:flex;flex-direction:column;justify-content:space-between;gap:11px;
+  }
+  .book--cover .book-title{font-size:18px;line-height:1.35}
+  .book--cover .book-title.en{font-size:14px;line-height:1.45}
+  .book--cover .book-links{gap:5px}
+  .book--cover .book-link{font-size:11px;padding:4px 9px}
+  .book--cover .book-link-label{font-size:10px;padding:4px 8px}
+  .book-links{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+  .book-link{
+    display:inline-flex;align-items:center;gap:4px;
+    font-family:var(--sans);
+    font-size:11.5px;font-weight:500;letter-spacing:.02em;
+    color:var(--navy);
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.22);
+    border-radius:999px;
+    padding:5px 11px;
+    line-height:1.4;
+    transition:background .2s ease,color .2s ease,border-color .2s ease;
+  }
+  .book-link:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
+  .book-link .arr{font-size:10px;opacity:.55;line-height:1}
+  .book-link.kakao{border-color:rgba(201,162,39,.55);color:var(--gold-ink)}
+  .book-link.kakao:hover{background:var(--gold);border-color:var(--gold);color:var(--white)}
+  .book-links--ebook{align-items:center}
+  .book-link-label{
+    display:inline-flex;align-items:center;
+    padding:4px 9px;border-radius:999px;
+    font-size:10.5px;font-weight:700;letter-spacing:.04em;line-height:1.4;
+    color:var(--gold-ink);
+    background:rgba(201,162,39,.14);
+    border:1px solid rgba(201,162,39,.42);
+    white-space:nowrap;
+  }
+  .book-links--ebook .book-link{
+    border-color:rgba(201,162,39,.5);
+    background:rgba(253,247,226,.8);
+    color:var(--gold-ink);
+  }
+  .book-links--ebook .book-link:hover{background:var(--gold);border-color:var(--gold);color:var(--navy-deep)}
+  .books-note{
+    margin:16px 0 0;
+    font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.7;
+  }
+  .book-grid--series{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .book-grid--covers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media (min-width:940px){
+    .book-grid--covers .book--cover{gap:18px;padding:20px 22px 18px}
+    .book-grid--covers .book-cover{flex-basis:112px;width:112px}
+    .book-grid--covers .book-title{font-size:19px}
+    .book-grid--covers .book-title.en{font-size:15px}
+    .book-grid--covers .book-links{gap:6px}
+    .book-grid--covers .book-link{font-size:11.5px;padding:5px 11px}
+    .book-grid--covers .book-link-label{font-size:10.5px;padding:4px 9px}
+  }
+  .books-group + .books-group{margin-top:36px}
+  .books-group-head{
+    display:flex;align-items:center;gap:12px;
+    margin:0 0 16px;
+  }
+  .books-group-head h3{
+    font-family:var(--serif);
+    font-size:19px;
+    font-weight:700;
+    color:var(--navy);
+    margin:0;
+    letter-spacing:-.01em;
+    white-space:nowrap;
+  }
+  .books-group-head .rule{flex:1;height:1px;background:var(--line)}
+  .books-group-head .books-group-count{
+    font-family:var(--sans);
+    font-size:11.5px;font-weight:500;letter-spacing:.08em;
+    color:var(--gold-ink);white-space:nowrap;
+  }
+  .books-group-head--note{flex-wrap:wrap}
+  .books-group-note{
+    margin:0;flex:0 1 auto;
+    display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:4px 10px;
+    font-family:var(--serif);
+    font-size:15px;font-weight:400;color:var(--navy-soft);
+    line-height:1.65;letter-spacing:-.01em;text-align:right;
+  }
+  .books-group-note a{
+    display:inline-flex;align-items:center;gap:4px;white-space:nowrap;
+    font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.02em;
+    color:var(--gold-ink);text-decoration:none;
+    border-bottom:1px solid rgba(201,162,39,.55);padding-bottom:1px;
+    transition:color .2s ease,border-color .2s ease;
+  }
+  .books-group-note a:hover{color:var(--navy);border-color:var(--navy)}
+  .book-grid--single{grid-template-columns:minmax(0,460px)}
+
+  /* ───────── 언론 ───────── */
+  .press{background:var(--white)}
+  .press-group + .press-group{margin-top:38px}
+  .press-group-head{
+    display:flex;align-items:center;gap:12px;
+    margin:0 0 16px;
+  }
+  .press-group-head h3{
+    font-family:var(--serif);
+    font-size:17px;
+    font-weight:700;
+    color:var(--navy);
+    margin:0;
+    letter-spacing:-.01em;
+    white-space:nowrap;
+  }
+  .press-group-head .rule{
+    flex:1;height:1px;background:var(--line);
+  }
+  .press-group-head .count{
+    font-size:11.5px;color:var(--ink-soft);font-weight:300;letter-spacing:.04em;
+  }
+  .press-list{
+    display:grid;gap:10px;
+    margin:0;padding:0;list-style:none;
+  }
+  .press-card{
+    display:flex;align-items:center;gap:18px;
+    padding:17px 20px;
+    background:linear-gradient(180deg,#FDFBF5,#F7F2E6);
+    border:1px solid rgba(27,58,92,.09);
+    border-radius:12px;
+    transition:.25s ease;
+  }
+  .press-card:hover{
+    background:var(--navy);
+    border-color:var(--navy);
+    transform:translateX(3px);
+  }
+  .press-card:hover .press-title,
+  .press-card:hover .press-outlet,
+  .press-card:hover .press-arrow{color:var(--white)}
+  .press-card:hover .press-date{color:rgba(255,255,255,.7)}
+  .press-body{flex:1;min-width:0}
+  .press-outlet{
+    display:block;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--gold-ink);
+    margin-bottom:4px;
+    transition:.25s ease;
+  }
+  .press-title{
+    font-size:15px;
+    font-weight:500;
+    color:var(--navy);
+    line-height:1.55;
+    letter-spacing:-.01em;
+    transition:.25s ease;
+  }
+  .press-title .quote{font-family:var(--serif)}
+  .press-date{
+    font-size:12px;
+    font-weight:300;
+    color:var(--ink-soft);
+    white-space:nowrap;
+    transition:.25s ease;
+  }
+  .press-arrow{
+    flex:none;
+    color:var(--gold);
+    font-size:15px;
+    line-height:1;
+    transition:.25s ease;
+  }
+  .press-note{
+    margin:34px 0 0;
+    padding:20px 24px;
+    border-radius:12px;
+    background:var(--cream);
+    border-left:3px solid var(--gold);
+    font-size:13.5px;
+    font-weight:300;
+    color:var(--ink-soft);
+    line-height:1.85;
+  }
+  .press-note strong{color:var(--navy);font-weight:500}
+
+  .press-tabs{
+    display:flex;flex-wrap:wrap;gap:8px;
+    margin:0 0 20px;
+  }
+  .press-tab{
+    display:inline-flex;align-items:center;gap:4px;
+    padding:10px 20px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:var(--cream);
+    color:var(--navy-soft);
+    font-family:var(--sans);font-size:14px;font-weight:500;
+    letter-spacing:-.01em;line-height:1.4;
+    cursor:pointer;white-space:nowrap;
+    transition:.22s ease;
+  }
+  .press-tab:hover{background:var(--white);color:var(--navy);border-color:rgba(27,58,92,.3)}
+  .press-tab[aria-selected="true"]{
+    background:var(--navy);border-color:var(--navy);color:var(--white);
+    font-weight:700;
+    box-shadow:0 12px 24px -18px rgba(20,44,70,.65);
+  }
+  .press-tab .count{font-size:12.5px;font-weight:400;opacity:.82}
+  .press-tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .press-panel[hidden]{display:none}
+  .press-panel:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:12px}
+
+  .press-sub{
+    margin:-6px 0 12px;
+    font-size:12px;
+    font-weight:400;
+    color:var(--ink-soft);
+    letter-spacing:.02em;
+  }
+  .press-sub-other{margin:30px 0 12px}
+  .press-more-wrap{display:flex;justify-content:center;margin:14px 0 0}
+  .press-more-btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:11px 24px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:var(--white);
+    color:var(--navy);
+    font-family:var(--sans);
+    font-size:13.5px;font-weight:500;letter-spacing:-.01em;
+    cursor:pointer;
+    transition:.25s ease;
+  }
+  .press-more-btn:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
+  .press-more-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .press-more-btn .press-more-arrow{display:inline-block;font-size:10px;line-height:1;transition:transform .25s ease}
+  .press-more-btn[aria-expanded="true"] .press-more-arrow{transform:rotate(180deg)}
+  .press-list li[hidden]{display:none}
+
+  /* ───────── 채널 ───────── */
+  .channels{background:var(--cream)}
+  .channel-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:12px;
+    padding:0;margin:0;list-style:none;
+  }
+  .channel{
+    display:flex;align-items:center;gap:14px;
+    min-height:104px;
+    padding:18px 20px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.08);
+    border-radius:14px;
+    transition:.28s ease;
+    box-shadow:0 12px 28px -26px rgba(20,44,70,.5);
+  }
+  .channel:hover{background:var(--navy);border-color:var(--navy);transform:translateY(-3px)}
+  .channel:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .channel:hover .ch-name,
+  .channel:hover .ch-handle{color:var(--white)}
+  .channel:hover .ch-handle{opacity:.75}
+  .channel:hover .ch-arrow{color:var(--gold-light);opacity:1;transform:translate(2px,-2px)}
+  .ch-icon{
+    flex:0 0 auto;
+    width:46px;height:46px;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:12px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.10);
+    box-shadow:0 6px 14px -12px rgba(20,44,70,.45);
+  }
+  .ch-icon svg{display:block}
+  .ch-icon--youtube svg{width:32px;height:32px}
+  .ch-icon--instagram{
+    background:radial-gradient(circle at 30% 107%,#FDF497 0%,#FDF497 5%,#FD5949 45%,#D6249F 60%,#285AEB 90%);
+    border-color:transparent;
+  }
+  .ch-icon--instagram svg{width:29px;height:29px}
+  .ch-icon--facebook svg{width:34px;height:34px}
+  .ch-icon--threads svg{width:30px;height:30px}
+  .ch-icon--naver{background:#03C75A;border-color:transparent;overflow:hidden}
+  .ch-icon--naver svg{width:46px;height:46px}
+  .ch-icon--kakao{background:#FEE500;border-color:transparent}
+  .ch-icon--kakao svg{width:27px;height:29px}
+  .ch-text{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1 1 auto}
+  .ch-name{
+    font-family:var(--serif);
+    font-size:18px;font-weight:700;color:var(--navy);
+    line-height:1.35;
+    transition:.28s ease;
+  }
+  .ch-handle{
+    font-size:12px;font-weight:300;color:var(--ink-soft);
+    letter-spacing:0;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    transition:.28s ease;
+  }
+  .ch-arrow{
+    flex:0 0 auto;
+    font-size:13px;line-height:1;
+    color:var(--gold-ink);opacity:.55;
+    transition:.28s ease;
+  }
+
+  /* ───────── 사역 동역 · 정기 후원 ───────── */
+  .support{background:var(--white)}
+  .support-card{
+    padding:clamp(24px,4vw,40px);
+    background:linear-gradient(180deg,#FFFDF7,#F7F2E6);
+    border:1px solid rgba(27,58,92,.09);
+    border-top:3px solid var(--gold);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+  }
+  .support-receipt{
+    display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;
+    padding:15px 20px;
+    margin:0 0 26px;
+    background:linear-gradient(90deg,rgba(201,162,39,.18),rgba(201,162,39,.05));
+    border:1px solid rgba(201,162,39,.45);
+    border-radius:14px;
+  }
+  .support-receipt-tag{
+    display:inline-block;
+    padding:4px 12px;
+    border-radius:999px;
+    background:var(--navy);
+    color:var(--gold-light);
+    font-size:11.5px;font-weight:700;letter-spacing:.08em;
+    white-space:nowrap;
+  }
+  .support-receipt-text{
+    margin:0;
+    font-size:15px;font-weight:500;color:var(--navy);
+    line-height:1.6;letter-spacing:-.01em;
+  }
+  .support-receipt-text strong{font-weight:700;color:var(--gold-ink)}
+  .support-message{
+    margin:0 0 12px;
+    font-family:var(--serif);
+    font-size:clamp(19px,2.4vw,24px);
+    font-weight:700;
+    color:var(--navy);
+    line-height:1.55;
+    letter-spacing:0;
+  }
+  .support-message strong{color:var(--gold-ink);font-weight:700}
+  .support-open{
+    margin:0 0 28px;
+    font-size:14.5px;font-weight:300;color:var(--ink-soft);line-height:1.8;
+  }
+  .support-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+  .support-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:11px;
+    padding:17px 36px;
+    border-radius:999px;
+    background:var(--gold);
+    color:var(--navy-deep);
+    font-size:16px;font-weight:700;
+    letter-spacing:.01em;
+    box-shadow:0 18px 36px -22px rgba(138,109,15,.65);
+    transition:.28s ease;
+  }
+  .support-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .support-btn .arr{font-size:15px;font-weight:400}
+  .support-badge{
+    position:relative;
+    display:inline-flex;align-items:center;gap:8px;
+    padding:10px 16px;
+    border-radius:12px;
+    background:#FAF3DC;
+    border:1px solid rgba(201,162,39,.55);
+    color:var(--navy);
+    font-size:14.5px;font-weight:700;letter-spacing:-.01em;
+    line-height:1.4;white-space:nowrap;
+  }
+  .support-badge::before{
+    content:"";position:absolute;left:-7px;top:50%;
+    width:12px;height:12px;
+    background:#FAF3DC;
+    border-left:1px solid rgba(201,162,39,.55);
+    border-bottom:1px solid rgba(201,162,39,.55);
+    border-bottom-left-radius:2px;
+    transform:translateY(-50%) rotate(45deg);
+  }
+  .support-badge svg{width:20px;height:20px;flex:none}
+  .support-badge .badge-disc{fill:var(--gold)}
+  .support-badge .badge-check{stroke:var(--navy-deep)}
+  .support-note{
+    margin:14px 0 0;
+    font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.75;
+  }
+  .support-note strong{color:var(--navy);font-weight:500}
+  .support-account{
+    margin-top:28px;
+    padding:20px 22px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.1);
+    border-left:3px solid var(--navy-soft);
+    border-radius:12px;
+  }
+  .support-account-label{
+    display:block;
+    font-size:11.5px;font-weight:700;letter-spacing:.18em;
+    color:var(--ink-soft);
+    margin-bottom:6px;
+  }
+  .support-account-num{
+    margin:0;
+    font-size:16px;font-weight:500;color:var(--navy);
+    line-height:1.6;letter-spacing:.01em;
+  }
+  .support-account-num .num{font-weight:700}
+  .support-account-holder{font-size:13.5px;font-weight:300;color:var(--ink-soft)}
+  .support-account-caution{
+    margin:10px 0 0;
+    padding-top:10px;
+    border-top:1px dashed rgba(27,58,92,.16);
+    font-size:13px;font-weight:500;color:var(--gold-ink);line-height:1.7;
+  }
+  .support-account-caution .red-bold,
+  .support-badge .red-bold{color:#B91C1C;font-weight:800}
+
+  /* ───────── 사역 일정 ───────── */
+  .schedule{background:var(--cream)}
+  .schedule-list{
+    display:grid;gap:10px;
+    margin:0;padding:0;list-style:none;
+  }
+  .schedule-item{
+    display:grid;
+    grid-template-columns:minmax(0,280px) minmax(0,1fr);
+    align-items:center;gap:4px 24px;
+    padding:18px 24px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.08);
+    border-left:3px solid var(--gold);
+    border-radius:12px;
+    box-shadow:0 12px 28px -26px rgba(20,44,70,.5);
+  }
+  .schedule-date{
+    font-size:14.5px;font-weight:600;color:var(--navy);
+    letter-spacing:.01em;line-height:1.6;
+  }
+  .schedule-event{
+    font-size:15.5px;font-weight:500;color:var(--navy);
+    line-height:1.55;letter-spacing:-.01em;
+  }
+  .schedule-event strong{font-weight:700}
+  .schedule-place{
+    display:inline-block;
+    margin-left:2px;
+    font-size:13px;font-weight:300;color:var(--ink-soft);
+    letter-spacing:0;
+  }
+  .schedule-group + .schedule-group{margin-top:46px}
+  .schedule-group-head{
+    display:flex;align-items:center;gap:12px;
+    margin:0 0 16px;
+  }
+  .schedule-group-head h3{
+    font-family:var(--serif);
+    font-size:17px;font-weight:700;color:var(--navy);
+    margin:0;letter-spacing:-.01em;line-height:1.45;
+  }
+  .schedule-group-head h3 .range{
+    font-family:var(--sans);
+    font-size:12.5px;font-weight:400;color:var(--ink-soft);
+    letter-spacing:0;
+  }
+  .schedule-group-head .rule{flex:1;height:1px;background:var(--line)}
+  .schedule-group--past{
+    padding-top:38px;
+    border-top:1px solid var(--line);
+  }
+  .schedule-group--past .schedule-group-head h3{color:var(--navy-soft)}
+  .schedule-group[hidden]{display:none}
+  .schedule-item--past{
+    background:rgba(255,255,255,.62);
+    border-left-color:rgba(27,58,92,.3);
+    box-shadow:none;
+  }
+  .schedule-item--past .schedule-date{color:var(--ink-soft)}
+  .schedule-item--past .schedule-event{color:var(--navy-soft)}
+  .schedule-item--past .schedule-event strong{color:var(--navy)}
+  .schedule-region{color:var(--navy);font-weight:700}
+  .schedule-tabs{
+    display:flex;flex-wrap:wrap;gap:8px;
+    margin:0 0 18px;
+  }
+  .schedule-tab{
+    display:inline-flex;align-items:center;gap:4px;
+    padding:10px 20px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:rgba(255,255,255,.72);
+    color:var(--navy-soft);
+    font-family:var(--sans);font-size:14px;font-weight:500;
+    letter-spacing:-.01em;line-height:1.4;
+    cursor:pointer;white-space:nowrap;
+    transition:.22s ease;
+  }
+  .schedule-tab:hover{background:var(--white);color:var(--navy);border-color:rgba(27,58,92,.3)}
+  .schedule-tab[aria-selected="true"]{
+    background:var(--navy);border-color:var(--navy);color:var(--white);
+    font-weight:700;
+    box-shadow:0 12px 24px -18px rgba(20,44,70,.65);
+  }
+  .schedule-tab .count{font-size:12.5px;font-weight:400;opacity:.82}
+  .schedule-tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .schedule-panel[hidden]{display:none}
+  .schedule-panel:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:12px}
+  .schedule-item--active{
+    background:linear-gradient(0deg,rgba(200,155,60,.08),rgba(200,155,60,.08)),var(--white);
+    border:1.5px solid var(--gold);
+    border-left:5px solid var(--gold);
+    box-shadow:0 16px 34px -24px rgba(138,109,15,.55);
+  }
+  .schedule-item--active .schedule-date{color:var(--gold-ink)}
+  .schedule-badge{
+    display:inline-flex;align-items:center;gap:5px;
+    margin-right:8px;padding:2px 10px 2px 8px;
+    border-radius:999px;
+    background:var(--gold);color:var(--navy-deep);
+    font-family:var(--sans);font-size:11.5px;font-weight:700;
+    letter-spacing:.02em;line-height:1.55;
+    vertical-align:middle;transform:translateY(-1.5px);
+    box-shadow:0 4px 10px -6px rgba(138,109,15,.75);
+  }
+  .schedule-badge::before{
+    content:"";width:6px;height:6px;border-radius:50%;
+    background:var(--navy-deep);
+    animation:schedulePulse 1.8s ease-in-out infinite;
+  }
+  @keyframes schedulePulse{
+    0%,100%{opacity:1;transform:scale(1)}
+    50%{opacity:.35;transform:scale(.8)}
+  }
+  .schedule-actions{display:flex;justify-content:center;margin:30px 0 0}
+  .schedule-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:16px 36px;
+    border-radius:999px;
+    background:var(--gold);
+    color:var(--navy-deep);
+    font-size:15.5px;font-weight:700;letter-spacing:.01em;
+    box-shadow:0 18px 36px -24px rgba(138,109,15,.65);
+    transition:.28s ease;
+  }
+  .schedule-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .schedule-btn .arr{font-size:14px;font-weight:400}
+
+  /* ───────── 폰 촬영 갤러리 ───────── */
+  .gallery{background:var(--cream)}
+  .gallery-tabs{
+    display:flex;flex-wrap:wrap;gap:8px;
+    margin:0 0 24px;
+  }
+  .gallery-tab{
+    display:inline-flex;align-items:center;gap:4px;
+    padding:10px 20px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    background:rgba(255,255,255,.72);
+    color:var(--navy-soft);
+    font-family:var(--sans);font-size:14px;font-weight:500;
+    letter-spacing:-.01em;line-height:1.4;
+    cursor:pointer;white-space:nowrap;
+    transition:.22s ease;
+  }
+  .gallery-tab:hover{background:var(--white);color:var(--navy);border-color:rgba(27,58,92,.3)}
+  .gallery-tab[aria-pressed="true"]{
+    background:var(--navy);border-color:var(--navy);color:var(--white);
+    font-weight:700;
+    box-shadow:0 12px 24px -18px rgba(20,44,70,.65);
+  }
+  .gallery-tab .count{font-size:12.5px;font-weight:400;opacity:.82}
+  .gallery-tab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .gallery-grid{
+    column-count:4;column-gap:16px;
+    margin:0;padding:0;list-style:none;
+  }
+  .gallery-item{break-inside:avoid;margin:0 0 16px}
+  .gallery-item[hidden]{display:none}
+  .gallery-card{
+    display:block;width:100%;
+    padding:0;border:0;background:var(--white);
+    border-radius:14px;overflow:hidden;
+    box-shadow:0 14px 30px -24px rgba(20,44,70,.5);
+    cursor:zoom-in;text-align:left;font:inherit;color:inherit;
+    transition:transform .3s ease, box-shadow .3s ease;
+  }
+  .gallery-card:hover{transform:translateY(-3px);box-shadow:0 22px 38px -24px rgba(20,44,70,.5)}
+  .gallery-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .gallery-card img{
+    width:100%;height:auto;display:block;
+    transition:transform .55s ease;
+  }
+  .gallery-card:hover img{transform:scale(1.035)}
+  .gallery-meta{
+    display:flex;flex-direction:column;gap:5px;
+    padding:12px 14px 14px;
+    border-top:1px solid rgba(27,58,92,.07);
+  }
+  .gallery-tag{
+    font-size:10.5px;font-weight:700;letter-spacing:.1em;
+    color:var(--gold-ink);
+  }
+  .gallery-caption{
+    font-family:var(--serif);
+    font-size:15px;font-weight:700;color:var(--navy);
+    line-height:1.5;letter-spacing:-.01em;
+  }
+  .gallery-note{
+    margin:22px 0 0;
+    font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.8;
+  }
+  .gallery-note strong{color:var(--navy);font-weight:500}
+  #gallery .section-lead{max-width:none}
+  #gallery .section-lead br{display:block}
+
+  /* 라이트박스 */
+  body.lb-open{overflow:hidden}
+  .lightbox{
+    position:fixed;inset:0;z-index:120;
+    display:flex;align-items:center;justify-content:center;
+    padding:24px;
+    background:rgba(9,20,33,.94);
+  }
+  .lightbox[hidden]{display:none}
+  .lightbox-figure{
+    margin:0;
+    max-width:min(1100px,92vw);max-height:92vh;
+    display:flex;flex-direction:column;align-items:center;gap:14px;
+  }
+  .lightbox-img{
+    display:block;width:auto;height:auto;
+    max-width:100%;max-height:calc(90vh - 84px);
+    border-radius:10px;
+    box-shadow:0 30px 60px -30px rgba(0,0,0,.85);
+    background:#0d1a28;
+  }
+  .lightbox-cap{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+    gap:8px 12px;color:var(--white);text-align:center;
+  }
+  .lightbox-tag{
+    font-size:11px;font-weight:700;letter-spacing:.1em;
+    color:var(--navy-deep);background:var(--gold-light);
+    border-radius:999px;padding:3px 11px;
+  }
+  .lightbox-text{
+    font-family:var(--serif);
+    font-size:15px;font-weight:700;letter-spacing:-.01em;
+  }
+  .lightbox-count{font-size:12px;font-weight:400;color:rgba(255,255,255,.66)}
+  .lightbox-btn{
+    position:fixed;
+    display:inline-flex;align-items:center;justify-content:center;
+    width:46px;height:46px;border-radius:50%;
+    border:1px solid rgba(255,255,255,.38);
+    background:rgba(20,44,70,.72);
+    color:var(--white);
+    font-family:var(--sans);font-size:26px;line-height:1;
+    cursor:pointer;
+    transition:background .2s ease, color .2s ease, border-color .2s ease;
+  }
+  .lightbox-btn:hover{background:var(--gold);border-color:var(--gold);color:var(--navy-deep)}
+  .lightbox-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .lightbox-close{top:20px;right:20px;font-size:28px}
+  .lightbox-prev{left:20px;top:50%;transform:translateY(-50%)}
+  .lightbox-next{right:20px;top:50%;transform:translateY(-50%)}
+
+  /* ───────── 문의 ───────── */
+  .contact{
+    background:linear-gradient(165deg,var(--navy) 0%,var(--navy-deep) 100%);
+    color:var(--white);
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .contact::before{
+    content:"";
+    position:absolute;top:-140px;right:-100px;
+    width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(201,162,39,.18),transparent 68%);
+    z-index:0;
+  }
+  .contact .wrap{position:relative;z-index:2}
+  .contact .wrap:target .apply-btn--en{background:rgba(227,203,116,.16);border-color:var(--gold-light);box-shadow:0 0 0 3px rgba(227,203,116,.28)}
+  .contact .kicker{color:var(--gold-light)}
+  .contact .kicker::before{background:var(--gold-light)}
+  .contact h2{
+    font-family:var(--serif);
+    font-size:clamp(28px,3.8vw,40px);
+    font-weight:700;
+    margin:0 0 14px;
+    letter-spacing:-.02em;
+    line-height:1.4;
+  }
+  .contact p{
+    font-size:15.5px;font-weight:300;letter-spacing:0;
+    color:rgba(255,255,255,.78);
+    margin:0 auto 34px;
+    max-width:520px;
+    line-height:1.9;
+  }
+  .contact p.contact-creed{
+    font-family:var(--serif);
+    font-weight:700;
+    font-size:clamp(22px,2.8vw,28px);
+    color:var(--gold-light);
+    letter-spacing:-.01em;
+    line-height:1.6;
+    margin:0 auto 14px;
+  }
+  .contact-actions{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:12px;
+  }
+  .apply-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:11px;
+    padding:18px 40px;
+    border-radius:999px;
+    background:var(--gold);
+    color:var(--navy-deep);
+    font-size:16.5px;font-weight:700;
+    letter-spacing:.01em;
+    box-shadow:0 20px 40px -22px rgba(0,0,0,.55);
+    transition:.28s ease;
+  }
+  .apply-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .apply-btn .arr{font-size:15px;font-weight:400}
+  .apply-btn--en{
+    background:transparent;
+    color:var(--white);
+    border:1.5px solid rgba(227,203,116,.7);
+    box-shadow:none;
+  }
+  .apply-btn--en:hover{background:rgba(227,203,116,.14);border-color:var(--gold-light);color:var(--white)}
+  .contact-links{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:10px;
+    margin-top:14px;
+  }
+  .ghost-btn{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:11px 22px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,.28);
+    color:rgba(255,255,255,.85);
+    font-size:13.5px;font-weight:400;
+    letter-spacing:.01em;
+    transition:.28s ease;
+  }
+  .ghost-btn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:var(--white)}
+  .ghost-btn svg{width:15px;height:15px}
+  .contact-meta{
+    margin:26px 0 0;
+    font-size:12.5px;
+    color:rgba(255,255,255,.5);
+    font-weight:300;
+    letter-spacing:.02em;
+  }
+  .num{white-space:nowrap}
+
+  /* ───────── 푸터 ───────── */
+  .site-foot{
+    background:var(--navy-deep);
+    color:rgba(255,255,255,.55);
+    padding:34px 0 38px;
+    font-size:12.5px;
+    font-weight:300;
+    line-height:1.9;
+  }
+  .foot-inner{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;
+    border-top:1px solid rgba(255,255,255,.09);
+    padding-top:26px;
+  }
+  .foot-brand{
+    display:flex;align-items:center;gap:10px;
+    color:rgba(255,255,255,.8);
+    font-family:var(--serif);font-weight:700;font-size:14px;
+  }
+
+  /* ───────── 대표 영상 미리보기 ───────── */
+  .video-block{margin:0 0 44px}
+  .video-head{display:flex;align-items:center;gap:12px;margin:0 0 16px}
+  .video-head h3{
+    font-family:var(--serif);font-size:17px;font-weight:700;color:var(--navy);
+    margin:0;letter-spacing:-.01em;white-space:nowrap;
+  }
+  .video-head .rule{flex:1;height:1px;background:var(--line)}
+  .video-more{font-size:12.5px;font-weight:400;color:var(--ink-soft);letter-spacing:.01em;white-space:nowrap;transition:.2s ease}
+  .video-more:hover{color:var(--navy)}
+  .video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0;padding:0;list-style:none}
+  .video-card{
+    display:flex;flex-direction:column;overflow:hidden;
+    background:var(--white);border:1px solid rgba(27,58,92,.08);
+    border-radius:14px;box-shadow:0 12px 28px -26px rgba(20,44,70,.5);
+  }
+  .video-frame{
+    position:relative;display:block;width:100%;aspect-ratio:16/9;
+    padding:0;border:0;background:#0d1a29;cursor:pointer;overflow:hidden;
+  }
+  .video-frame img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+  .video-frame:hover img{transform:scale(1.03)}
+  .video-frame:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+  .video-play{
+    position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;
+    display:flex;align-items:center;justify-content:center;
+    border-radius:50%;background:rgba(201,162,39,.95);color:var(--navy-deep);
+    font-size:19px;line-height:1;padding-left:3px;
+    box-shadow:0 14px 30px -12px rgba(0,0,0,.6);
+    transition:.25s ease;
+  }
+  .video-frame:hover .video-play{background:var(--gold-light);transform:scale(1.07)}
+  .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .video-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .video-tag{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--gold-ink)}
+  .video-title{
+    margin:0;font-family:var(--serif);font-size:17px;font-weight:700;
+    color:var(--navy);line-height:1.45;letter-spacing:-.01em;
+  }
+  .video-desc{margin:0;font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.7}
+  .video-link{
+    align-self:flex-start;margin-top:auto;display:inline-flex;align-items:center;gap:4px;
+    padding-top:4px;font-size:12.5px;font-weight:500;color:var(--navy);transition:.2s ease;
+  }
+  .video-link:hover{color:var(--gold-ink)}
+  .video-link .arr{font-size:10px;color:var(--gold)}
+
+  /* ───────── 사경회 커리큘럼 ───────── */
+  .curriculum{background:var(--white)}
+  .curriculum-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .curriculum-card{
+    display:flex;flex-direction:column;gap:10px;
+    padding:24px 24px 22px;
+    background:linear-gradient(180deg,#FDFBF5,#F7F2E6);
+    border:1px solid rgba(27,58,92,.09);
+    border-top:3px solid var(--gold);
+    border-radius:14px;
+    box-shadow:0 12px 28px -26px rgba(20,44,70,.5);
+  }
+  .curriculum-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .curriculum-no{font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--gold)}
+  .curriculum-badge{
+    display:inline-block;padding:3px 10px;border-radius:999px;
+    font-size:11px;font-weight:700;letter-spacing:.02em;line-height:1.5;
+    color:var(--gold-ink);background:rgba(201,162,39,.14);
+    border:1px solid rgba(201,162,39,.42);
+  }
+  .curriculum-title{
+    margin:0;font-family:var(--serif);font-size:21px;font-weight:700;
+    color:var(--navy);line-height:1.45;letter-spacing:-.01em;
+  }
+  .curriculum-desc{margin:0;font-size:14px;font-weight:300;color:var(--ink-soft);line-height:1.72;letter-spacing:0}
+  .curriculum-meta{
+    display:grid;gap:6px;margin:2px 0 0;padding:12px 0 0;
+    border-top:1px dashed rgba(27,58,92,.16);
+  }
+  .curriculum-meta div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:8px}
+  .curriculum-meta dt{font-size:11.5px;font-weight:700;color:var(--navy);letter-spacing:.04em;line-height:1.85}
+  .curriculum-meta dd{margin:0;font-size:13px;font-weight:400;color:var(--ink);line-height:1.7}
+  .curriculum-link{
+    margin-top:auto;align-self:flex-start;
+    display:inline-flex;align-items:center;gap:4px;
+    padding:7px 14px;border-radius:999px;
+    font-size:12.5px;font-weight:500;letter-spacing:.01em;line-height:1.4;
+    color:var(--navy);background:var(--white);
+    border:1px solid rgba(27,58,92,.22);
+    transition:.22s ease;
+  }
+  .curriculum-link:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
+  .curriculum-link .arr{font-size:10px;opacity:.6}
+  .curriculum-note{
+    margin:22px 0 0;padding:18px 22px;
+    border-radius:12px;background:var(--cream);
+    border-left:3px solid var(--gold);
+    font-size:13.5px;font-weight:300;color:var(--ink-soft);line-height:1.8;
+  }
+  .curriculum-note strong{color:var(--navy);font-weight:500}
+
+  /* ───────── 무료 체험 · 교재/지도 구매 ───────── */
+  .store{background:linear-gradient(180deg,#FBF7EC 0%,#F4ECDA 100%)}
+  .store-cta{display:flex;flex-wrap:wrap;gap:12px;margin:-14px 0 26px}
+  .store-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:15px 28px;border-radius:999px;
+    font-size:15px;font-weight:700;letter-spacing:.01em;line-height:1.4;
+    transition:.25s ease;white-space:nowrap;
+  }
+  .store-btn .arr{font-size:14px;font-weight:400;opacity:.7}
+  .store-btn--demo{background:var(--navy);color:var(--white);box-shadow:0 16px 32px -22px rgba(20,44,70,.7)}
+  .store-btn--demo:hover{background:var(--navy-deep);transform:translateY(-2px)}
+  .store-btn--apply{background:var(--gold);color:var(--navy-deep);box-shadow:0 16px 32px -22px rgba(138,109,15,.65)}
+  .store-btn--apply:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .store-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .store-card{
+    position:relative;display:flex;flex-direction:column;gap:8px;
+    padding:24px 24px 22px;background:var(--white);
+    border:1px solid rgba(27,58,92,.09);border-top:3px solid var(--gold);
+    border-radius:14px;box-shadow:0 12px 28px -26px rgba(20,44,70,.5);
+  }
+  .store-card--best{border-top-color:var(--navy);background:linear-gradient(180deg,#FFFDF7,#F9F3E4);box-shadow:0 18px 36px -26px rgba(20,44,70,.55)}
+  .store-badge{
+    position:absolute;top:-11px;right:18px;display:inline-block;
+    padding:3px 10px;border-radius:999px;font-size:11px;font-weight:800;
+    color:var(--navy-deep);background:var(--gold-light);border:1px solid rgba(201,162,39,.6);
+  }
+  .store-tag{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--gold-ink)}
+  .store-title{margin:0;font-family:var(--serif);font-size:18px;font-weight:700;color:var(--navy);line-height:1.4;letter-spacing:-.01em}
+  .store-price{margin:2px 0 0;font-size:20px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.35}
+  .store-desc{margin:0;font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.7}
+  .store-note{
+    margin-top:22px;padding:20px 24px;border-radius:12px;background:var(--white);
+    border:1px solid rgba(27,58,92,.09);border-left:3px solid var(--gold);
+  }
+  .store-note p{margin:0;font-size:13.5px;font-weight:300;color:var(--ink-soft);line-height:1.8}
+  .store-note p strong{color:var(--navy);font-weight:700}
+  .store-note p a{color:var(--navy);font-weight:500;text-decoration:underline;text-underline-offset:2px}
+  .store-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .store-link{
+    display:inline-flex;align-items:center;gap:4px;padding:9px 16px;border-radius:999px;
+    font-size:12.5px;font-weight:500;color:var(--navy);background:var(--white);
+    border:1px solid rgba(27,58,92,.22);transition:.22s ease;
+  }
+  .store-link:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
+  .store-link--main{background:var(--navy);border-color:var(--navy);color:var(--white);font-weight:700}
+  .store-link--main:hover{background:var(--navy-deep)}
+  .store-link .arr{font-size:11px;opacity:.7}
+
+  /* ───────── 자료실 ───────── */
+  .resources{background:var(--cream)}
+  .resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .resource-card{
+    display:flex;align-items:stretch;gap:20px;
+    padding:20px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.08);
+    border-left:3px solid var(--gold);
+    border-radius:14px;
+    box-shadow:0 12px 28px -26px rgba(20,44,70,.5);
+  }
+  .resource-preview{
+    flex:0 0 40%;max-width:190px;align-self:flex-start;
+    display:block;overflow:hidden;
+    border-radius:10px;border:1px solid rgba(27,58,92,.1);
+    background:#0d1a29;
+  }
+  .resource-preview img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .35s ease}
+  .resource-preview:hover img{transform:scale(1.03)}
+  .resource-preview--doc{background:var(--cream-deep)}
+  .resource-preview--doc img{object-fit:contain;aspect-ratio:4/5}
+  .resource-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:7px}
+  .resource-tag{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--gold-ink)}
+  .resource-title{
+    margin:0;font-family:var(--serif);font-size:17px;font-weight:700;
+    color:var(--navy);line-height:1.45;letter-spacing:-.01em;
+  }
+  .resource-desc{margin:0;font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.7}
+  .resource-actions{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:8px}
+  .resource-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:11px 22px;border-radius:999px;
+    background:var(--gold);color:var(--navy-deep);
+    font-size:13.5px;font-weight:700;letter-spacing:.01em;
+    box-shadow:0 14px 28px -20px rgba(138,109,15,.65);
+    transition:.25s ease;white-space:nowrap;
+  }
+  .resource-btn:hover{background:var(--gold-light);transform:translateY(-2px)}
+  .resource-btn:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+  .resource-btn svg{width:14px;height:14px;flex:none}
+  .resources-note{margin:16px 0 0;font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.7}
+  .trial-callout{
+    margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
+    padding:20px 24px;border-radius:14px;background:var(--white);
+    border:1px solid rgba(27,58,92,.08);border-left:3px solid var(--navy);
+    box-shadow:0 12px 28px -26px rgba(20,44,70,.5);
+  }
+  .trial-callout-body{min-width:0;flex:1 1 320px}
+  .trial-callout-tag{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--gold-ink)}
+  .trial-callout-title{margin:2px 0 4px;font-family:var(--serif);font-size:17px;font-weight:700;color:var(--navy);line-height:1.45;letter-spacing:-.01em}
+  .trial-callout-desc{margin:0;font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.7}
+  .trial-callout .resource-btn .arr{font-size:13px;font-weight:400}
+
+  /* ───────── 자주 묻는 질문 ───────── */
+  .faq{background:var(--white)}
+  .faq-list{display:grid;gap:10px}
+  .faq-item{
+    background:linear-gradient(180deg,#FDFBF5,#F7F2E6);
+    border:1px solid rgba(27,58,92,.09);
+    border-radius:12px;
+    transition:border-color .25s ease, box-shadow .25s ease, background .25s ease;
+  }
+  .faq-item[open]{
+    border-color:rgba(201,162,39,.55);
+    background:var(--white);
+    box-shadow:0 14px 30px -26px rgba(20,44,70,.55);
+  }
+  .faq-item summary{
+    display:flex;align-items:center;gap:12px;
+    padding:18px 22px;cursor:pointer;list-style:none;
+    font-size:16px;font-weight:500;color:var(--navy);
+    line-height:1.55;letter-spacing:0;
+  }
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:12px}
+  .faq-q{
+    flex:none;font-family:var(--serif);font-size:17px;font-weight:700;
+    color:var(--gold);line-height:1;transform:translateY(1px);
+  }
+  .faq-question{flex:1;min-width:0}
+  .faq-icon{
+    flex:none;position:relative;width:22px;height:22px;border-radius:50%;
+    border:1px solid rgba(201,162,39,.6);
+    transition:transform .25s ease, background .25s ease, border-color .25s ease;
+  }
+  .faq-icon::before,.faq-icon::after{
+    content:"";position:absolute;left:50%;top:50%;width:10px;height:1.5px;
+    background:var(--gold-ink);transform:translate(-50%,-50%);
+    transition:transform .25s ease;
+  }
+  .faq-icon::after{transform:translate(-50%,-50%) rotate(90deg)}
+  .faq-item[open] .faq-icon{transform:rotate(45deg);background:rgba(201,162,39,.16)}
+  .faq-answer{padding:0 22px 20px 46px}
+  .faq-answer p{margin:0;font-size:14.5px;font-weight:300;color:var(--ink-soft);line-height:1.8;letter-spacing:0}
+  .faq-answer p + p{margin-top:9px}
+  .faq-answer strong{color:var(--navy);font-weight:500}
+  .faq-answer a{color:var(--gold-ink);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+  .faq-answer a:hover{color:var(--navy)}
+  .faq-foot{margin:20px 0 0;font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.8;text-align:center}
+  .faq-foot a{color:var(--navy);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+
+  /* ───────── 반응형 ───────── */
+  @media (max-width:900px){
+    .pillars{grid-template-columns:repeat(2,1fr)}
+    .channel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .profile-grid{grid-template-columns:1fr;gap:32px}
+    .portrait-card{max-width:360px;margin:0 auto}
+    .photo-action{max-width:360px;margin:14px auto 0}
+    .schedule-item{grid-template-columns:1fr;gap:4px}
+    .resource-grid{grid-template-columns:1fr}
+    .resource-preview{flex-basis:190px}
+    .gallery-grid{column-count:3;column-gap:14px}
+  }
+  @media (max-width:760px){
+    .book-grid--covers{grid-template-columns:1fr}
+    .line-grid{grid-template-columns:1fr;gap:14px}
+    .line-tab{padding:13px 16px;border-radius:12px;gap:12px}
+    .line-word{font-size:14px}
+    .line-panel{padding:22px 20px;border-radius:16px}
+    .line-panel-text{font-size:16px;line-height:1.82}
+  }
+  @media (max-width:640px){
+    h2.section-title .title-sub{display:block;margin:6px 0 0;padding:0;border:0;white-space:normal}
+    .support-btn{width:100%;justify-content:center}
+    .support-badge{width:auto;margin:4px auto 0;justify-content:center;gap:6px}
+    .support-badge::before{top:-7px;left:50%;transform:translateX(-50%) rotate(45deg);border:0;border-top:1px solid rgba(201,162,39,.55);border-left:1px solid rgba(201,162,39,.55);border-top-left-radius:2px}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 20px}
+    .hero{padding-top:118px}
+    .site-head{padding:16px 0}
+    .brand{font-size:15px}
+    .head-link{font-size:12px;padding:7px 14px}
+    .pillars{gap:9px}
+    .pillars li{padding:16px 10px;font-size:12.5px}
+    .channel-grid{grid-template-columns:1fr}
+    .press-card{gap:12px;padding:15px 16px}
+    .press-title{font-size:14px}
+    .press-date{display:none}
+    .press-outlet{font-size:10px}
+    .book{padding:18px}
+    .head-nav{gap:6px}
+    .head-link{font-size:11.5px;padding:7px 11px}
+    .site-head .wrap{flex-direction:column;align-items:stretch;gap:8px}
+    .head-nav{justify-content:flex-start}
+    .hero{padding-top:150px}
+    .support-card{padding:22px 18px}
+    .support-receipt{padding:13px 15px;margin-bottom:22px}
+    .support-receipt-text{font-size:13.5px}
+    .hero-actions{margin-top:26px}
+    .line-tab{padding:12px 15px}
+    .line-panel{padding:20px 18px}
+    .line-panel-text{font-size:15.5px;line-height:1.8}
+    .hero-pdf-btn{width:100%;max-width:340px;padding:15px 20px;font-size:14.5px;gap:9px}
+    .hero-pdf-btn svg{width:16px;height:16px}
+    .pillars{margin-top:30px}
+    .greeting{padding:22px 18px 20px}
+    .greeting-sign img{height:27px}
+    .support-btn{width:100%;justify-content:center;padding:16px 22px;font-size:15px}
+    .support-account{padding:16px 16px}
+    .support-account-num{font-size:15px}
+    .books-group-head h3{font-size:15.5px}
+    .books-group-note{flex-basis:100%;justify-content:flex-start;text-align:left;font-size:13px;line-height:1.7}
+    .book-grid--series{grid-template-columns:1fr}
+    .book-grid--covers{grid-template-columns:1fr}
+    .contact p{font-size:13.5px}
+    .contact::before{top:-140px;right:-90px;width:240px;height:240px}
+    .apply-btn{width:100%;justify-content:center;padding:16px 22px;font-size:15.5px}
+    .schedule-group + .schedule-group{margin-top:36px}
+    .schedule-group--past{padding-top:28px}
+    .schedule-group-head{gap:10px}
+    .schedule-group-head h3{font-size:15.5px}
+    .schedule-group-head h3 .range{font-size:11.5px}
+    .schedule-tabs{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:0 -20px 16px;padding:2px 20px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .schedule-tabs::-webkit-scrollbar{display:none}
+    .schedule-tab{flex:0 0 auto;padding:9px 15px;font-size:13px}
+    .schedule-tab .count{font-size:11.5px}
+    .press-tabs{flex-wrap:nowrap;overflow-x:auto;gap:6px;margin:0 0 16px;padding:2px 0 4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .press-tabs::-webkit-scrollbar{display:none}
+    .press-tab{flex:0 0 auto;padding:9px 15px;font-size:13px}
+    .press-tab .count{font-size:11.5px}
+    .gallery-tabs{flex-wrap:wrap;gap:6px;margin:0 0 18px}
+    .gallery-tab{padding:9px 14px;font-size:13px}
+    .gallery-tab .count{font-size:11.5px}
+    .gallery-grid{column-count:2;column-gap:12px}
+    .gallery-item{margin-bottom:12px}
+    .gallery-meta{padding:9px 10px 11px}
+    .gallery-caption{font-size:12.5px}
+    .support-badge{font-size:13.5px}
+    .lightbox{padding:12px}
+    .lightbox-btn{width:42px;height:42px;font-size:24px}
+    .lightbox-close{top:12px;right:12px}
+    .lightbox-prev{left:14px;top:auto;bottom:16px;transform:none}
+    .lightbox-next{right:14px;top:auto;bottom:16px;transform:none}
+    .lightbox-img{max-height:calc(100vh - 170px)}
+    .schedule-item{padding:15px 16px}
+    .schedule-date{font-size:13.5px}
+    .schedule-event{font-size:14.5px}
+    .schedule-btn{width:100%;padding:15px 22px;font-size:15px}
+    .contact-links{flex-direction:column;align-items:center}
+    .ghost-btn{justify-content:center;padding:11px 20px}
+    .foot-inner{flex-direction:column;align-items:flex-start}
+    .video-block{margin-bottom:34px}
+    .video-head{flex-wrap:wrap;gap:8px 12px}
+    .video-head h3{font-size:15.5px}
+    .video-more{font-size:11.5px}
+    .video-grid{grid-template-columns:1fr}
+    .video-body{padding:16px 16px 18px}
+    .curriculum-grid{grid-template-columns:1fr}
+    .curriculum-card{padding:20px 18px 18px}
+    .curriculum-title{font-size:17px}
+    .curriculum-meta div{grid-template-columns:38px minmax(0,1fr)}
+    .curriculum-note{padding:16px 16px;font-size:13px}
+    .resource-card{flex-direction:column;padding:18px}
+    .resource-preview{flex:none;width:100%;max-width:230px;margin:0 auto}
+    .resource-body{width:100%}
+    .resource-btn{width:100%;justify-content:center;padding:12px 20px;font-size:14px}
+    .store-grid{grid-template-columns:1fr}
+    .store-btn{width:100%;padding:15px 20px;font-size:14.5px}
+    .store-cta{margin:-6px 0 22px}
+    .store-card{padding:20px 18px 18px}
+    .trial-callout{padding:18px 18px;flex-direction:column;align-items:stretch}
+    .trial-callout .resource-btn{width:100%;justify-content:center}
+    .faq-item summary{padding:16px 16px;font-size:14.5px;gap:10px}
+    .faq-answer{padding:0 16px 16px 38px}
+    .faq-answer p{font-size:13.5px}
+    .faq-foot{font-size:12.5px}
+  }
+  @media (max-width:360px){
+    .head-nav{gap:5px}
+    .head-link{font-size:11px;padding:6px 9px}
+    .head-link--en{padding-left:10px;padding-right:10px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important;animation:none !important}
+  }
+
+  /* ───────── English page additions ───────── */
+  .profile-role{
+    margin:0 0 26px;
+    font-family:var(--sans);
+    font-size:12.5px;
+    font-weight:600;
+    letter-spacing:.05em;
+    line-height:1.75;
+    color:var(--gold-ink);
+    text-transform:uppercase;
+  }
+  .channel-grid--two{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .channels-note{
+    margin:20px 0 0;
+    font-size:13.5px;font-weight:300;color:var(--ink-soft);line-height:1.8;
+  }
+  .channels-note a{color:var(--navy);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+  .channels-note a:hover{color:var(--gold-ink)}
+  .curriculum-meta div{grid-template-columns:68px minmax(0,1fr)}
+  .curriculum-meta dt{letter-spacing:.02em}
+  .store-note p a{overflow-wrap:anywhere}
+  @media (max-width:640px){
+    .profile-role{font-size:11.5px;letter-spacing:.04em}
+  }
+  @media (max-width:560px){
+    .channel-grid--two{grid-template-columns:1fr}
+    .curriculum-meta div{grid-template-columns:60px minmax(0,1fr)}
+    .faq-answer p{font-size:14px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="LineBible home">
+      <span>LineBible</span>
+    </a>
+    <nav class="head-nav" aria-label="Main menu">
+      <a class="head-link" href="#profile">About</a>
+      <a class="head-link" href="#books">Books</a>
+      <a class="head-link" href="#curriculum">Ministry</a>
+      <a class="head-link" href="#gallery">Gallery</a>
+      <a class="head-link head-link--gold" href="#contact">Invitation</a>
+      <a class="head-link head-link--en" href="../" hreflang="ko" lang="ko" aria-label="한국어 홈페이지">KR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ══════ HERO ══════ -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <img class="hero-logo" src="../assets/logo-wide-transparent.png" alt="LineBible" width="420" height="78">
+      <h1><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">LineBible</span></h1>
+      <p class="tagline"><span>Connected to the Word, Continuing with the Word,</span><span>Where We Connect, There Is the Way!</span></p>
+      <p class="hero-desc">
+        LineBible is a Bible ministry that connects people to the whole Word of God — from Genesis to Revelation.
+        Through Bible overview lectures, Bible conferences, online Word content, and study resources,
+        we help the Word of God reach daily life and the nations.
+      </p>
+      <div class="hero-actions">
+        <a class="hero-pdf-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener" hreflang="en">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 2 11 13"/><path d="M22 2l-7 20-4-9-9-4z"/>
+          </svg>
+          Invitation Request (English) <span class="arr" aria-hidden="true">→</span>
+        </a>
+        <a class="hero-pdf-btn hero-trial-btn" href="../demo/">Free Map Preview <span class="arr" aria-hidden="true">→</span></a>
+        <a class="hero-pdf-btn hero-invite-btn" href="#curriculum">Ministry Overview <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+      <ul class="pillars">
+        <li><b>01</b>Bible Overview Lectures</li>
+        <li><b>02</b>Bible Conferences</li>
+        <li><b>03</b>Online Word Content</li>
+        <li><b>04</b>Bible Study Resources</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ══════ THE MEANING OF LINE — L · I · N · E ══════ -->
+  <section class="creed line-meaning" id="line-meaning" aria-label="L·I·N·E — the meaning of our name">
+    <div class="wrap">
+      <div class="line-grid">
+        <div class="line-tabs" role="tablist" aria-orientation="vertical" aria-label="The meaning of LINE">
+          <button class="line-tab is-active" id="line-tab-l" type="button" role="tab" aria-selected="true" aria-controls="line-panel-l" tabindex="0" data-line="l">
+            <span class="line-letter" aria-hidden="true">L</span><span class="line-tab-copy"><span class="line-word">Link</span><span class="line-hint" aria-hidden="true">Select</span></span>
+          </button>
+          <button class="line-tab" id="line-tab-i" type="button" role="tab" aria-selected="false" aria-controls="line-panel-i" tabindex="-1" data-line="i">
+            <span class="line-letter" aria-hidden="true">I</span><span class="line-tab-copy"><span class="line-word">Insight</span><span class="line-hint" aria-hidden="true">Select</span></span>
+          </button>
+          <button class="line-tab" id="line-tab-n" type="button" role="tab" aria-selected="false" aria-controls="line-panel-n" tabindex="-1" data-line="n">
+            <span class="line-letter" aria-hidden="true">N</span><span class="line-tab-copy"><span class="line-word">Next</span><span class="line-hint" aria-hidden="true">Select</span></span>
+          </button>
+          <button class="line-tab" id="line-tab-e" type="button" role="tab" aria-selected="false" aria-controls="line-panel-e" tabindex="-1" data-line="e">
+            <span class="line-letter" aria-hidden="true">E</span><span class="line-tab-copy"><span class="line-word">Everyone</span><span class="line-hint" aria-hidden="true">Select</span></span>
+          </button>
+        </div>
+        <div class="line-panels">
+          <article class="line-panel is-active" id="line-panel-l" role="tabpanel" aria-labelledby="line-tab-l" data-line="l">
+            <p class="line-panel-eyebrow">L · Link</p>
+            <p class="line-panel-text">We connect the whole story of Scripture — from Genesis to Revelation — rather than isolated verses. When the Word connects to daily life, the road we are to walk comes into view.</p>
+          </article>
+          <article class="line-panel" id="line-panel-i" role="tabpanel" aria-labelledby="line-tab-i" data-line="i" aria-hidden="true">
+            <p class="line-panel-eyebrow">I · Insight</p>
+            <p class="line-panel-text">We see the Bible in three dimensions, set within the maps, history, and geography of its world. Passages that once seemed vague become clear at a glance, and the insight of the Word opens to discern the times.</p>
+          </article>
+          <article class="line-panel" id="line-panel-n" role="tabpanel" aria-labelledby="line-tab-n" data-line="n" aria-hidden="true">
+            <p class="line-panel-eyebrow">N · Next</p>
+            <p class="line-panel-text">We do not stop with today's believers; we raise up the next generation and the church. We prepare the next step so that families, churches, and mission fields may stand firmly on the Word.</p>
+          </article>
+          <article class="line-panel" id="line-panel-e" role="tabpanel" aria-labelledby="line-tab-e" data-line="e" aria-hidden="true">
+            <p class="line-panel-eyebrow">E · Everyone</p>
+            <p class="line-panel-text">The Bible is not a book for a select few. Beyond borders, languages, and generations, we open the way of the Word to everyone among all nations.</p>
+          </article>
+        </div>
+      </div>
+      <p class="creed-sub">Connecting generations in faith, parents and children, peoples and all nations, through the Word of God.</p>
+    </div>
+  </section>
+
+  <!-- ══════ PROFILE ══════ -->
+  <section class="profile" id="profile">
+    <div class="wrap">
+      <p class="kicker">Profile</p>
+      <p class="section-lead">Through lectures that let the whole flow of Scripture come into view at a glance, Rev. Kang-Hyun Kim has read the Word together with churches and Bible conferences across Korea and beyond.</p>
+
+      <div class="profile-grid">
+        <div>
+          <div class="portrait-card">
+            <img src="../assets/profile-web.jpg" alt="Rev. Kang-Hyun Kim" width="1600" height="2400">
+          </div>
+          <a class="photo-action" href="../assets/profile-web.jpg" download="Kang-Hyun-Kim-profile.jpg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/>
+            </svg>
+            Download high-resolution portrait
+          </a>
+        </div>
+
+        <div>
+          <h3 class="profile-name">Rev. Kang-Hyun Kim</h3>
+          <p class="profile-role">Director of LineBible · Rev. Kang-Hyun Kim · Professor, Kwangshin University · Bible Conference Speaker</p>
+
+          <div class="cv-block">
+            <h3>Present</h3>
+            <ul class="cv-list">
+              <li>Director, LineBible</li>
+              <li>Professor, Kwangshin University <small>(Bible Overview)</small></li>
+              <li>Bible Conference &amp; Seminar Speaker</li>
+            </ul>
+          </div>
+
+          <div class="cv-block">
+            <h3>Former</h3>
+            <ul class="cv-list">
+              <li>President, Saengteo Bible Ministry</li>
+              <li>Adjunct Professor, Youngnam Theological University</li>
+              <li>Bible Lecturer, Lifelong Education Center, Jeonju University</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <section class="greeting" aria-label="A word from the Director">
+        <div class="greeting-text">
+          <p>In churches and conference halls, I have met many people who wanted to draw near to the Bible but felt lost about where to begin and how to read it. LineBible began with the desire to join those scattered pieces of the Word into one flowing story.</p>
+          <p>For many years I have served local churches, presbyteries, districts, and associations in Korea and abroad with the Bible, and I have seen the power of the Word to build up a person and a community. I would gladly stand with you wherever the Word is needed — at Bible conferences, special lectures, Sunday services, and beyond.</p>
+          <p>Through the publication of study materials and online Word content, I will also join in the work of raising up “people of the Word” for the next generation and the mission field. Please pray and partner with us in this step that connects generations of faith, parents and children, peoples and nations, through the Word of God.</p>
+        </div>
+        <p class="greeting-sign">
+          <img src="../assets/signature-kimkanghyun.png" alt="Kang-Hyun Kim" width="1996" height="715">
+        </p>
+      </section>
+    </div>
+  </section>
+
+  <!-- ══════ BOOKS ══════ -->
+  <section class="books" id="books">
+    <div class="wrap">
+      <p class="kicker">Books</p>
+      <h2 class="section-title">Books</h2>
+      <p class="section-lead">Books for those meeting the Bible for the first time and for those who have read it for years. Korean editions are sold through major Korean bookstores, and eBook links let you preview part of the text. One title is available in English through Amazon.</p>
+
+      <div class="books-group">
+        <div class="books-group-head">
+          <h3>Published Books</h3>
+          <span class="rule"></span>
+        </div>
+        <ul class="book-grid book-grid--covers">
+          <li class="book book--cover">
+            <div class="book-cover">
+              <img src="../assets/books/fact-made-by-the-book.jpg" alt="Cover of What That Book Accomplished (그 책이 이루어 놓은 사실)" width="420" height="622" loading="lazy" decoding="async">
+            </div>
+            <div class="book-body">
+              <div class="book-info">
+                <span class="book-title">What That Book Accomplished</span>
+                <span class="book-meta">Korean edition · 『그 책이 이루어 놓은 사실』</span>
+              </div>
+              <div class="book-links">
+                <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000202408660" target="_blank" rel="noopener" aria-label="What That Book Accomplished at Kyobo Book Centre">Kyobo<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=317488263" target="_blank" rel="noopener" aria-label="What That Book Accomplished at Aladin">Aladin<span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+              <div class="book-links book-links--ebook">
+                <span class="book-link-label">eBook</span>
+                <a class="book-link" href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000005215872" target="_blank" rel="noopener" aria-label="What That Book Accomplished — Kyobo eBook">Kyobo eBook<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://www.yes24.com/product/goods/118863441" target="_blank" rel="noopener" aria-label="What That Book Accomplished — Yes24 eBook">Yes24 eBook<span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="book book--cover">
+            <div class="book-cover">
+              <img src="../assets/books/minimal-bible.jpg" alt="Cover of The Essential Bible (최소한의 성경)" width="420" height="617" loading="lazy" decoding="async">
+            </div>
+            <div class="book-body">
+              <div class="book-info">
+                <span class="book-title">The Essential Bible</span>
+                <span class="book-meta">Korean edition · 『최소한의 성경』</span>
+              </div>
+              <div class="book-links">
+                <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000220161368" target="_blank" rel="noopener" aria-label="The Essential Bible at Kyobo Book Centre">Kyobo<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://www.yes24.com/product/goods/191216199" target="_blank" rel="noopener" aria-label="The Essential Bible at Yes24">Yes24<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=394745723" target="_blank" rel="noopener" aria-label="The Essential Bible at Aladin">Aladin<span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+              <div class="book-links book-links--ebook">
+                <span class="book-link-label">eBook</span>
+                <a class="book-link" href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013142838" target="_blank" rel="noopener" aria-label="The Essential Bible — Kyobo eBook">Kyobo eBook<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://www.yes24.com/product/goods/191856382" target="_blank" rel="noopener" aria-label="The Essential Bible — Yes24 eBook">Yes24 eBook<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://max.aladin.co.kr/product/395764621" target="_blank" rel="noopener" aria-label="The Essential Bible — Aladin eBook">Aladin eBook<span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="book book--cover">
+            <div class="book-cover">
+              <img src="../assets/books/walk-into-new-testament.jpg" alt="Cover of Walking into the New Testament (걸어서 신약 속으로)" width="420" height="622" loading="lazy" decoding="async">
+            </div>
+            <div class="book-body">
+              <div class="book-info">
+                <span class="book-title">Walking into the New Testament</span>
+                <span class="book-meta">Korean edition · 『걸어서 신약 속으로』</span>
+              </div>
+              <div class="book-links">
+                <a class="book-link" href="https://product.kyobobook.co.kr/detail/S000221162670" target="_blank" rel="noopener" aria-label="Walking into the New Testament at Kyobo Book Centre">Kyobo<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://www.yes24.com/product/goods/195955991" target="_blank" rel="noopener" aria-label="Walking into the New Testament at Yes24">Yes24<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=401411407" target="_blank" rel="noopener" aria-label="Walking into the New Testament at Aladin">Aladin<span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+              <div class="book-links book-links--ebook">
+                <span class="book-link-label">eBook</span>
+                <a class="book-link" href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013664715" target="_blank" rel="noopener" aria-label="Walking into the New Testament — Kyobo eBook">Kyobo eBook<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://www.yes24.com/product/goods/197677074" target="_blank" rel="noopener" aria-label="Walking into the New Testament — Yes24 eBook">Yes24 eBook<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://max.aladin.co.kr/product/403737083" target="_blank" rel="noopener" aria-label="Walking into the New Testament — Aladin eBook">Aladin eBook<span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="book book--cover">
+            <div class="book-cover">
+              <img src="../assets/books/line-walk-new-testament-map.jpg" alt="Cover of Walking the New Testament Map, Line by Line (라인 따라 걷는 신약 지도)" width="420" height="622" loading="lazy" decoding="async">
+            </div>
+            <div class="book-body">
+              <div class="book-info">
+                <span class="book-title">Walking the New Testament Map, Line by Line</span>
+                <span class="book-meta">Published · E-book (Korean; U-Paper review in progress)</span>
+                <p class="book-desc">A 200-page full-color workbook that follows the routes and modern place names of all 27 New Testament books — from the life of Jesus through Acts, the Epistles, and Revelation. The Korean edition is available through the Korean page.</p>
+              </div>
+              <div class="book-links">
+                <a class="book-link" href="../#store" aria-label="Details and order for the New Testament map workbook (Korean page)">Details &amp; Order (Korean)<span class="arr" aria-hidden="true">→</span></a>
+                <a class="book-link" href="../demo/" aria-label="Free New Testament map preview">Free Map Preview<span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="book book--cover">
+            <div class="book-cover">
+              <img src="../assets/books/early-korean-protestant-colporteurs.jpg" alt="Cover of Early Korean Protestant Colporteurs: A Theological-Intellectual History" width="420" height="630" loading="lazy" decoding="async">
+            </div>
+            <div class="book-body">
+              <div class="book-info">
+                <span class="book-title en">Early Korean Protestant Colporteurs:<br>A Theological-Intellectual History</span>
+                <span class="book-meta">English edition</span>
+              </div>
+              <div class="book-links">
+                <a class="book-link" href="https://www.amazon.com/dp/1964871107" target="_blank" rel="noopener" aria-label="Early Korean Protestant Colporteurs on Amazon">Amazon<span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+              <div class="book-links book-links--ebook">
+                <span class="book-link-label">eBook · Audiobook</span>
+                <a class="book-link" href="https://www.amazon.com/dp/B0FPRNZFZR" target="_blank" rel="noopener" aria-label="Early Korean Protestant Colporteurs on Kindle">Kindle<span class="arr" aria-hidden="true">↗</span></a>
+                <a class="book-link" href="https://www.audible.com/search?searchAuthor=Kang-Hyun+Kim" target="_blank" rel="noopener" aria-label="Early Korean Protestant Colporteurs on Audible">Audible<span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="books-group">
+        <div class="books-group-head books-group-head--note">
+          <h3>Forthcoming</h3>
+          <span class="rule"></span>
+          <p class="books-group-note">Please pray with us that these books may reach readers in due time, and consider partnering in this publishing work. <a href="#support">Partnership <span aria-hidden="true">→</span></a></p>
+        </div>
+        <ul class="book-grid book-grid--series">
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">Walking into the Old Testament</span>
+              <span class="book-meta">Korean edition · Expected late February 2027</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking into the Old Testament">Release news<span class="arr" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">Walking the Old Testament Map, Line by Line</span>
+              <span class="book-meta">Korean edition · Forthcoming</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Old Testament Map">Release news<span class="arr" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title">Walking the Intertestamental Map, Line by Line</span>
+              <span class="book-meta">Korean edition · Forthcoming</span>
+            </div>
+            <div class="book-links">
+              <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Intertestamental Map">Release news<span class="arr" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="books-group">
+        <div class="books-group-head">
+          <h3>Academic Profile</h3>
+          <span class="rule"></span>
+          <span class="books-group-count">Google Scholar</span>
+        </div>
+        <ul class="book-grid book-grid--single">
+          <li class="book">
+            <div class="book-info">
+              <span class="book-title en">Kang Hyun Kim · ORCID 0000-0002-9347-5050</span>
+              <span class="book-meta">Academic profile</span>
+              <p class="book-desc">A list of academic articles and citation information is available on the Google Scholar profile.</p>
+            </div>
+            <div class="book-links">
+              <a class="book-link" href="https://scholar.google.com/citations?hl=en&amp;user=0ywcBeAAAAAJ" target="_blank" rel="noopener" aria-label="Kang Hyun Kim on Google Scholar">Google Scholar<span class="arr" aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="store-note" id="materials">
+        <p><strong>Study Materials (Korean)</strong> The 200-page New Testament workbook and the five lecture map sets — Old Testament Parts 1–3 (Patriarchs, Exodus &amp; Conquest / Judges &amp; Samuel / Kings, Prophets &amp; Return from Exile), Gospels, and Paul — are available through the Korean order page. For international orders or group inquiries, please email <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
+        <div class="store-links">
+          <a class="store-link store-link--main" href="../#store">Korean Order Page <span class="arr" aria-hidden="true">→</span></a>
+          <a class="store-link" href="../demo/">Free Map Preview (Korean)</a>
+          <a class="store-link" href="mailto:biblelover@kakao.com?subject=LineBible%20Study%20Materials%20Inquiry">Email Inquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ MINISTRY FOCUS · CURRICULUM ══════ -->
+  <section class="curriculum" id="curriculum" aria-labelledby="curriculum-title">
+    <div class="wrap">
+      <p class="kicker">Ministry Focus</p>
+      <h2 class="section-title" id="curriculum-title">Curriculum · Teaching Topics</h2>
+      <p class="section-lead">The Old and New Testaments are each offered as a four-session series, and Bible-map and history seminars and guest preaching are arranged to fit the gathering and its audience.</p>
+
+      <div class="curriculum-grid">
+        <article class="curriculum-card">
+          <div class="curriculum-head">
+            <span class="curriculum-no">01</span>
+            <span class="curriculum-badge">4 Sessions · Separate Series</span>
+          </div>
+          <h3 class="curriculum-title">Old Testament Line</h3>
+          <p class="curriculum-desc">A four-session overview that traces the great flow of all 39 Old Testament books, from Genesis to Malachi, across Bible maps — integrating history and geography into one line.</p>
+          <dl class="curriculum-meta">
+            <div><dt>Audience</dt><dd>Local churches (all members, departments), presbyteries, districts and associations, teachers, church officers, young adults, and senior fellowships</dd></div>
+            <div><dt>Format</dt><dd>90 minutes per session · 4 sessions from Sunday afternoon through Wednesday evening · morning (daytime) or dawn sessions can be added</dd></div>
+          </dl>
+          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="curriculum-card">
+          <div class="curriculum-head">
+            <span class="curriculum-no">02</span>
+            <span class="curriculum-badge">4 Sessions · Separate Series</span>
+          </div>
+          <h3 class="curriculum-title">New Testament Line</h3>
+          <p class="curriculum-desc">From the life of Jesus through Acts, the Epistles, and Revelation, this four-session overview follows the flow of all 27 New Testament books across Bible maps: Gospels → Acts → Epistles → Revelation.</p>
+          <dl class="curriculum-meta">
+            <div><dt>Audience</dt><dd>Local churches (all members, departments), presbyteries, districts and associations, teachers, church officers, young adults, and senior fellowships</dd></div>
+            <div><dt>Format</dt><dd>90 minutes per session · 4 sessions from Sunday afternoon through Wednesday evening · held after the Old Testament Line as a separate series</dd></div>
+          </dl>
+          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="curriculum-card">
+          <div class="curriculum-head">
+            <span class="curriculum-no">03</span>
+            <span class="curriculum-badge">Special Seminar</span>
+          </div>
+          <h3 class="curriculum-title">Bible Map · History Seminars</h3>
+          <p class="curriculum-desc">Special seminars that study intertestamental history, Reformation sites and church history, and early Korean missions together with Bible maps and history. Custom topics are also available, including <em>What That Book Accomplished</em> (Scripture &amp; Revival), the importance of biblical parenting and education, and how to lead a 52-week small group or a one-year Bible reading.</p>
+          <dl class="curriculum-meta">
+            <div><dt>Audience</dt><dd>Teachers and parents, church officers, pastors and ministry workers, senior fellowships and schools</dd></div>
+            <div><dt>Format</dt><dd>One-day seminar, teacher training, officers' seminar, or pastors' seminar — a single session or a series, tailored to the gathering</dd></div>
+          </dl>
+          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="curriculum-card">
+          <div class="curriculum-head">
+            <span class="curriculum-no">04</span>
+            <span class="curriculum-badge">Sunday · Wednesday · Friday</span>
+          </div>
+          <h3 class="curriculum-title">Guest Preaching · Word Meetings</h3>
+          <p class="curriculum-desc">We preach at Word gatherings of local churches, presbyteries, districts, and associations, and at Sunday, Wednesday, and Friday services. Requests are welcome when a senior pastor's position is vacant or the pastor is away; overseas Korean churches and mission organizations may be served with interpretation.</p>
+          <dl class="curriculum-meta">
+            <div><dt>Audience</dt><dd>Local churches, presbyteries, districts and associations, mission organizations, overseas Korean churches, military churches, and schools</dd></div>
+            <div><dt>Format</dt><dd>Requested services (Sunday 1st/2nd/3rd, Sunday afternoon, Wednesday, Friday) — schedule and theme arranged together</dd></div>
+          </dl>
+          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+
+      <p class="curriculum-note">
+        <strong>The Old Testament Line and the New Testament Line are separate series.</strong> Usually the four-session Old Testament Line is completed first, and after an interval the four-session New Testament Line follows. Ministry is available in person (on-site), online via Zoom, or hybrid, with teaching in English or with a local-language interpreter arranged by the host. Custom topics are also possible. The invitation process is: submit the English request form → we review and contact you → schedule and theme confirmed together.
+      </p>
+    </div>
+  </section>
+
+  <!-- ══════ GLOBAL CHANNELS ══════ -->
+  <section class="channels" id="channels">
+    <div class="wrap">
+      <p class="kicker">Global Channels</p>
+      <h2 class="section-title">Connect with LineBible</h2>
+      <p class="section-lead">Word content and news from LineBible in English. Korean-language channels are also available on the Korean page.</p>
+
+      <div class="video-head">
+        <h3>English Channels</h3>
+        <span class="rule" aria-hidden="true"></span>
+      </div>
+      <ul class="channel-grid channel-grid--two">
+        <li>
+          <a class="channel" href="https://www.youtube.com/@linebible_en" target="_blank" rel="noopener">
+            <span class="ch-icon ch-icon--youtube" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>
+            <span class="ch-text">
+              <span class="ch-name">YouTube · LINE BIBLE EN</span>
+              <span class="ch-handle">youtube.com/@linebible_en</span>
+            </span>
+            <span class="ch-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="channel" href="https://www.instagram.com/linebible.en/" target="_blank" rel="noopener">
+            <span class="ch-icon ch-icon--instagram" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="#FFFFFF" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span>
+            <span class="ch-text">
+              <span class="ch-name">Instagram · @linebible.en</span>
+              <span class="ch-handle">instagram.com/linebible.en</span>
+            </span>
+            <span class="ch-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="channel" href="https://www.threads.com/@linebible.en" target="_blank" rel="noopener">
+            <span class="ch-icon ch-icon--threads" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="#101010" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg></span>
+            <span class="ch-text">
+              <span class="ch-name">Threads · @linebible.en</span>
+              <span class="ch-handle">threads.com/@linebible.en</span>
+            </span>
+            <span class="ch-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="channel" href="https://www.facebook.com/linebible.en/" target="_blank" rel="noopener">
+            <span class="ch-icon ch-icon--facebook" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="#1877F2" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span>
+            <span class="ch-text">
+              <span class="ch-name">Facebook · LINE BIBLE Global</span>
+              <span class="ch-handle">facebook.com/linebible.en</span>
+            </span>
+            <span class="ch-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+      <p class="channels-note">Korean-language channels — YouTube @linebible · Instagram @linebible · Threads @linebible · Facebook · Naver Blog — <a href="../#channels">view Korean channels</a></p>
+    </div>
+  </section>
+
+  <!-- ══════ GALLERY — GAZE ══════ -->
+  <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <p class="kicker">Gallery</p>
+      <h2 class="section-title" id="gallery-title">Gaze <span class="title-sub">Scenery captured on a phone, as one would hold a poem</span></h2>
+      <p class="section-lead">Every photograph here was taken by Rev. Kang-Hyun Kim with his phone.<br>Click any photo to enjoy the biblical lands and landscapes met along the way, and a frame of each season, at full size.</p>
+
+      <div class="gallery-tabs" role="group" aria-label="Choose a photo category">
+        <button type="button" class="gallery-tab" data-filter="all" aria-pressed="true">All <span class="count">(20)</span></button>
+        <button type="button" class="gallery-tab" data-filter="holy" aria-pressed="false">Biblical Lands · Reformation <span class="count">(6)</span></button>
+        <button type="button" class="gallery-tab" data-filter="world" aria-pressed="false">Worldscapes <span class="count">(6)</span></button>
+        <button type="button" class="gallery-tab" data-filter="local" aria-pressed="false">Korea · Seasons <span class="count">(8)</span></button>
+      </div>
+
+      <ul class="gallery-grid" id="gallery-grid">
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Corinth, Greece · Temple of Apollo">
+            <img src="../assets/gallery/corinth-apollo-temple.jpg" alt="Doric columns of the Temple of Apollo in ancient Corinth under a blue sky" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Biblical Lands · Reformation</span>
+              <span class="gallery-caption">Corinth, Greece · Temple of Apollo</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Scottish Highlands · Mountains and Glen">
+            <img src="../assets/gallery/scottish-highlands.jpg" alt="Green mountains and a glen beneath clouds in the Scottish Highlands" width="1200" height="610" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Worldscapes</span>
+              <span class="gallery-caption">Scottish Highlands · Mountains and Glen</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Golden Sunrise over the Sea">
+            <img src="../assets/gallery/sunrise-sea.jpg" alt="Golden sun rising over a calm sea with a bird in flight" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Korea · Seasons</span>
+              <span class="gallery-caption">Golden Sunrise over the Sea</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Corinth Canal, Greece">
+            <img src="../assets/gallery/corinth-canal.jpg" alt="The straight channel of the Corinth Canal cutting between steep cliffs" width="1200" height="679" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Biblical Lands · Reformation</span>
+              <span class="gallery-caption">Corinth Canal, Greece</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Sydney Opera House, Australia">
+            <img src="../assets/gallery/sydney-opera-house.jpg" alt="White shell roofs of the Sydney Opera House under a blue sky" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Worldscapes</span>
+              <span class="gallery-caption">Sydney Opera House, Australia</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Sunset over Hanok Tiles">
+            <img src="../assets/gallery/hanok-sunset.jpg" alt="The sun setting above traditional Korean hanok roof tiles under a pink sky" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Korea · Seasons</span>
+              <span class="gallery-caption">Sunset over Hanok Tiles</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Meteora, Greece · Monastery on the Rock">
+            <img src="../assets/gallery/meteora-monastery.jpg" alt="A monastery perched on a towering rock pillar in Meteora" width="1200" height="405" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Biblical Lands · Reformation</span>
+              <span class="gallery-caption">Meteora, Greece · Monastery on the Rock</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Sydney Harbour Bridge, Australia">
+            <img src="../assets/gallery/sydney-harbour-bridge.jpg" alt="Sydney Harbour Bridge and a ferry as evening lights come on" width="1200" height="802" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Worldscapes</span>
+              <span class="gallery-caption">Sydney Harbour Bridge, Australia</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Persimmon Tree in Late Autumn">
+            <img src="../assets/gallery/persimmon-tree.jpg" alt="Ripe persimmons hanging on branches against a deep blue sky" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Korea · Seasons</span>
+              <span class="gallery-caption">Persimmon Tree in Late Autumn</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Pamukkale, Türkiye · White Limestone Terraces">
+            <img src="../assets/gallery/pamukkale-terraces.jpg" alt="White terraced travertine pools of Pamukkale with turquoise water" width="1200" height="567" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Biblical Lands · Reformation</span>
+              <span class="gallery-caption">Pamukkale, Türkiye · White Limestone Terraces</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Paris, France · Eiffel Tower">
+            <img src="../assets/gallery/paris-eiffel-tower.jpg" alt="The Eiffel Tower rising against a blue sky with drifting clouds" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Worldscapes</span>
+              <span class="gallery-caption">Paris, France · Eiffel Tower</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="New Sprout on a Cut Tree">
+            <img src="../assets/gallery/new-sprout.jpg" alt="A fresh green sprout growing from the cut end of a tree trunk" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Korea · Seasons</span>
+              <span class="gallery-caption">New Sprout on a Cut Tree</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Noyon, France · Handwritten Signature of John Calvin">
+            <img src="../assets/gallery/calvin-signature.jpg" alt="Archival document bearing the handwritten signature of John Calvin at the Musée Jean Calvin in Noyon" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Biblical Lands · Reformation</span>
+              <span class="gallery-caption">Noyon, France · Handwritten Signature of John Calvin</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Strasbourg, France · Petite France">
+            <img src="../assets/gallery/strasbourg-petite-france.jpg" alt="Half-timbered houses along a canal in Petite France, Strasbourg" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Worldscapes</span>
+              <span class="gallery-caption">Strasbourg, France · Petite France</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Seoraksan · Peaks Beyond the Rocks">
+            <img src="../assets/gallery/seoraksan-rocks.jpg" alt="A dramatic peak visible through a gap between granite rocks in Seoraksan" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Korea · Seasons</span>
+              <span class="gallery-caption">Seoraksan · Peaks Beyond the Rocks</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="holy">
+          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Heidelberg, Germany · Heiliggeistkirche Interior">
+            <img src="../assets/gallery/heidelberg-heiliggeistkirche.jpg" alt="Gothic vaulted ceiling, stone pillars, and wooden chairs inside Heiliggeistkirche in Heidelberg" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Biblical Lands · Reformation</span>
+              <span class="gallery-caption">Heidelberg, Germany · Heiliggeistkirche Interior</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="world">
+          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Rothenburg, Germany · Christmas Village">
+            <img src="../assets/gallery/rothenburg-christmas-tree.jpg" alt="A towering white Christmas tree and festive decorations in Rothenburg's Christmas village" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Worldscapes</span>
+              <span class="gallery-caption">Rothenburg, Germany · Christmas Village</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Autumn Lake and Sky">
+            <img src="../assets/gallery/autumn-lake.jpg" alt="Autumn trees and clouds reflected in a still lake" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Korea · Seasons</span>
+              <span class="gallery-caption">Autumn Lake and Sky</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Nokdong Port, Goheung · Soryok Bridge at Sunset">
+            <img src="../assets/gallery/nokdong-sunset.jpg" alt="Soryok Bridge and Nokdong Port glowing under a red sunset sky" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Korea · Seasons</span>
+              <span class="gallery-caption">Nokdong Port, Goheung · Soryok Bridge at Sunset</span>
+            </span>
+          </button>
+        </li>
+        <li class="gallery-item" data-category="local">
+          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Nokdong Port, Goheung · Fishing Boats at Dusk">
+            <img src="../assets/gallery/nokdong-harbor-dusk.jpg" alt="Fishing boats moored at Nokdong Port at dusk with the lit Soryok Bridge beyond" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-meta">
+              <span class="gallery-tag">Korea · Seasons</span>
+              <span class="gallery-caption">Nokdong Port, Goheung · Fishing Boats at Dusk</span>
+            </span>
+          </button>
+        </li>
+      </ul>
+
+      <p class="gallery-note"><strong>Click any photo</strong> to view it larger. Use the <strong>← →</strong> keys to move between photos and <strong>ESC</strong> to close.</p>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <figure class="lightbox-figure">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-cap">
+        <span class="lightbox-tag" id="lightbox-tag"></span>
+        <span class="lightbox-text" id="lightbox-caption"></span>
+        <span class="lightbox-count" id="lightbox-count"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox-btn lightbox-close" id="lightbox-close" aria-label="Close">×</button>
+    <button type="button" class="lightbox-btn lightbox-prev" id="lightbox-prev" aria-label="Previous photo">‹</button>
+    <button type="button" class="lightbox-btn lightbox-next" id="lightbox-next" aria-label="Next photo">›</button>
+  </div>
+
+  <!-- ══════ PARTNERSHIP · MISSION FUND ══════ -->
+  <section class="support" id="support" aria-labelledby="support-title">
+    <div class="wrap">
+      <p class="kicker">Partnership</p>
+      <h2 class="section-title" id="support-title">Walk With Us · Mission Fund</h2>
+      <p class="section-lead">Partner with LineBible in raising up the next generation and the mission field through the Word.</p>
+
+      <div class="support-card">
+        <div class="support-receipt">
+          <span class="support-receipt-tag">Mission Fund</span>
+          <p class="support-receipt-text"><strong>Giving through Mission Fund</strong> · Korean religious-organization gift receipt (No. 41)</p>
+        </div>
+
+        <p class="support-message">
+          Even a small, steady gift becomes a great strength for the work of the Word — <strong>reaching souls, the nations, and the next generation</strong>.
+        </p>
+        <p class="support-open">We welcome the partnership of individual believers as well as churches, organizations, and mission societies.</p>
+
+        <div class="support-actions">
+          <a class="support-btn" href="https://go.missionfund.org/linebible" target="_blank" rel="noopener">
+            Give through Mission Fund <span class="arr" aria-hidden="true">↗</span>
+          </a>
+          <span class="support-badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle class="badge-disc" cx="12" cy="12" r="12"/>
+              <path class="badge-check" d="M6.7 12.4l3.5 3.5 7.1-7.6" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Tax receipt available <strong class="red-bold">(Korea)</strong>
+          </span>
+        </div>
+        <p class="support-note">
+          Gifts through Mission Fund are processed under the name <strong>“Mission Fund”</strong>, and a Korean year-end gift receipt is issued in early the following year. The Mission Fund page is in Korean.
+        </p>
+
+        <div class="support-account">
+          <span class="support-account-label">International &amp; Other Giving</span>
+          <p class="support-account-num">For international giving, church-to-church partnership, or wire transfer details, please contact <span class="support-account-holder">biblelover@kakao.com</span>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════ FAQ ══════ -->
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
+      <p class="section-lead">Answers to questions often asked before inviting LineBible for a Bible conference, seminar, special lecture, or guest preaching.</p>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q" aria-hidden="true">Q</span>
+            <span class="faq-question">How is a Bible conference structured, and how long does it take?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>The <strong>Old Testament Line</strong> and the <strong>New Testament Line</strong> are each a <strong>four-session series</strong>, offered separately rather than in one run. Each session lasts about <strong>90 minutes</strong>. A conference usually runs from Sunday afternoon service through Wednesday evening, completing the Old Testament Line first and following it, after an interval, with the New Testament Line (four sessions).</p>
+            <p>Morning (daytime) sessions or early dawn gatherings can be added as needed.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q" aria-hidden="true">Q</span>
+            <span class="faq-question">What does the host need to prepare on stage?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>The speaker teaches from his own laptop (LG Gram · Windows) connected to the stage screen, so a <strong>standard HDMI cable on stage</strong> is all that is needed; he brings his own USB-C to HDMI adapter. <strong>No laptop audio connection is required</strong> (display only).</p>
+            <p>Wired, wireless, or headset microphones are all fine. A bottle of water and a cup at the podium are all we ask for.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q" aria-hidden="true">Q</span>
+            <span class="faq-question">What should participants bring?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>A <strong>paper Bible, a pen, and a highlighter</strong>. <strong>Three-color pens and three-color highlighters</strong> are especially recommended. You are welcome to share this notice directly in your bulletin.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q" aria-hidden="true">Q</span>
+            <span class="faq-question">Can LineBible serve overseas, or in presbytery, district, and online gatherings?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Yes. Invitations are welcome from local churches; presbyteries, districts, and associations; mission organizations; teachers, church officers, young adults, and senior fellowships; and schools and military churches. Overseas Korean churches and mission organizations may be served with interpretation, and LineBible has ministered in Cambodia, Vietnam, Australia, Germany, and beyond.</p>
+            <p>Ministry is available <strong>in person (on-site), online via Zoom, or hybrid</strong>. Wherever you are, simply share your preferred dates and place in the <a href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English invitation form</a>, and we will be in touch.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary>
+            <span class="faq-q" aria-hidden="true">Q</span>
+            <span class="faq-question">How can I ask about books, study materials, or group orders?</span>
+            <span class="faq-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="faq-answer">
+            <p>Individual Korean books are available through the bookstore and eBook links in the <a href="#books">Books</a> section, and the English book is available on Amazon. For group orders of books or study materials, or any question before inviting, email <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
+          </div>
+        </details>
+      </div>
+
+      <p class="faq-foot">For anything else, write to <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a> or send the <a href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English invitation form</a>.</p>
+    </div>
+  </section>
+
+  <!-- ══════ GLOBAL INVITATION · CONTACT ══════ -->
+  <section class="contact" id="contact">
+    <div class="wrap narrow">
+      <p class="kicker">Global Invitation</p>
+      <h2>Invitation Request</h2>
+      <p class="contact-creed">The Word Works!</p>
+      <p>
+        LineBible is available for Bible conferences, seminars, special lectures, and guest preaching — in person, online via Zoom, or hybrid, in English or with interpretation.
+        Please share your request in the English invitation form below, and we will be in touch promptly.
+      </p>
+      <div class="contact-actions">
+        <a class="apply-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener" hreflang="en">
+          Global Invitation Request (English) <span class="arr" aria-hidden="true">↗</span>
+        </a>
+        <a class="apply-btn apply-btn--en" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener" hreflang="ko" lang="ko">
+          한국어 초청 신청서 <span class="arr" aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="contact-links">
+        <a class="ghost-btn" href="mailto:biblelover@kakao.com?subject=LineBible%20Inquiry">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5 12 13l8.5-5.5"/>
+          </svg>
+          biblelover@kakao.com
+        </a>
+        <a class="ghost-btn" href="https://www.youtube.com/@linebible_en" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9.2l5 2.8-5 2.8z"/>
+          </svg>
+          YouTube · LINE BIBLE EN
+        </a>
+        <a class="ghost-btn" href="../" hreflang="ko" lang="ko">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/>
+          </svg>
+          한국어 홈페이지
+        </a>
+      </div>
+      <p class="contact-meta">Director of LineBible · Rev. Kang-Hyun Kim · Professor, Kwangshin University · Bible Conference Speaker<br>LineBible · Unique No. <span class="num">216-82-76760</span></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div class="foot-brand">LineBible</div>
+      <div>
+        Bible Ministry Institute · Unique No. <span class="num">216-82-76760</span><br>
+        © 2026 LineBible. Connected to the Word, Continuing with the Word — Where We Connect, There Is the Way!
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+/* 포토 갤러리: 카테고리 필터 + 라이트박스(이전/다음/닫기/ESC/방향키) */
+(function(){
+  var section=document.getElementById('gallery');
+  if(!section){return;}
+  var cards=Array.prototype.slice.call(section.querySelectorAll('.gallery-card'));
+  var items=cards.map(function(c){return c.closest('.gallery-item');});
+  var tabs=Array.prototype.slice.call(section.querySelectorAll('.gallery-tab'));
+  var lb=document.getElementById('gallery-lightbox');
+  var lbImg=document.getElementById('lightbox-img');
+  var lbTag=document.getElementById('lightbox-tag');
+  var lbCaption=document.getElementById('lightbox-caption');
+  var lbCount=document.getElementById('lightbox-count');
+  var btnClose=document.getElementById('lightbox-close');
+  var btnPrev=document.getElementById('lightbox-prev');
+  var btnNext=document.getElementById('lightbox-next');
+  if(!cards.length||!lb||!lbImg){return;}
+  var visible=[];
+  var current=0;
+  var lastFocus=null;
+
+  function refreshVisible(){
+    visible=cards.filter(function(c){return !c.closest('.gallery-item').hidden;});
+  }
+
+  function show(index){
+    if(!visible.length){return;}
+    current=(index+visible.length)%visible.length;
+    var card=visible[current];
+    var img=card.querySelector('img');
+    var cap=card.getAttribute('data-caption')||'';
+    var tag=card.getAttribute('data-category-label')||'';
+    lbImg.src=img.getAttribute('src');
+    lbImg.alt=img.getAttribute('alt')||cap;
+    lbTag.textContent=tag;
+    lbCaption.textContent=cap;
+    lbCount.textContent=(current+1)+' / '+visible.length;
+  }
+
+  function openLightbox(card){
+    refreshVisible();
+    var idx=visible.indexOf(card);
+    if(idx<0){idx=0;}
+    lastFocus=document.activeElement;
+    show(idx);
+    lb.removeAttribute('hidden');
+    document.body.classList.add('lb-open');
+    btnClose.focus();
+  }
+
+  function closeLightbox(){
+    if(lb.hidden){return;}
+    lb.setAttribute('hidden','');
+    document.body.classList.remove('lb-open');
+    lbImg.removeAttribute('src');
+    if(lastFocus&&typeof lastFocus.focus==='function'){lastFocus.focus();}
+  }
+
+  function step(delta){
+    if(lb.hidden){return;}
+    show(current+delta);
+  }
+
+  cards.forEach(function(card){
+    card.addEventListener('click',function(){openLightbox(card);});
+  });
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      var filter=tab.getAttribute('data-filter');
+      tabs.forEach(function(t){t.setAttribute('aria-pressed',(t===tab)?'true':'false');});
+      items.forEach(function(item){
+        var showItem=(filter==='all'||item.getAttribute('data-category')===filter);
+        if(showItem){item.removeAttribute('hidden');}
+        else{item.setAttribute('hidden','');}
+      });
+      refreshVisible();
+    });
+  });
+
+  btnClose.addEventListener('click',closeLightbox);
+  btnPrev.addEventListener('click',function(){step(-1);});
+  btnNext.addEventListener('click',function(){step(1);});
+  lb.addEventListener('click',function(e){
+    if(e.target===lb){closeLightbox();}
+  });
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden){return;}
+    if(e.key==='Escape'){e.preventDefault();closeLightbox();}
+    else if(e.key==='ArrowLeft'){e.preventDefault();step(-1);}
+    else if(e.key==='ArrowRight'){e.preventDefault();step(1);}
+    else if(e.key==='Tab'){
+      /* 라이트박스 안에서 포커스 순환 */
+      var focusables=[btnPrev,btnClose,btnNext];
+      var pos=focusables.indexOf(document.activeElement);
+      if(pos===-1){e.preventDefault();btnClose.focus();}
+      else if(e.shiftKey){e.preventDefault();focusables[(pos+focusables.length-1)%focusables.length].focus();}
+      else{e.preventDefault();focusables[(pos+1)%focusables.length].focus();}
+    }
+  });
+
+  refreshVisible();
+})();
+</script>
+
+<script>
+/* 이름의 뜻 — L · I · N · E 세로 탭: 클릭·↑/↓ 방향키로 전환 */
+(function(){
+  var section=document.getElementById('line-meaning');
+  if(!section){return;}
+  var tablist=section.querySelector('[role="tablist"]');
+  var tabs=Array.prototype.slice.call(section.querySelectorAll('.line-tab'));
+  var panels=Array.prototype.slice.call(section.querySelectorAll('.line-panel'));
+  if(!tabs.length||!tablist){return;}
+
+  function select(index,focusTab){
+    index=(index+tabs.length)%tabs.length;
+    tabs.forEach(function(tab,i){
+      var on=(i===index);
+      tab.classList.toggle('is-active',on);
+      tab.setAttribute('aria-selected',on?'true':'false');
+      tab.setAttribute('tabindex',on?'0':'-1');
+      if(on&&focusTab){tab.focus();}
+    });
+    panels.forEach(function(panel,i){
+      var on=(i===index);
+      panel.classList.toggle('is-active',on);
+      if(on){panel.removeAttribute('aria-hidden');}
+      else{panel.setAttribute('aria-hidden','true');}
+    });
+  }
+
+  tabs.forEach(function(tab,i){
+    tab.addEventListener('click',function(){
+      select(i,false);
+      try{tab.focus({preventScroll:true});}catch(e){tab.focus();}
+    });
+  });
+
+  tablist.addEventListener('keydown',function(e){
+    var cur=tabs.indexOf(document.activeElement);
+    if(cur<0){return;}
+    if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();select(cur+1,true);}
+    else if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();select(cur-1,true);}
+    else if(e.key==='Home'){e.preventDefault();select(0,true);}
+    else if(e.key==='End'){e.preventDefault();select(tabs.length-1,true);}
+  });
+})();
+</script>
+</body>
+</html>
