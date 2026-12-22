@@ -12,7 +12,8 @@
 
 | 경로 | 내용 |
 |---|---|
-| `index.html` | 한국어 소개 페이지 (모든 스타일·마크업 포함) |
+| `index.html` | Welcome 언어 선택 첫 화면 (한국어 `/ko/` · English `/en/`, `#store` 등 해시 직통 링크는 해당 본문으로 자동 이동) |
+| `ko/index.html` | 한국어 소개 페이지 (모든 스타일·마크업 포함) |
 | `en/index.html` | 영문 전용 소개 페이지 (https://linebible.github.io/en/, 상단 KR 버튼으로 한국어 페이지 연결) |
 | `assets/profile-web.jpg` | 대표 프로필 사진 1600×2400 (다운로드용 원본) |
 | `assets/signature-kimkanghyun.png` | 대표 자필 서명 (투명 배경 1996×715) |
