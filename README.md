@@ -21,7 +21,8 @@
 | `assets/logo-mark-256.png` | 파비콘용 로고 마크 |
 | `assets/apple-touch-icon.png` | iOS 홈 화면 아이콘 |
 | `assets/logo-wide-transparent.png` | 공식 로고 LineBible 워드마크 (투명 배경, 971×181) |
-| `assets/og-1200x630.png` | 카카오톡·SNS 링크 미리보기 카드 (한국어) |
+| `assets/og-welcome-v2.png` | 카카오톡·SNS 링크 미리보기 카드 — 한국어·Welcome 공용 (1200×630, 새 로고·새 슬로건) |
 | `assets/og-en-1200x630.png` | 영문 페이지 링크 미리보기 카드 |
+| `assets/og-1200x630.png` | 구 미리보기 카드 (참조 없음, 보존용) |
 
 GitHub Pages: `main` 브랜치 루트(`/`)에서 게시합니다.
