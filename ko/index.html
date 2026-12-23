@@ -600,6 +600,12 @@
   .book-link .arr{font-size:10px;opacity:.55;line-height:1}
   .book-link.kakao{border-color:rgba(201,162,39,.55);color:var(--gold-ink)}
   .book-link.kakao:hover{background:var(--gold);border-color:var(--gold);color:var(--white)}
+  .book-link--payhip{
+    background:var(--gold);border-color:var(--gold);color:var(--navy-deep);font-weight:700;
+    box-shadow:0 10px 20px -14px rgba(138,109,15,.7);
+  }
+  .book-link--payhip:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
+  .book-link--payhip .arr{opacity:.75}
   .book-links--ebook{align-items:center}
   .book-link-label{
     display:inline-flex;align-items:center;
@@ -1559,6 +1565,9 @@
   .trial-callout-title{margin:2px 0 4px;font-family:var(--serif);font-size:17px;font-weight:700;color:var(--navy);line-height:1.45;letter-spacing:-.01em}
   .trial-callout-desc{margin:0;font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.7}
   .trial-callout .resource-btn .arr{font-size:13px;font-weight:400}
+  .trial-callout-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .resource-btn--payhip{background:var(--navy);color:var(--white);box-shadow:0 14px 28px -20px rgba(20,44,70,.7)}
+  .resource-btn--payhip:hover{background:var(--navy-deep);color:var(--white)}
 
   /* ───────── 자주 묻는 질문 ───────── */
   .faq{background:var(--white)}
@@ -1729,6 +1738,8 @@
     .store-cta{margin:-6px 0 22px}
     .store-card{padding:20px 18px 18px}
     .trial-callout{padding:18px 18px;flex-direction:column;align-items:stretch}
+    .trial-callout-body{flex:0 0 auto}
+    .trial-callout-actions{flex-direction:column;align-items:stretch}
     .trial-callout .resource-btn{width:100%;justify-content:center}
     .faq-item summary{padding:16px 16px;font-size:14.5px;gap:10px}
     .faq-answer{padding:0 16px 16px 38px}
@@ -1981,12 +1992,13 @@
               <div class="book-info">
                 <span class="book-title">『라인 따라 걷는 신약 지도』</span>
                 <span class="book-meta">출간 · 전자책 판매 중</span>
-                <p class="book-desc">예수님의 생애부터 사도행전·서신서·요한계시록까지 신약 27권의 동선과 현대 지명을 따라가는 200쪽 풀컬러 워크북. 유페이퍼에서 전자책으로 바로 구매하시거나 홈페이지에서 구매·단체 신청하실 수 있습니다.</p>
+                <p class="book-desc">예수님의 생애부터 사도행전·서신서·요한계시록까지 신약 27권의 동선과 현대 지명을 따라가는 200쪽 풀컬러 워크북. 유페이퍼에서 전자책으로 바로 구매하시거나 홈페이지에서 구매·단체 신청하실 수 있습니다. 영문 샘플북(46쪽 PDF)은 Payhip에서 무료로 내려받으실 수 있습니다.</p>
               </div>
               <div class="book-links">
                 <a class="book-link" href="https://linebible.upaper.kr/content/1237335" target="_blank" rel="noopener" aria-label="『라인 따라 걷는 신약 지도』 유페이퍼 전자책 구매">유페이퍼 바로가기<span class="arr" aria-hidden="true">↗</span></a>
                 <a class="book-link" href="#store" aria-label="『라인 따라 걷는 신약 지도』 구매 · 단체 신청">구매 · 단체 신청<span class="arr" aria-hidden="true">→</span></a>
                 <a class="book-link" href="../demo/" aria-label="『라인 따라 걷는 신약 지도』 무료 지도 체험">무료 지도 체험<span class="arr" aria-hidden="true">→</span></a>
+                <a class="book-link book-link--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener" aria-label="『라인 따라 걷는 신약 지도』 영문 샘플북 무료 (Payhip · 46쪽 PDF)">영문 샘플북 무료 (Payhip · 46p)<span class="arr" aria-hidden="true">↗</span></a>
               </div>
             </div>
           </li>
@@ -3033,9 +3045,12 @@
         <div class="trial-callout-body">
           <span class="trial-callout-tag">무료 체험</span>
           <h3 class="trial-callout-title">신약 지도 무료 체험관</h3>
-          <p class="trial-callout-desc">복음서 동선 1~10단계와 사도바울 여정 1~10단계를 브라우저에서 바로 체험해 보실 수 있습니다.</p>
+          <p class="trial-callout-desc">복음서 동선 1~10단계와 사도바울 여정 1~10단계를 브라우저에서 바로 체험해 보실 수 있습니다. 영문 샘플북(PDF · 46쪽)도 Payhip에서 무료로 내려받으실 수 있습니다.</p>
         </div>
-        <a class="resource-btn" href="../demo/">무료 지도 체험하기 <span class="arr" aria-hidden="true">→</span></a>
+        <div class="trial-callout-actions">
+          <a class="resource-btn" href="../demo/">무료 지도 체험하기 <span class="arr" aria-hidden="true">→</span></a>
+          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">영문 샘플북 무료 (Payhip · 46p) <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
       </div>
       <p class="resources-note">읽기표를 누르면 큰 이미지로 볼 수 있으며, 소개서 표지를 누르면 PDF를 새 창에서 바로 볼 수 있습니다.</p>
     </div>
