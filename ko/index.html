@@ -628,7 +628,10 @@
   }
   .book-grid--series{grid-template-columns:repeat(2,minmax(0,1fr))}
   .book-grid--covers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .book-grid--stack{grid-template-columns:1fr}
+  .books-group > .book-grid + .book-grid{margin-top:14px}
   @media (min-width:940px){
+    .book-grid--stack .book-cover{flex-basis:112px;width:112px}
     .book-grid--covers .book--cover{gap:18px;padding:20px 22px 18px}
     .book-grid--covers .book-cover{flex-basis:112px;width:112px}
     .book-grid--covers .book-title{font-size:17px}
@@ -865,6 +868,10 @@
   .ch-icon--naver svg{width:46px;height:46px}
   .ch-icon--kakao{background:#FEE500;border-color:transparent}
   .ch-icon--kakao svg{width:27px;height:29px}
+  .ch-icon--x svg{width:24px;height:24px}
+  .ch-icon--tiktok svg{width:28px;height:28px}
+  .ch-icon--clip{background:#6B4EE6;border-color:transparent}
+  .ch-icon--clip svg{width:29px;height:29px}
   .ch-text{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1 1 auto}
   .ch-name{
     font-family:var(--serif);
@@ -1856,7 +1863,7 @@
   <!-- ══════ 대표 프로필 ══════ -->
   <section class="profile" id="profile">
     <div class="wrap">
-      <p class="kicker">라인바이블 대표</p>
+      <p class="kicker">대표 프로필</p>
       <p class="section-lead">성경 전체의 흐름을 한눈에 보게 하는 강의로, 교회와 사경회 현장에서 말씀을 함께 읽어 왔습니다.</p>
 
       <div class="profile-grid">
@@ -1878,6 +1885,7 @@
           <div class="cv-block">
             <h3>현직</h3>
             <ul class="cv-list">
+              <li>라인바이블 대표</li>
               <li>광신대학교 교수 <small>(성경 개관)</small></li>
               <li>사경회 전문강사</li>
             </ul>
@@ -1991,7 +1999,7 @@
             <div class="book-body">
               <div class="book-info">
                 <span class="book-title">『라인 따라 걷는 신약 지도』</span>
-                <span class="book-meta">출간 · 전자책 판매 중</span>
+                <span class="book-meta">출간 · 전자책 판매 중 · ISBN 9791144472426</span>
                 <p class="book-desc">예수님의 생애부터 사도행전·서신서·요한계시록까지 신약 27권의 동선과 현대 지명을 따라가는 200쪽 풀컬러 워크북. 유페이퍼에서 전자책으로 바로 구매하시거나 홈페이지에서 구매·단체 신청하실 수 있습니다. 영문 샘플북(46쪽 PDF)은 Payhip에서 무료로 내려받으실 수 있습니다.</p>
               </div>
               <div class="book-links">
@@ -2030,6 +2038,38 @@
           <span class="rule"></span>
           <p class="books-group-note">이 책들이 제때 세상에 나와 성도들의 손에 들릴 수 있도록 기도와 출판 후원으로 함께해 주세요. <a href="#support">사역 후원 <span aria-hidden="true">→</span></a></p>
         </div>
+        <ul class="book-grid book-grid--stack">
+          <li class="book book--cover">
+            <div class="book-cover">
+              <img src="../assets/books/line-walk-old-testament-map-1.jpg" alt="『라인 따라 걷는 구약 지도 상』 책 표지" width="420" height="622" loading="lazy" decoding="async">
+            </div>
+            <div class="book-body">
+              <div class="book-info">
+                <span class="book-title">『라인 따라 걷는 구약 지도 상』</span>
+                <span class="book-meta">출간 예정 · 유페이퍼 심사 중</span>
+                <p class="book-desc">족장·출애굽·사사·왕정 — 창세기에서 사무엘까지 이어지는 구약 전반부의 동선을 지도와 본문으로 따라가는 263쪽 풀컬러 워크북입니다.</p>
+              </div>
+              <div class="book-links">
+                <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도 상』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="book book--cover">
+            <div class="book-cover">
+              <img src="../assets/books/line-walk-old-testament-map-2.jpg" alt="『라인 따라 걷는 구약 지도 하』 책 표지" width="420" height="622" loading="lazy" decoding="async">
+            </div>
+            <div class="book-body">
+              <div class="book-info">
+                <span class="book-title">『라인 따라 걷는 구약 지도 하』</span>
+                <span class="book-meta">출간 예정 · 유페이퍼 심사 중</span>
+                <p class="book-desc">열왕기·예언서·포로 귀환 — 열왕기상에서 말라기와 역대기까지, 왕국 시대부터 바벨론 유수와 귀환까지 이어지는 구약 후반부의 동선을 지도와 본문으로 따라가는 212쪽 풀컬러 워크북입니다.</p>
+              </div>
+              <div class="book-links">
+                <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도 하』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </li>
+        </ul>
         <ul class="book-grid book-grid--series">
           <li class="book">
             <div class="book-info">
@@ -2038,15 +2078,6 @@
             </div>
             <div class="book-links">
               <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『걸어서 구약 속으로』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
-            </div>
-          </li>
-          <li class="book">
-            <div class="book-info">
-              <span class="book-title">『라인 따라 걷는 구약 지도』</span>
-              <span class="book-meta">출간 예정</span>
-            </div>
-            <div class="book-links">
-              <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
             </div>
           </li>
           <li class="book">
@@ -2130,6 +2161,7 @@
       </div>
 
       <div class="store-note">
+        <p><strong>출간 예정</strong> 『라인 따라 걷는 구약 지도 상·하』(상 263쪽 · 하 212쪽, 각 15,000원)도 유페이퍼 심사 중이며, 출간 소식과 판매 개시 안내는 <a href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener">카카오톡 채널</a>에서 받으실 수 있습니다.</p>
         <p><strong>신청 안내</strong> 구매·단체 신청서를 접수해 주시면 입금 계좌와 라이선스가 적용된 파일 발송 방법을 <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>으로 안내해 드립니다. 교재 단독(15,000원)을 바로 결제하실 분은 <a href="https://linebible.upaper.kr/content/1237335" target="_blank" rel="noopener">유페이퍼 판매 페이지</a>에서 구매하실 수 있습니다.</p>
         <div class="store-links">
           <a class="store-link store-link--main" href="https://docs.google.com/forms/d/e/1FAIpQLSeElRLF_1bA9S2DBrO0ZzxApQwzHg3d_qY2ADtJKLyNAc17Ww/viewform" target="_blank" rel="noopener">구매 · 단체 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
@@ -2588,6 +2620,16 @@
           </a>
         </li>
         <li>
+          <a class="channel" href="https://x.com/linebible" target="_blank" rel="noopener">
+            <span class="ch-icon ch-icon--x" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="#0F1419" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>
+            <span class="ch-text">
+              <span class="ch-name">X</span>
+              <span class="ch-handle">x.com/linebible</span>
+            </span>
+            <span class="ch-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
           <a class="channel" href="https://blog.naver.com/abundant" target="_blank" rel="noopener">
             <span class="ch-icon ch-icon--naver" aria-hidden="true"><svg viewBox="109.87750244140625 95.28384399414062 468.21697998046875 468.2170104980469" focusable="false"><path transform="matrix(1,0,0,-1,529.6175,563.25088)" d="M0 0H-371.264C-397.898 0-419.49 21.592-419.49 48.227V419.49C-419.49 446.125-397.898 467.717-371.264 467.717H0C26.635 467.717 48.227 446.125 48.227 419.49V48.227C48.227 21.592 26.635 0 0 0" fill="#03C75A"/><path transform="matrix(1,0,0,-1,0,658.785)" d="M467.349 173.45H486.093V479.60798H467.349Z" fill="#FFFFFF"/><path transform="matrix(1,0,0,-1,301.774,424.63908)" d="M0 0C-23.04 0-42.814 14.639-51.324 35.524-54.195 42.568-55.787 50.321-55.787 58.464-55.787 66.608-54.195 74.361-51.324 81.405-42.814 102.29-23.04 116.929 0 116.929 30.81 116.929 55.786 90.754 55.786 58.464 55.786 26.176 30.81 0 0 0M5.873 158.881C-15.53 158.881-35.299 151.658-51.324 139.452V225.825H-98.632V-37.489H-51.324V-22.523C-35.299-34.729-15.53-41.952 5.873-41.952 59.32-41.952 102.648 3.006 102.648 58.464 102.648 113.923 59.32 158.881 5.873 158.881" fill="#FFFFFF"/></svg></span>
             <span class="ch-text">
@@ -2598,11 +2640,31 @@
           </a>
         </li>
         <li>
+          <a class="channel" href="https://clip.naver.com/@linebible" target="_blank" rel="noopener">
+            <span class="ch-icon ch-icon--clip" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="8.3" fill="none" stroke="#B4F04F" stroke-width="2.2"/><path d="M10.2 8.5l5.6 3.5-5.6 3.5z" fill="none" stroke="#B4F04F" stroke-width="2.2" stroke-linejoin="round"/></svg></span>
+            <span class="ch-text">
+              <span class="ch-name">네이버 클립</span>
+              <span class="ch-handle">clip.naver.com/@linebible</span>
+            </span>
+            <span class="ch-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
           <a class="channel" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener">
             <span class="ch-icon ch-icon--kakao" aria-hidden="true"><svg viewBox="10.4 6.6 17.4 18.4" focusable="false"><path fill="#191919" fill-rule="evenodd" clip-rule="evenodd" d="M23.7867 17.8588H23.7392H22.745V15.547C22.745 15.0181 22.4609 14.7289 21.9879 14.7289C21.4673 14.7289 21.1357 15.0657 21.1357 15.6916V17.8106H20.1414V12.1768H21.1357V14.2957C21.3728 13.9101 21.7514 13.718 22.3195 13.718C22.745 13.718 23.0766 13.8619 23.3606 14.1511C23.6447 14.4397 23.7867 14.8253 23.7867 15.3549V17.8588ZM16.6672 16.8954C17.4243 16.8954 18.0399 16.4622 18.2295 15.7398H19.3176C19.0335 17.0882 18.0399 17.9545 16.6672 17.9545C15.0573 17.9545 13.8265 16.7508 13.8265 15.0657C13.8265 13.3805 15.1048 12.1768 16.6672 12.1768C18.0399 12.1768 19.0811 13.092 19.3652 14.4397H18.2765C18.0869 13.718 17.4718 13.2359 16.7141 13.2359C15.6254 13.2359 14.9152 14.0065 14.9152 15.0657C14.9152 16.1255 15.6729 16.8954 16.6672 16.8954ZM19.1124 8.36278C15.2011 8.36278 12.0005 11.3468 12.0005 15.0544C12.0005 17.7672 13.1117 19.0782 14.6676 20.2537V23.4639C14.6676 23.5995 14.845 23.6901 14.9343 23.5995L17.6458 21.5648L17.6902 21.6098C18.1349 21.701 18.6233 21.746 19.0681 21.746C22.9801 21.746 26.18 18.762 26.18 15.0544C26.18 11.3468 23.0688 8.36278 19.1124 8.36278Z"/></svg></span>
             <span class="ch-text">
               <span class="ch-name">카카오톡 채널</span>
               <span class="ch-handle">pf.kakao.com/_LvpxmX</span>
+            </span>
+            <span class="ch-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a class="channel" href="https://www.tiktok.com/@linebible.en" target="_blank" rel="noopener">
+            <span class="ch-icon ch-icon--tiktok" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="#000000" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span>
+            <span class="ch-text">
+              <span class="ch-name">틱톡 · 영문 채널</span>
+              <span class="ch-handle">tiktok.com/@linebible.en</span>
             </span>
             <span class="ch-arrow" aria-hidden="true">↗</span>
           </a>
@@ -2900,6 +2962,10 @@
 
         <div class="schedule-panel" id="schedule-panel-career" role="tabpanel" aria-labelledby="schedule-tab-career" tabindex="0" hidden>
           <ol class="schedule-list schedule-list--past">
+            <li class="schedule-item schedule-item--past">
+              <span class="schedule-date">2026. 12 ~ 현재</span>
+              <span class="schedule-event"><strong>라인바이블 대표</strong></span>
+            </li>
             <li class="schedule-item schedule-item--past">
               <span class="schedule-date">2012-09 ~ 2019-08</span>
               <span class="schedule-event"><strong>전주대학교 평생교육원</strong></span>

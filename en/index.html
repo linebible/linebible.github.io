@@ -630,7 +630,10 @@
   }
   .book-grid--series{grid-template-columns:repeat(2,minmax(0,1fr))}
   .book-grid--covers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .book-grid--stack{grid-template-columns:1fr}
+  .books-group > .book-grid + .book-grid{margin-top:14px}
   @media (min-width:940px){
+    .book-grid--stack .book-cover{flex-basis:112px;width:112px}
     .book-grid--covers .book--cover{gap:18px;padding:20px 22px 18px}
     .book-grid--covers .book-cover{flex-basis:112px;width:112px}
     .book-grid--covers .book-title{font-size:19px}
@@ -867,6 +870,7 @@
   .ch-icon--naver svg{width:46px;height:46px}
   .ch-icon--kakao{background:#FEE500;border-color:transparent}
   .ch-icon--kakao svg{width:27px;height:29px}
+  .ch-icon--tiktok svg{width:28px;height:28px}
   .ch-text{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1 1 auto}
   .ch-name{
     font-family:var(--serif);
@@ -1890,7 +1894,7 @@
   <!-- ══════ PROFILE ══════ -->
   <section class="profile" id="profile">
     <div class="wrap">
-      <p class="kicker">Profile</p>
+      <p class="kicker">Director Profile</p>
       <p class="section-lead">Through lectures that let the whole flow of Scripture come into view at a glance, Rev. Kang-Hyun Kim has read the Word together with churches and Bible conferences across Korea and beyond.</p>
 
       <div class="profile-grid">
@@ -2027,7 +2031,7 @@
             <div class="book-body">
               <div class="book-info">
                 <span class="book-title">Walking the New Testament Map, Line by Line</span>
-                <span class="book-meta">Free English Sampler · Korean eBook on U-Paper</span>
+                <span class="book-meta">Free English Sampler · Korean eBook on U-Paper · ISBN 9791144472426</span>
                 <p class="book-desc">A 200-page full-color workbook that follows the routes and modern place names of all 27 New Testament books — from the life of Jesus through Acts, the Epistles, and Revelation. The free 46-page English sampler (Chapters 1 &amp; 6) is available as a PDF on Payhip; the Korean edition is available as an eBook on U-Paper.</p>
               </div>
               <div class="book-links">
@@ -2079,6 +2083,38 @@
           <span class="rule"></span>
           <p class="books-group-note">Please pray with us that these books may reach readers in due time, and consider partnering in this publishing work. <a href="#support">Partnership <span aria-hidden="true">→</span></a></p>
         </div>
+        <ul class="book-grid book-grid--stack">
+          <li class="book book--cover">
+            <div class="book-cover">
+              <img src="../assets/books/line-walk-old-testament-map-1.jpg" alt="Cover of Walking the Old Testament Map, Line by Line — Vol. 1 (라인 따라 걷는 구약 지도 상)" width="420" height="622" loading="lazy" decoding="async">
+            </div>
+            <div class="book-body">
+              <div class="book-info">
+                <span class="book-title">Walking the Old Testament Map, Line by Line — Vol. 1</span>
+                <span class="book-meta">Korean edition · Vol. 1 · Forthcoming · U-Paper review in progress</span>
+                <p class="book-desc">Patriarchs, Exodus, Judges &amp; Monarchy (Genesis–Samuel) · 263-page full-color workbook.</p>
+              </div>
+              <div class="book-links">
+                <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Old Testament Map, Line by Line — Vol. 1">Release news<span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </li>
+          <li class="book book--cover">
+            <div class="book-cover">
+              <img src="../assets/books/line-walk-old-testament-map-2.jpg" alt="Cover of Walking the Old Testament Map, Line by Line — Vol. 2 (라인 따라 걷는 구약 지도 하)" width="420" height="622" loading="lazy" decoding="async">
+            </div>
+            <div class="book-body">
+              <div class="book-info">
+                <span class="book-title">Walking the Old Testament Map, Line by Line — Vol. 2</span>
+                <span class="book-meta">Korean edition · Vol. 2 · Forthcoming · U-Paper review in progress</span>
+                <p class="book-desc">Kings, Prophets &amp; Return from Exile (1 Kings–Malachi, Chronicles) · 212-page full-color workbook.</p>
+              </div>
+              <div class="book-links">
+                <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Old Testament Map, Line by Line — Vol. 2">Release news<span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </li>
+        </ul>
         <ul class="book-grid book-grid--series">
           <li class="book">
             <div class="book-info">
@@ -2087,15 +2123,6 @@
             </div>
             <div class="book-links">
               <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking into the Old Testament">Release news<span class="arr" aria-hidden="true">→</span></a>
-            </div>
-          </li>
-          <li class="book">
-            <div class="book-info">
-              <span class="book-title">Walking the Old Testament Map, Line by Line</span>
-              <span class="book-meta">Korean edition · Forthcoming</span>
-            </div>
-            <div class="book-links">
-              <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Old Testament Map">Release news<span class="arr" aria-hidden="true">→</span></a>
             </div>
           </li>
           <li class="book">
@@ -2225,7 +2252,7 @@
         <h3>English Channels</h3>
         <span class="rule" aria-hidden="true"></span>
       </div>
-      <ul class="channel-grid channel-grid--two">
+      <ul class="channel-grid">
         <li>
           <a class="channel" href="https://www.youtube.com/@linebible_en" target="_blank" rel="noopener">
             <span class="ch-icon ch-icon--youtube" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>
@@ -2266,8 +2293,18 @@
             <span class="ch-arrow" aria-hidden="true">↗</span>
           </a>
         </li>
+        <li>
+          <a class="channel" href="https://www.tiktok.com/@linebible.en" target="_blank" rel="noopener">
+            <span class="ch-icon ch-icon--tiktok" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="#000000" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span>
+            <span class="ch-text">
+              <span class="ch-name">TikTok · @linebible.en</span>
+              <span class="ch-handle">tiktok.com/@linebible.en</span>
+            </span>
+            <span class="ch-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
       </ul>
-      <p class="channels-note">Korean-language channels — YouTube @linebible · Instagram @linebible · Threads @linebible · Facebook · Naver Blog — <a href="../ko/#channels">view Korean channels</a></p>
+      <p class="channels-note">Korean-language channels — YouTube @linebible · Instagram @linebible · Threads @linebible · Facebook · X @linebible · Naver Blog · Naver Clip · KakaoTalk Channel — <a href="../ko/#channels">view Korean channels</a></p>
     </div>
   </section>
 
