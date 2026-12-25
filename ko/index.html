@@ -674,6 +674,11 @@
     display:flex;flex-wrap:wrap;justify-content:center;gap:6px;
     margin:0;padding:18px 0 0;
   }
+  .lineup-print{
+    margin:8px 0 0;
+    font-size:11px;font-weight:400;color:var(--ink-soft);line-height:1.55;
+    letter-spacing:-.01em;
+  }
   .lineup-note{
     margin:18px 0 0;
     display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;
@@ -785,6 +790,10 @@
     box-shadow:0 10px 20px -14px rgba(138,109,15,.7);
   }
   .book-link--main:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
+  .book-link--print{
+    background:rgba(27,58,92,.06);border-color:rgba(27,58,92,.4);color:var(--navy);font-weight:600;
+  }
+  .book-link--print:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
   .book-links--ebook{align-items:center}
   .book-link-label{
     display:inline-flex;align-items:center;
@@ -1879,6 +1888,7 @@
     .lineup-meta{font-size:10px}
     .lineup-links{padding-top:12px;gap:5px}
     .lineup-card .book-link{font-size:10.5px;padding:4px 8px}
+    .lineup-print{margin-top:6px;font-size:10px;line-height:1.55}
     .books-group-head h3{font-size:15.5px}
     .books-group-note{flex-basis:100%;justify-content:flex-start;text-align:left;font-size:13px;line-height:1.7}
     .book-grid--series{grid-template-columns:1fr}
@@ -2116,7 +2126,7 @@
     <div class="wrap">
       <p class="kicker">Books</p>
       <h2 class="section-title">김강현 대표 저서 라인업</h2>
-      <p class="section-lead">대표 단행본과 성경의 동선을 지도 위에 잇는 ‘라인 따라 걷는’ 시리즈를 한자리에 모았습니다. 판매 중인 책은 바로 구매하실 수 있고, 출간을 앞둔 책은 소식을 받아 보실 수 있습니다.</p>
+      <p class="section-lead">대표 단행본과 성경의 동선을 지도 위에 잇는 ‘라인 따라 걷는’ 시리즈를 한자리에 모았습니다. 판매 중인 책은 바로 구매하실 수 있고, 출간을 앞둔 책은 소식을 받아 보실 수 있습니다. ‘라인 따라 걷는’ 지도 시리즈는 전자책 (PDF)으로 출간하며, 종이책은 POD 낱권 판매를 준비하고 있습니다(10부 이상 단체 주문 가능).</p>
 
       <ul class="lineup-grid">
         <li class="lineup-card">
@@ -2234,14 +2244,16 @@
           <div class="lineup-info">
             <h3 class="lineup-title">『라인 따라 걷는 신약 지도』</h3>
             <p class="lineup-line">예수님의 생애부터 요한계시록까지, 신약 27권의 동선과 현대 지명을 따라가는 201쪽 풀컬러 워크북</p>
-            <span class="lineup-meta">전자책 · ISBN&nbsp;9791144472426</span>
+            <span class="lineup-meta">전자책 (PDF) · ISBN&nbsp;9791144472426</span>
           </div>
           <div class="lineup-links">
             <a class="book-link book-link--main" href="https://linebible.upaper.kr/content/1237335" target="_blank" rel="noopener" aria-label="『라인 따라 걷는 신약 지도』 유페이퍼에서 구매">유페이퍼에서 구매<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link book-link--print" href="#store" aria-label="『라인 따라 걷는 신약 지도』 종이책 문의·주문 (POD 낱권 준비 중 · 10부 이상 단체 주문 가능)">종이책 문의·주문<span class="arr" aria-hidden="true">→</span></a>
             <a class="book-link" href="#store" aria-label="『라인 따라 걷는 신약 지도』 구매 · 단체 신청">구매 · 단체 신청<span class="arr" aria-hidden="true">→</span></a>
             <a class="book-link" href="../demo/" aria-label="『라인 따라 걷는 신약 지도』 무료 지도 체험">무료 지도 체험<span class="arr" aria-hidden="true">→</span></a>
             <a class="book-link" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener" aria-label="『라인 따라 걷는 신약 지도』 영문 샘플북 무료 (Payhip · 46쪽 PDF)">영문 샘플북 무료 (46쪽)<span class="arr" aria-hidden="true">↗</span></a>
           </div>
+          <p class="lineup-print">종이책 · POD 낱권 준비 중 · 10부 이상 단체 주문 가능</p>
         </li>
         <li class="lineup-card">
           <span class="lineup-status">출간 준비 중</span>
@@ -2251,11 +2263,13 @@
           <div class="lineup-info">
             <h3 class="lineup-title">『라인 따라 걷는 구약 지도 상』</h3>
             <p class="lineup-line">창세기에서 사무엘까지, 족장·출애굽·사사·왕정의 동선을 따라가는 264쪽 풀컬러 워크북</p>
-            <span class="lineup-meta">전자책 · 유페이퍼 승인 대기</span>
+            <span class="lineup-meta">전자책 (PDF) · 유페이퍼 승인 대기</span>
           </div>
           <div class="lineup-links">
             <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도 상』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link book-link--print" href="#store" aria-label="『라인 따라 걷는 구약 지도 상』 종이책 문의·주문 (POD 낱권 준비 중 · 10부 이상 단체 주문 가능)">종이책 문의·주문<span class="arr" aria-hidden="true">→</span></a>
           </div>
+          <p class="lineup-print">종이책 · POD 낱권 준비 중 · 10부 이상 단체 주문 가능</p>
         </li>
         <li class="lineup-card">
           <span class="lineup-status">출간 준비 중</span>
@@ -2265,11 +2279,13 @@
           <div class="lineup-info">
             <h3 class="lineup-title">『라인 따라 걷는 구약 지도 하』</h3>
             <p class="lineup-line">열왕기상에서 말라기와 역대기까지, 왕국 시대와 바벨론 유수·귀환의 동선을 따라가는 213쪽 풀컬러 워크북</p>
-            <span class="lineup-meta">전자책 · 유페이퍼 승인 대기</span>
+            <span class="lineup-meta">전자책 (PDF) · 유페이퍼 승인 대기</span>
           </div>
           <div class="lineup-links">
             <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도 하』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link book-link--print" href="#store" aria-label="『라인 따라 걷는 구약 지도 하』 종이책 문의·주문 (POD 낱권 준비 중 · 10부 이상 단체 주문 가능)">종이책 문의·주문<span class="arr" aria-hidden="true">→</span></a>
           </div>
+          <p class="lineup-print">종이책 · POD 낱권 준비 중 · 10부 이상 단체 주문 가능</p>
         </li>
         <li class="lineup-card">
           <span class="lineup-status">출간 준비 중</span>
@@ -2279,11 +2295,13 @@
           <div class="lineup-info">
             <h3 class="lineup-title">『라인 따라 걷는 신구약 중간사 지도』</h3>
             <p class="lineup-line">페르시아에서 헤롯까지, 말라기 이후 430년의 동선을 따라가는 110쪽 워크북</p>
-            <span class="lineup-meta">전자책 · 유페이퍼 승인 대기</span>
+            <span class="lineup-meta">전자책 (PDF) · 유페이퍼 승인 대기</span>
           </div>
           <div class="lineup-links">
             <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 신구약 중간사 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link book-link--print" href="#store" aria-label="『라인 따라 걷는 신구약 중간사 지도』 종이책 문의·주문 (POD 낱권 준비 중 · 10부 이상 단체 주문 가능)">종이책 문의·주문<span class="arr" aria-hidden="true">→</span></a>
           </div>
+          <p class="lineup-print">종이책 · POD 낱권 준비 중 · 10부 이상 단체 주문 가능</p>
         </li>
         <li class="lineup-card">
           <span class="lineup-status">출간 준비 중</span>
@@ -2293,11 +2311,13 @@
           <div class="lineup-info">
             <h3 class="lineup-title">『라인 따라 걷는 종교개혁사 지도』</h3>
             <p class="lineup-line">위클리프에서 베스트팔렌까지, 270년 종교개혁의 동선을 따라가는 109쪽 워크북</p>
-            <span class="lineup-meta">전자책 · 유페이퍼 승인 대기</span>
+            <span class="lineup-meta">전자책 (PDF) · 유페이퍼 승인 대기</span>
           </div>
           <div class="lineup-links">
             <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 종교개혁사 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link book-link--print" href="#store" aria-label="『라인 따라 걷는 종교개혁사 지도』 종이책 문의·주문 (POD 낱권 준비 중 · 10부 이상 단체 주문 가능)">종이책 문의·주문<span class="arr" aria-hidden="true">→</span></a>
           </div>
+          <p class="lineup-print">종이책 · POD 낱권 준비 중 · 10부 이상 단체 주문 가능</p>
         </li>
         <li class="lineup-card">
           <span class="lineup-status">출간 준비 중</span>
@@ -2307,11 +2327,13 @@
           <div class="lineup-info">
             <h3 class="lineup-title">『라인 따라 걷는 한국교회 첫걸음 지도』</h3>
             <p class="lineup-line">조선 땅과의 첫 접촉부터 평양 대부흥까지, 한국교회가 걸어온 길을 따라가는 137쪽 워크북</p>
-            <span class="lineup-meta">전자책 · 원고 준비 중</span>
+            <span class="lineup-meta">전자책 (PDF) · 유페이퍼 승인 대기</span>
           </div>
           <div class="lineup-links">
             <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 한국교회 첫걸음 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link book-link--print" href="#store" aria-label="『라인 따라 걷는 한국교회 첫걸음 지도』 종이책 문의·주문 (POD 낱권 준비 중 · 10부 이상 단체 주문 가능)">종이책 문의·주문<span class="arr" aria-hidden="true">→</span></a>
           </div>
+          <p class="lineup-print">종이책 · POD 낱권 준비 중 · 10부 이상 단체 주문 가능</p>
         </li>
       </ul>
       <p class="lineup-note">새 책이 제때 세상에 나와 성도들의 손에 들릴 수 있도록 기도와 출판 후원으로 함께해 주세요. <a href="#support">사역 후원 <span aria-hidden="true">→</span></a></p>
@@ -2343,7 +2365,7 @@
     <div class="wrap">
       <p class="kicker">Store</p>
       <h2 class="section-title" id="store-title">교재 · 강의용 지도 구매 및 단체 신청</h2>
-      <p class="section-lead">『라인 따라 걷는 신약 지도』 201쪽 PDF 워크북과 강의용 성경 지도·강의안 5종(구약 1·2·3부, 복음서, 바울)을 바로 신청하실 수 있습니다. 무료 체험을 먼저 해 보시고 원하시는 상품을 골라 신청서를 작성해 주세요. 교재 단독은 유페이퍼에서 전자책으로 바로 결제하실 수도 있습니다.</p>
+      <p class="section-lead">『라인 따라 걷는 신약 지도』 201쪽 PDF 워크북과 강의용 성경 지도·강의안 5종(구약 1·2·3부, 복음서, 바울)을 바로 신청하실 수 있습니다. 무료 체험을 먼저 해 보시고 원하시는 상품을 골라 신청서를 작성해 주세요. 교재 단독은 유페이퍼에서 전자책(PDF)으로 바로 결제하실 수도 있고, 종이책은 POD 낱권 판매를 준비 중입니다(10부 이상 단체 주문 가능).</p>
 
       <div class="store-cta">
         <a class="store-btn store-btn--demo" href="../demo/">무료 지도 체험하기 <span class="arr" aria-hidden="true">→</span></a>
@@ -2380,12 +2402,13 @@
           <span class="store-tag">04 · 단체 주문</span>
           <h3 class="store-title">단체 주문 (10부~ 1부 12,000원 / 30부~ 1부 10,000원)</h3>
           <p class="store-price">지도+강의안 5종 무료 제공</p>
-          <p class="store-desc">소그룹 단체 10부~는 1부 12,000원, 교회·사경회 단체 30부~는 1부 10,000원입니다. 단체 주문 시 강의용 지도+강의안 5종을 무료로 드립니다.</p>
+          <p class="store-desc">전자책(PDF) 단체 주문은 소그룹 10부~ 1부 12,000원, 교회·사경회 30부~ 1부 10,000원입니다. 단체 주문 시 강의용 지도+강의안 5종을 무료로 드립니다. 종이책 단체 주문은 구매·단체 신청서로 문의해 주세요.</p>
         </article>
       </div>
 
       <div class="store-note">
-        <p><strong>출간 예정</strong> 『라인 따라 걷는 구약 지도 상·하』(상 264쪽 · 하 213쪽), 『라인 따라 걷는 신구약 중간사 지도』(110쪽), 『라인 따라 걷는 종교개혁사 지도』(109쪽), 『라인 따라 걷는 한국교회 첫걸음 지도』(137쪽)가 유페이퍼 승인을 기다리고 있습니다(각 15,000원). 출간 소식과 판매 개시 안내는 <a href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener">카카오톡 채널</a>에서 받으실 수 있습니다.</p>
+        <p><strong>전자책 · 종이책</strong> 『라인 따라 걷는』 시리즈 6종은 전자책 (PDF)으로 유페이퍼에서 판매하며, 종이책은 교보문고 퍼플 POD 낱권 판매를 준비하고 있습니다. 사경회·교회에서 10부 이상 종이책을 단체 주문하시는 분은 아래 구매·단체 신청서로 접수해 주시면 수량에 맞춰 안내해 드립니다.</p>
+        <p><strong>출간 예정</strong> 『라인 따라 걷는 구약 지도 상·하』(상 264쪽 · 하 213쪽), 『라인 따라 걷는 신구약 중간사 지도』(110쪽), 『라인 따라 걷는 종교개혁사 지도』(109쪽), 『라인 따라 걷는 한국교회 첫걸음 지도』(137쪽)가 유페이퍼에서 전자책 (PDF)으로 승인을 기다리고 있습니다(각 15,000원). 출간 소식과 판매 개시 안내는 <a href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener">카카오톡 채널</a>에서 받으실 수 있습니다.</p>
         <p><strong>신청 안내</strong> 구매·단체 신청서를 접수해 주시면 입금 계좌와 라이선스가 적용된 파일 발송 방법을 <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>으로 안내해 드립니다. 교재 단독(15,000원)을 바로 결제하실 분은 <a href="https://linebible.upaper.kr/content/1237335" target="_blank" rel="noopener">유페이퍼 판매 페이지</a>에서 구매하실 수 있습니다.</p>
         <div class="store-links">
           <a class="store-link store-link--main" href="https://docs.google.com/forms/d/e/1FAIpQLSeElRLF_1bA9S2DBrO0ZzxApQwzHg3d_qY2ADtJKLyNAc17Ww/viewform" target="_blank" rel="noopener">구매 · 단체 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
