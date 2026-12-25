@@ -593,6 +593,93 @@
 
   /* ───────── 저서 ───────── */
   .books{background:var(--cream)}
+  /* 저서 라인업 — 밝고 둥근 카드 그리드 */
+  .lineup-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;
+    margin:0;padding:0;list-style:none;
+  }
+  .lineup-card{
+    display:flex;flex-direction:column;align-items:center;text-align:center;
+    padding:26px 24px 26px;
+    background:#FFFDF8;
+    border:1px solid rgba(27,58,92,.07);
+    border-radius:26px;
+    box-shadow:0 26px 48px -40px rgba(20,44,70,.45);
+    transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
+  .lineup-card:hover{
+    transform:translateY(-4px);
+    border-color:rgba(201,162,39,.42);
+    box-shadow:0 34px 56px -38px rgba(20,44,70,.5);
+  }
+  .lineup-status{
+    display:inline-flex;align-items:center;gap:6px;
+    margin:0 0 18px;
+    padding:6px 12px;border-radius:999px;
+    font-size:11px;font-weight:600;letter-spacing:.02em;line-height:1.2;
+    color:var(--ink-soft);
+    background:rgba(27,58,92,.05);
+    border:1px solid rgba(27,58,92,.1);
+  }
+  .lineup-status::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.5}
+  .lineup-status--on{color:var(--gold-ink);background:rgba(201,162,39,.15);border-color:rgba(201,162,39,.42)}
+  .lineup-status--on::before{background:var(--gold);opacity:1}
+  .lineup-cover{
+    display:flex;align-items:center;justify-content:center;
+    width:100%;height:232px;margin:0 0 18px;
+  }
+  .lineup-cover img{
+    width:156px;height:auto;display:block;
+    border-radius:3px 5px 5px 3px;
+    background:var(--white);
+    box-shadow:0 1px 2px rgba(20,44,70,.28), 0 20px 28px -16px rgba(20,44,70,.55);
+  }
+  .pending-cover{
+    width:156px;aspect-ratio:420/622;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+    padding:10px;
+    border-radius:3px 5px 5px 3px;
+    background:linear-gradient(165deg,#FBF7EC 0%,#EFE5CF 100%);
+    border:1px solid rgba(201,162,39,.4);
+    box-shadow:0 1px 2px rgba(20,44,70,.18), 0 18px 26px -16px rgba(20,44,70,.35);
+    color:var(--navy);
+  }
+  .pending-cover small{font-size:10.5px;font-weight:600;letter-spacing:.16em;color:var(--gold-ink)}
+  .pending-cover strong{font-family:var(--serif);font-size:17px;font-weight:700;line-height:1.35;letter-spacing:-.01em}
+  .pending-cover em{font-style:normal;font-size:10px;letter-spacing:.06em;color:var(--ink-soft)}
+  .lineup-info{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;gap:7px}
+  .lineup-title{
+    margin:0;
+    font-family:var(--serif);font-size:18px;font-weight:700;
+    color:var(--navy);line-height:1.4;letter-spacing:-.01em;
+  }
+  .lineup-line{
+    margin:0;max-width:290px;
+    font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.7;
+  }
+  .lineup-meta{margin-top:1px;font-size:11px;font-weight:500;letter-spacing:.03em;color:var(--gold-ink)}
+  .lineup-links{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:6px;
+    margin:0;padding:18px 0 0;
+  }
+  .lineup-note{
+    margin:18px 0 0;
+    display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;
+    font-family:var(--serif);font-size:13.5px;color:var(--navy-soft);
+    line-height:1.65;letter-spacing:-.01em;text-align:center;
+  }
+  .lineup-note a{
+    display:inline-flex;align-items:center;gap:4px;white-space:nowrap;
+    font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.02em;
+    color:var(--gold-ink);
+    border-bottom:1px solid rgba(201,162,39,.55);padding-bottom:1px;
+    transition:color .2s ease,border-color .2s ease;
+  }
+  .lineup-note a:hover{color:var(--navy);border-color:var(--navy)}
+  .lineup-note + .books-group{margin-top:46px}
+  .lineup-note + .trial-callout{margin-top:24px}
   .book-grid{
     display:grid;
     grid-template-columns:repeat(auto-fill,minmax(258px,1fr));
@@ -684,6 +771,11 @@
   }
   .book-link--payhip:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
   .book-link--payhip .arr{opacity:.75}
+  .book-link--main{
+    background:var(--gold);border-color:var(--gold);color:var(--navy-deep);font-weight:700;
+    box-shadow:0 10px 20px -14px rgba(138,109,15,.7);
+  }
+  .book-link--main:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
   .book-links--ebook{align-items:center}
   .book-link-label{
     display:inline-flex;align-items:center;
@@ -1642,7 +1734,7 @@
     border:1px solid rgba(27,58,92,.08);border-left:3px solid var(--navy);
     box-shadow:0 12px 28px -26px rgba(20,44,70,.5);
   }
-  .trial-callout-body{min-width:0;flex:1 1 320px}
+  .trial-callout-body{min-width:0;max-width:100%;flex:1 1 320px}
   .trial-callout-tag{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--gold-ink)}
   .trial-callout-title{margin:2px 0 4px;font-family:var(--serif);font-size:17px;font-weight:700;color:var(--navy);line-height:1.45;letter-spacing:-.01em}
   .trial-callout-desc{margin:0;font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.7}
@@ -1651,7 +1743,8 @@
     border-radius:3px 5px 5px 3px;
     box-shadow:0 1px 2px rgba(20,44,70,.28),0 13px 20px -12px rgba(20,44,70,.55);
   }
-  .trial-callout-actions{display:flex;flex-wrap:wrap;gap:10px;flex:1 1 100%}
+  .trial-callout-actions{display:flex;flex-wrap:wrap;gap:10px;flex:1 1 100%;min-width:0;max-width:100%}
+  .trial-callout .resource-btn{max-width:100%}
   .trial-callout .resource-btn .arr{font-size:13px;font-weight:400}
   .resource-btn--payhip{background:var(--navy);color:var(--white);box-shadow:0 14px 28px -20px rgba(20,44,70,.7)}
   .resource-btn--payhip:hover{background:var(--navy-deep);color:var(--white)}
@@ -1706,6 +1799,7 @@
 
   /* ───────── 반응형 ───────── */
   @media (max-width:900px){
+    .lineup-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .pillars{grid-template-columns:repeat(2,1fr)}
     .channel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .profile-grid{grid-template-columns:1fr;gap:32px}
@@ -1764,6 +1858,20 @@
     .support-btn{width:100%;justify-content:center;padding:16px 22px;font-size:15px}
     .support-account{padding:16px 16px}
     .support-account-num{font-size:15px}
+    .lineup-grid{gap:10px}
+    .lineup-card{padding:18px 12px 16px;border-radius:18px}
+    .lineup-status{margin-bottom:12px;padding:5px 9px;font-size:10px;letter-spacing:0}
+    .lineup-cover{height:164px;margin-bottom:12px}
+    .lineup-cover img{width:110px}
+    .pending-cover{width:110px;gap:4px;padding:6px}
+    .pending-cover small{font-size:8px;letter-spacing:.08em}
+    .pending-cover strong{font-size:12px}
+    .pending-cover em{font-size:8px}
+    .lineup-title{font-size:14.5px}
+    .lineup-line{font-size:11px;line-height:1.6}
+    .lineup-meta{font-size:9.5px}
+    .lineup-links{padding-top:12px;gap:5px}
+    .lineup-card .book-link{font-size:10.5px;padding:4px 8px}
     .books-group-head h3{font-size:15.5px}
     .books-group-note{flex-basis:100%;justify-content:flex-start;text-align:left;font-size:13px;line-height:1.7}
     .book-grid--series{grid-template-columns:1fr}
@@ -1824,10 +1932,11 @@
     .store-btn{width:100%;padding:15px 20px;font-size:14.5px}
     .store-cta{margin:-6px 0 22px}
     .store-card{padding:20px 18px 18px}
-    .trial-callout{padding:18px 18px;flex-direction:column;align-items:stretch}
+    .trial-callout{padding:18px 18px;flex-direction:column;align-items:stretch;flex-wrap:nowrap}
     .trial-callout-cover{flex:none;width:120px;margin:0 auto 4px}
-    .trial-callout-actions{flex-direction:column;align-items:stretch}
-    .trial-callout .resource-btn{width:100%;justify-content:center}
+    .trial-callout-body{flex:0 0 auto}
+    .trial-callout-actions{flex-direction:column;align-items:stretch;flex:0 0 auto}
+    .trial-callout .resource-btn{width:100%;justify-content:center;white-space:normal;text-align:center;line-height:1.35;padding:12px 14px}
     .faq-item summary{padding:16px 16px;font-size:14.5px;gap:10px}
     .faq-answer{padding:0 16px 16px 38px}
     .faq-answer p{font-size:13.5px}
@@ -2027,12 +2136,120 @@
   <section class="books" id="books">
     <div class="wrap">
       <p class="kicker">Books</p>
-      <h2 class="section-title">Books</h2>
-      <p class="section-lead">Books for those meeting the Bible for the first time and for those who have read it for years. Korean editions are sold through major Korean bookstores, and eBook links let you preview part of the text. One title is available in English through Amazon, and the New Testament map workbook is available as a Korean-language eBook on U-Paper. Its free English sampler is available as a 46-page PDF on Payhip, and the interactive map sampler — sample chapters from Chapter 1 and Chapter 6 — can be tried right in your browser.</p>
+      <h2 class="section-title">LineBible Book Lineup</h2>
+      <p class="section-lead">Books by Rev. Kang-Hyun Kim, led by the “Walking the … Map, Line by Line” series that traces the routes of Scripture on maps. Books on sale are available now; you can sign up for release news for books in preparation.</p>
+
+      <ul class="lineup-grid">
+        <li class="lineup-card">
+          <span class="lineup-status lineup-status--on">On sale</span>
+          <div class="lineup-cover">
+            <img src="../assets/nt-map-en-sampler-cover.jpg" alt="Cover of Walking the New Testament Map, Line by Line — English Sampler (Chapters 1 &amp; 6)" width="840" height="1243" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">Walking the New Testament Map, Line by Line</h3>
+            <p class="lineup-line">A 200-page full-color workbook that follows the routes and modern place names of all 27 New Testament books, from the life of Jesus through Revelation.</p>
+            <span class="lineup-meta">eBook · ISBN 9791144472426</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link book-link--main" href="https://linebible.upaper.kr/content/1237335" target="_blank" rel="noopener" aria-label="Walking the New Testament Map, Line by Line — buy the Korean eBook on U-Paper">U-Paper eBook<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener" aria-label="Download the free 46-page English sampler of Walking the New Testament Map on Payhip">Download Free English Sampler (PDF · 46p)<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link" href="demo/" aria-label="Interactive map demo — free sample chapters of the New Testament map">Interactive Map Demo<span class="arr" aria-hidden="true">→</span></a>
+            <a class="book-link" href="../ko/#store" aria-label="Details and order for the New Testament map workbook (Korean page)">Details &amp; Order (Korean)<span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </li>
+        <li class="lineup-card">
+          <span class="lineup-status">Forthcoming</span>
+          <div class="lineup-cover">
+            <img src="../assets/books/line-walk-old-testament-map-1.jpg" alt="Cover of Walking the Old Testament Map, Line by Line — Vol. 1 (라인 따라 걷는 구약 지도 상)" width="420" height="622" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">Walking the Old Testament Map, Line by Line — Vol. 1</h3>
+            <p class="lineup-line">Patriarchs, Exodus, Judges &amp; Monarchy — a 263-page full-color workbook from Genesis to Samuel.</p>
+            <span class="lineup-meta">Korean edition · U-Paper review in progress</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Old Testament Map, Line by Line — Vol. 1">Release news<span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </li>
+        <li class="lineup-card">
+          <span class="lineup-status">Forthcoming</span>
+          <div class="lineup-cover">
+            <img src="../assets/books/line-walk-old-testament-map-2.jpg" alt="Cover of Walking the Old Testament Map, Line by Line — Vol. 2 (라인 따라 걷는 구약 지도 하)" width="420" height="622" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">Walking the Old Testament Map, Line by Line — Vol. 2</h3>
+            <p class="lineup-line">Kings, Prophets &amp; Return from Exile — a 212-page full-color workbook from 1 Kings to Malachi and Chronicles.</p>
+            <span class="lineup-meta">Korean edition · U-Paper review in progress</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Old Testament Map, Line by Line — Vol. 2">Release news<span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </li>
+        <li class="lineup-card">
+          <span class="lineup-status">Forthcoming</span>
+          <div class="lineup-cover">
+            <img src="../assets/books/line-walk-intertestamental-map.jpg" alt="Cover of Walking the Intertestamental Map, Line by Line (라인 따라 걷는 신구약 중간사 지도)" width="420" height="622" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">Walking the Intertestamental Map, Line by Line</h3>
+            <p class="lineup-line">From Persia to Herod — the 430 years after Malachi traced across a 109-page workbook.</p>
+            <span class="lineup-meta">Korean edition · U-Paper review in progress</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Intertestamental Map, Line by Line">Release news<span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </li>
+        <li class="lineup-card">
+          <span class="lineup-status">Forthcoming</span>
+          <div class="lineup-cover">
+            <img src="../assets/books/line-walk-reformation-map.jpg" alt="Cover of Walking the Reformation Map, Line by Line (라인 따라 걷는 종교개혁사 지도)" width="420" height="622" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">Walking the Reformation Map, Line by Line</h3>
+            <p class="lineup-line">From Wycliffe to Westphalia — 270 years of Reformation routes traced across a 108-page workbook.</p>
+            <span class="lineup-meta">Korean edition · U-Paper review in progress</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Reformation Map, Line by Line">Release news<span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </li>
+        <li class="lineup-card">
+          <span class="lineup-status">Forthcoming</span>
+          <div class="lineup-cover lineup-cover--pending">
+            <span class="pending-cover" aria-hidden="true">
+              <small>LINE BY LINE</small>
+              <strong>Korean Church<br>First Steps Map</strong>
+              <em>Cover in preparation</em>
+            </span>
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">Walking the Korean Church's First Steps Map, Line by Line</h3>
+            <p class="lineup-line">From the first contacts with Korean soil to the Pyongyang Revival — the Korean church's road traced in a map workbook.</p>
+            <span class="lineup-meta">Korean edition · In preparation</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Korean Church's First Steps Map, Line by Line">Release news<span class="arr" aria-hidden="true">→</span></a>
+          </div>
+        </li>
+      </ul>
+      <p class="lineup-note">Please pray with us that these books may reach readers in due time, and consider partnering in this publishing work. <a href="#support">Partnership <span aria-hidden="true">→</span></a></p>
+
+      <div class="trial-callout" id="demo">
+        <img class="trial-callout-cover" src="../assets/nt-map-en-sampler-cover.jpg" alt="Cover of the free English sampler — Walking the New Testament Map, Line by Line" width="840" height="1243" loading="lazy" decoding="async">
+        <div class="trial-callout-body">
+          <span class="trial-callout-tag">Free Sampler · Interactive Map &amp; 46-Page PDF</span>
+          <h3 class="trial-callout-title">Try Free Sample Chapters — Interactive Map or English Sampler PDF</h3>
+          <p class="trial-callout-desc">Click the pins on the maps of Chapter 1 (the early life of Jesus) and Chapter 6 (from Jerusalem to Antioch — Paul's first missionary journey) right in your browser, or download the 46-page English sampler PDF (Chapters 1 &amp; 6) free from Payhip. No sign-up needed for the interactive map.</p>
+        </div>
+        <div class="trial-callout-actions">
+          <a class="resource-btn" href="demo/">Try Free Sample Chapters <span class="arr" aria-hidden="true">→</span></a>
+          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">Download Free English Sampler (PDF · 46p) <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
 
       <div class="books-group">
         <div class="books-group-head">
-          <h3>Published Books</h3>
+          <h3>Other Books</h3>
           <span class="rule"></span>
         </div>
         <ul class="book-grid book-grid--covers">
@@ -2102,24 +2319,6 @@
           </li>
           <li class="book book--cover">
             <div class="book-cover">
-              <img src="../assets/nt-map-en-sampler-cover.jpg" alt="Cover of Walking the New Testament Map, Line by Line — English Sampler (Chapters 1 &amp; 6)" width="840" height="1243" loading="lazy" decoding="async">
-            </div>
-            <div class="book-body">
-              <div class="book-info">
-                <span class="book-title">Walking the New Testament Map, Line by Line</span>
-                <span class="book-meta">Free English Sampler · Korean eBook on U-Paper · ISBN 9791144472426</span>
-                <p class="book-desc">A 200-page full-color workbook that follows the routes and modern place names of all 27 New Testament books — from the life of Jesus through Acts, the Epistles, and Revelation. The free 46-page English sampler (Chapters 1 &amp; 6) is available as a PDF on Payhip; the Korean edition is available as an eBook on U-Paper.</p>
-              </div>
-              <div class="book-links">
-                <a class="book-link book-link--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener" aria-label="Download the free 46-page English sampler of Walking the New Testament Map on Payhip">Download Free English Sampler (PDF · 46p)<span class="arr" aria-hidden="true">↗</span></a>
-                <a class="book-link" href="demo/" aria-label="Interactive map demo — free sample chapters of the New Testament map">Interactive Map Demo<span class="arr" aria-hidden="true">→</span></a>
-                <a class="book-link" href="https://linebible.upaper.kr/content/1237335" target="_blank" rel="noopener" aria-label="Walking the New Testament Map, Line by Line — buy the Korean eBook on U-Paper">U-Paper eBook<span class="arr" aria-hidden="true">↗</span></a>
-                <a class="book-link" href="../ko/#store" aria-label="Details and order for the New Testament map workbook (Korean page)">Details &amp; Order (Korean)<span class="arr" aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </li>
-          <li class="book book--cover">
-            <div class="book-cover">
               <img src="../assets/books/early-korean-protestant-colporteurs.jpg" alt="Cover of Early Korean Protestant Colporteurs: A Theological-Intellectual History" width="420" height="630" loading="lazy" decoding="async">
             </div>
             <div class="book-body">
@@ -2138,60 +2337,7 @@
             </div>
           </li>
         </ul>
-      </div>
-
-      <div class="trial-callout" id="demo">
-        <img class="trial-callout-cover" src="../assets/nt-map-en-sampler-cover.jpg" alt="Cover of the free English sampler — Walking the New Testament Map, Line by Line" width="840" height="1243" loading="lazy" decoding="async">
-        <div class="trial-callout-body">
-          <span class="trial-callout-tag">Free Sampler · Interactive Map &amp; 46-Page PDF</span>
-          <h3 class="trial-callout-title">Try Free Sample Chapters — Interactive Map or English Sampler PDF</h3>
-          <p class="trial-callout-desc">Click the pins on the maps of Chapter 1 (the early life of Jesus) and Chapter 6 (from Jerusalem to Antioch — Paul's first missionary journey) right in your browser, or download the 46-page English sampler PDF (Chapters 1 &amp; 6) free from Payhip. No sign-up needed for the interactive map.</p>
-        </div>
-        <div class="trial-callout-actions">
-          <a class="resource-btn" href="demo/">Try Free Sample Chapters <span class="arr" aria-hidden="true">→</span></a>
-          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">Download Free English Sampler (PDF · 46p) <span class="arr" aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-
-      <div class="books-group">
-        <div class="books-group-head books-group-head--note">
-          <h3>Forthcoming</h3>
-          <span class="rule"></span>
-          <p class="books-group-note">Please pray with us that these books may reach readers in due time, and consider partnering in this publishing work. <a href="#support">Partnership <span aria-hidden="true">→</span></a></p>
-        </div>
-        <ul class="book-grid book-grid--stack">
-          <li class="book book--cover">
-            <div class="book-cover">
-              <img src="../assets/books/line-walk-old-testament-map-1.jpg" alt="Cover of Walking the Old Testament Map, Line by Line — Vol. 1 (라인 따라 걷는 구약 지도 상)" width="420" height="622" loading="lazy" decoding="async">
-            </div>
-            <div class="book-body">
-              <div class="book-info">
-                <span class="book-title">Walking the Old Testament Map, Line by Line — Vol. 1</span>
-                <span class="book-meta">Korean edition · Vol. 1 · Forthcoming · U-Paper review in progress</span>
-                <p class="book-desc">Patriarchs, Exodus, Judges &amp; Monarchy (Genesis–Samuel) · 263-page full-color workbook.</p>
-              </div>
-              <div class="book-links">
-                <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Old Testament Map, Line by Line — Vol. 1">Release news<span class="arr" aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </li>
-          <li class="book book--cover">
-            <div class="book-cover">
-              <img src="../assets/books/line-walk-old-testament-map-2.jpg" alt="Cover of Walking the Old Testament Map, Line by Line — Vol. 2 (라인 따라 걷는 구약 지도 하)" width="420" height="622" loading="lazy" decoding="async">
-            </div>
-            <div class="book-body">
-              <div class="book-info">
-                <span class="book-title">Walking the Old Testament Map, Line by Line — Vol. 2</span>
-                <span class="book-meta">Korean edition · Vol. 2 · Forthcoming · U-Paper review in progress</span>
-                <p class="book-desc">Kings, Prophets &amp; Return from Exile (1 Kings–Malachi, Chronicles) · 212-page full-color workbook.</p>
-              </div>
-              <div class="book-links">
-                <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Old Testament Map, Line by Line — Vol. 2">Release news<span class="arr" aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </li>
-        </ul>
-        <ul class="book-grid book-grid--series">
+        <ul class="book-grid book-grid--single">
           <li class="book">
             <div class="book-info">
               <span class="book-title">Walking into the Old Testament</span>
@@ -2199,15 +2345,6 @@
             </div>
             <div class="book-links">
               <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking into the Old Testament">Release news<span class="arr" aria-hidden="true">→</span></a>
-            </div>
-          </li>
-          <li class="book">
-            <div class="book-info">
-              <span class="book-title">Walking the Intertestamental Map, Line by Line</span>
-              <span class="book-meta">Korean edition · Forthcoming</span>
-            </div>
-            <div class="book-links">
-              <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Forthcoming%20Book%20News" aria-label="Ask about release news for Walking the Intertestamental Map">Release news<span class="arr" aria-hidden="true">→</span></a>
             </div>
           </li>
         </ul>

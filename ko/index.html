@@ -600,6 +600,91 @@
 
   /* ───────── 저서 ───────── */
   .books{background:var(--cream)}
+  /* 저서 라인업 — 밝고 둥근 카드 그리드 */
+  .lineup-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:18px;
+    margin:0;padding:0;list-style:none;
+  }
+  .lineup-card{
+    display:flex;flex-direction:column;align-items:center;text-align:center;
+    padding:26px 24px 26px;
+    background:#FFFDF8;
+    border:1px solid rgba(27,58,92,.07);
+    border-radius:26px;
+    box-shadow:0 26px 48px -40px rgba(20,44,70,.45);
+    transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
+  .lineup-card:hover{
+    transform:translateY(-4px);
+    border-color:rgba(201,162,39,.42);
+    box-shadow:0 34px 56px -38px rgba(20,44,70,.5);
+  }
+  .lineup-status{
+    display:inline-flex;align-items:center;gap:6px;
+    margin:0 0 18px;
+    padding:6px 12px;border-radius:999px;
+    font-size:11px;font-weight:600;letter-spacing:.02em;line-height:1.2;
+    color:var(--ink-soft);
+    background:rgba(27,58,92,.05);
+    border:1px solid rgba(27,58,92,.1);
+  }
+  .lineup-status::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.5}
+  .lineup-status--on{color:var(--gold-ink);background:rgba(201,162,39,.15);border-color:rgba(201,162,39,.42)}
+  .lineup-status--on::before{background:var(--gold);opacity:1}
+  .lineup-cover{
+    display:flex;align-items:center;justify-content:center;
+    width:100%;height:232px;margin:0 0 18px;
+  }
+  .lineup-cover img{
+    width:156px;height:auto;display:block;
+    border-radius:3px 5px 5px 3px;
+    background:var(--white);
+    box-shadow:0 1px 2px rgba(20,44,70,.28), 0 20px 28px -16px rgba(20,44,70,.55);
+  }
+  .pending-cover{
+    width:156px;aspect-ratio:420/622;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+    border-radius:3px 5px 5px 3px;
+    background:linear-gradient(165deg,#FBF7EC 0%,#EFE5CF 100%);
+    border:1px solid rgba(201,162,39,.4);
+    box-shadow:0 1px 2px rgba(20,44,70,.18), 0 18px 26px -16px rgba(20,44,70,.35);
+    color:var(--navy);
+  }
+  .pending-cover small{font-size:10.5px;font-weight:600;letter-spacing:.16em;color:var(--gold-ink)}
+  .pending-cover strong{font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.4;letter-spacing:-.02em}
+  .pending-cover em{font-style:normal;font-size:10.5px;letter-spacing:.08em;color:var(--ink-soft)}
+  .lineup-info{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;gap:7px}
+  .lineup-title{
+    margin:0;
+    font-family:var(--serif);font-size:18.5px;font-weight:700;
+    color:var(--navy);line-height:1.45;letter-spacing:-.02em;
+  }
+  .lineup-line{
+    margin:0;max-width:290px;
+    font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.7;
+  }
+  .lineup-meta{margin-top:1px;font-size:11px;font-weight:500;letter-spacing:.03em;color:var(--gold-ink)}
+  .lineup-links{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:6px;
+    margin:0;padding:18px 0 0;
+  }
+  .lineup-note{
+    margin:18px 0 0;
+    display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;
+    font-family:var(--serif);font-size:13.5px;color:var(--navy-soft);
+    line-height:1.65;letter-spacing:-.01em;text-align:center;
+  }
+  .lineup-note a{
+    display:inline-flex;align-items:center;gap:4px;white-space:nowrap;
+    font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.02em;
+    color:var(--gold-ink);
+    border-bottom:1px solid rgba(201,162,39,.55);padding-bottom:1px;
+    transition:color .2s ease,border-color .2s ease;
+  }
+  .lineup-note a:hover{color:var(--navy);border-color:var(--navy)}
+  .lineup-note + .books-group{margin-top:46px}
   .book-grid{
     display:grid;
     grid-template-columns:repeat(auto-fill,minmax(258px,1fr));
@@ -691,6 +776,11 @@
   }
   .book-link--payhip:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
   .book-link--payhip .arr{opacity:.75}
+  .book-link--main{
+    background:var(--gold);border-color:var(--gold);color:var(--navy-deep);font-weight:700;
+    box-shadow:0 10px 20px -14px rgba(138,109,15,.7);
+  }
+  .book-link--main:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
   .book-links--ebook{align-items:center}
   .book-link-label{
     display:inline-flex;align-items:center;
@@ -1711,6 +1801,7 @@
 
   /* ───────── 반응형 ───────── */
   @media (max-width:900px){
+    .lineup-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .pillars{grid-template-columns:repeat(2,1fr)}
     .channel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .profile-grid{grid-template-columns:1fr;gap:32px}
@@ -1769,6 +1860,20 @@
     .support-btn{width:100%;justify-content:center;padding:16px 22px;font-size:15px}
     .support-account{padding:16px 16px}
     .support-account-num{font-size:15px}
+    .lineup-grid{gap:10px}
+    .lineup-card{padding:18px 12px 16px;border-radius:18px}
+    .lineup-status{margin-bottom:12px;padding:5px 9px;font-size:10px;letter-spacing:0}
+    .lineup-cover{height:164px;margin-bottom:12px}
+    .lineup-cover img{width:110px}
+    .pending-cover{width:110px;gap:4px}
+    .pending-cover small{font-size:8px;letter-spacing:.1em}
+    .pending-cover strong{font-size:13.5px}
+    .pending-cover em{font-size:8px}
+    .lineup-title{font-size:15px}
+    .lineup-line{font-size:11.5px;line-height:1.6}
+    .lineup-meta{font-size:10px}
+    .lineup-links{padding-top:12px;gap:5px}
+    .lineup-card .book-link{font-size:10.5px;padding:4px 8px}
     .books-group-head h3{font-size:15.5px}
     .books-group-note{flex-basis:100%;justify-content:flex-start;text-align:left;font-size:13px;line-height:1.7}
     .book-grid--series{grid-template-columns:1fr}
@@ -2005,12 +2110,107 @@
   <section class="books" id="books">
     <div class="wrap">
       <p class="kicker">Books</p>
-      <h2 class="section-title">저서</h2>
-      <p class="section-lead">성경을 처음 만나는 사람과 오래 읽어 온 사람 모두를 위해 쓴 책들입니다. 서점에서 바로 구매하실 수 있으며, 『라인 따라 걷는 신약 지도』는 유페이퍼에서 전자책으로 바로 구매하시거나 이 홈페이지에서 구매·단체 신청하실 수 있습니다. 해외에 계신 분이나 책 미리보기를 원하시는 분은 eBook 링크에서 본문 일부를 바로 살펴보고 구매하실 수 있습니다.</p>
+      <h2 class="section-title">김강현 대표 저서 라인업</h2>
+      <p class="section-lead">성경의 동선을 지도 위에 잇는 ‘라인 따라 걷는’ 시리즈를 비롯해 김강현 대표의 저서를 한자리에 모았습니다. 판매 중인 책은 바로 구매하실 수 있고, 출간을 앞둔 책은 소식을 받아 보실 수 있습니다.</p>
+
+      <ul class="lineup-grid">
+        <li class="lineup-card">
+          <span class="lineup-status lineup-status--on">판매 중</span>
+          <div class="lineup-cover">
+            <img src="../assets/books/line-walk-new-testament-map.jpg" alt="『라인 따라 걷는 신약 지도』 표지" width="420" height="622" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">『라인 따라 걷는 신약 지도』</h3>
+            <p class="lineup-line">예수님의 생애부터 요한계시록까지, 신약 27권의 동선과 현대 지명을 따라가는 200쪽 풀컬러 워크북</p>
+            <span class="lineup-meta">전자책 · ISBN 9791144472426</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link book-link--main" href="https://linebible.upaper.kr/content/1237335" target="_blank" rel="noopener" aria-label="『라인 따라 걷는 신약 지도』 유페이퍼에서 구매">유페이퍼에서 구매<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link" href="#store" aria-label="『라인 따라 걷는 신약 지도』 구매 · 단체 신청">구매 · 단체 신청<span class="arr" aria-hidden="true">→</span></a>
+            <a class="book-link" href="../demo/" aria-label="『라인 따라 걷는 신약 지도』 무료 지도 체험">무료 지도 체험<span class="arr" aria-hidden="true">→</span></a>
+            <a class="book-link" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener" aria-label="『라인 따라 걷는 신약 지도』 영문 샘플북 무료 (Payhip · 46쪽 PDF)">영문 샘플북 무료 (46쪽)<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="lineup-card">
+          <span class="lineup-status">출간 준비 중</span>
+          <div class="lineup-cover">
+            <img src="../assets/books/line-walk-old-testament-map-1.jpg" alt="『라인 따라 걷는 구약 지도 상』 표지" width="420" height="622" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">『라인 따라 걷는 구약 지도 상』</h3>
+            <p class="lineup-line">창세기에서 사무엘까지, 족장·출애굽·사사·왕정의 동선을 따라가는 263쪽 풀컬러 워크북</p>
+            <span class="lineup-meta">전자책 · 유페이퍼 승인 대기</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도 상』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="lineup-card">
+          <span class="lineup-status">출간 준비 중</span>
+          <div class="lineup-cover">
+            <img src="../assets/books/line-walk-old-testament-map-2.jpg" alt="『라인 따라 걷는 구약 지도 하』 표지" width="420" height="622" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">『라인 따라 걷는 구약 지도 하』</h3>
+            <p class="lineup-line">열왕기상에서 말라기와 역대기까지, 왕국 시대와 바벨론 유수·귀환의 동선을 따라가는 212쪽 풀컬러 워크북</p>
+            <span class="lineup-meta">전자책 · 유페이퍼 승인 대기</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도 하』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="lineup-card">
+          <span class="lineup-status">출간 준비 중</span>
+          <div class="lineup-cover">
+            <img src="../assets/books/line-walk-intertestamental-map.jpg" alt="『라인 따라 걷는 신구약 중간사 지도』 표지" width="420" height="622" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">『라인 따라 걷는 신구약 중간사 지도』</h3>
+            <p class="lineup-line">페르시아에서 헤롯까지, 말라기 이후 430년의 동선을 따라가는 109쪽 워크북</p>
+            <span class="lineup-meta">전자책 · 유페이퍼 승인 대기</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 신구약 중간사 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="lineup-card">
+          <span class="lineup-status">출간 준비 중</span>
+          <div class="lineup-cover">
+            <img src="../assets/books/line-walk-reformation-map.jpg" alt="『라인 따라 걷는 종교개혁사 지도』 표지" width="420" height="622" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">『라인 따라 걷는 종교개혁사 지도』</h3>
+            <p class="lineup-line">위클리프에서 베스트팔렌까지, 270년 종교개혁의 동선을 따라가는 108쪽 워크북</p>
+            <span class="lineup-meta">전자책 · 유페이퍼 승인 대기</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 종교개혁사 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+        <li class="lineup-card">
+          <span class="lineup-status">출간 준비 중</span>
+          <div class="lineup-cover lineup-cover--pending">
+            <span class="pending-cover" aria-hidden="true">
+              <small>라인 따라 걷는</small>
+              <strong>한국교회<br>첫걸음 지도</strong>
+              <em>표지 준비 중</em>
+            </span>
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">『라인 따라 걷는 한국교회 첫걸음 지도』</h3>
+            <p class="lineup-line">조선 땅과의 첫 접촉부터 평양 대부흥까지, 한국교회가 걸어온 길을 따라가는 지도 워크북</p>
+            <span class="lineup-meta">전자책 · 원고 준비 중</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 한국교회 첫걸음 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </li>
+      </ul>
+      <p class="lineup-note">이 책들이 제때 세상에 나와 성도들의 손에 들릴 수 있도록 기도와 출판 후원으로 함께해 주세요. <a href="#support">사역 후원 <span aria-hidden="true">→</span></a></p>
 
       <div class="books-group">
         <div class="books-group-head">
-          <h3>출간 도서</h3>
+          <h3>그 밖의 저서</h3>
           <span class="rule"></span>
         </div>
         <ul class="book-grid book-grid--covers">
@@ -2080,24 +2280,6 @@
           </li>
           <li class="book book--cover">
             <div class="book-cover">
-              <img src="../assets/books/line-walk-new-testament-map.jpg" alt="『라인 따라 걷는 신약 지도』 책 표지" width="420" height="622" loading="lazy" decoding="async">
-            </div>
-            <div class="book-body">
-              <div class="book-info">
-                <span class="book-title">『라인 따라 걷는 신약 지도』</span>
-                <span class="book-meta">출간 · 전자책 판매 중 · ISBN 9791144472426</span>
-                <p class="book-desc">예수님의 생애부터 사도행전·서신서·요한계시록까지 신약 27권의 동선과 현대 지명을 따라가는 200쪽 풀컬러 워크북. 유페이퍼에서 전자책으로 바로 구매하시거나 홈페이지에서 구매·단체 신청하실 수 있습니다. 영문 샘플북(46쪽 PDF)은 Payhip에서 무료로 내려받으실 수 있습니다.</p>
-              </div>
-              <div class="book-links">
-                <a class="book-link" href="https://linebible.upaper.kr/content/1237335" target="_blank" rel="noopener" aria-label="『라인 따라 걷는 신약 지도』 유페이퍼 전자책 구매">유페이퍼 바로가기<span class="arr" aria-hidden="true">↗</span></a>
-                <a class="book-link" href="#store" aria-label="『라인 따라 걷는 신약 지도』 구매 · 단체 신청">구매 · 단체 신청<span class="arr" aria-hidden="true">→</span></a>
-                <a class="book-link" href="../demo/" aria-label="『라인 따라 걷는 신약 지도』 무료 지도 체험">무료 지도 체험<span class="arr" aria-hidden="true">→</span></a>
-                <a class="book-link book-link--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener" aria-label="『라인 따라 걷는 신약 지도』 영문 샘플북 무료 (Payhip · 46쪽 PDF)">영문 샘플북 무료 (Payhip · 46p)<span class="arr" aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </li>
-          <li class="book book--cover">
-            <div class="book-cover">
               <img src="../assets/books/early-korean-protestant-colporteurs.jpg" alt="Early Korean Protestant Colporteurs 책 표지" width="420" height="630" loading="lazy" decoding="async">
             </div>
             <div class="book-body">
@@ -2116,47 +2298,7 @@
             </div>
           </li>
         </ul>
-      </div>
-
-      <div class="books-group">
-        <div class="books-group-head books-group-head--note">
-          <h3>출간 예정</h3>
-          <span class="rule"></span>
-          <p class="books-group-note">이 책들이 제때 세상에 나와 성도들의 손에 들릴 수 있도록 기도와 출판 후원으로 함께해 주세요. <a href="#support">사역 후원 <span aria-hidden="true">→</span></a></p>
-        </div>
-        <ul class="book-grid book-grid--stack">
-          <li class="book book--cover">
-            <div class="book-cover">
-              <img src="../assets/books/line-walk-old-testament-map-1.jpg" alt="『라인 따라 걷는 구약 지도 상』 책 표지" width="420" height="622" loading="lazy" decoding="async">
-            </div>
-            <div class="book-body">
-              <div class="book-info">
-                <span class="book-title">『라인 따라 걷는 구약 지도 상』</span>
-                <span class="book-meta">출간 예정 · 유페이퍼 심사 중</span>
-                <p class="book-desc">족장·출애굽·사사·왕정 — 창세기에서 사무엘까지 이어지는 구약 전반부의 동선을 지도와 본문으로 따라가는 263쪽 풀컬러 워크북입니다.</p>
-              </div>
-              <div class="book-links">
-                <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도 상』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </li>
-          <li class="book book--cover">
-            <div class="book-cover">
-              <img src="../assets/books/line-walk-old-testament-map-2.jpg" alt="『라인 따라 걷는 구약 지도 하』 책 표지" width="420" height="622" loading="lazy" decoding="async">
-            </div>
-            <div class="book-body">
-              <div class="book-info">
-                <span class="book-title">『라인 따라 걷는 구약 지도 하』</span>
-                <span class="book-meta">출간 예정 · 유페이퍼 심사 중</span>
-                <p class="book-desc">열왕기·예언서·포로 귀환 — 열왕기상에서 말라기와 역대기까지, 왕국 시대부터 바벨론 유수와 귀환까지 이어지는 구약 후반부의 동선을 지도와 본문으로 따라가는 212쪽 풀컬러 워크북입니다.</p>
-              </div>
-              <div class="book-links">
-                <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 구약 지도 하』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </li>
-        </ul>
-        <ul class="book-grid book-grid--series">
+        <ul class="book-grid book-grid--single">
           <li class="book">
             <div class="book-info">
               <span class="book-title">『걸어서 구약 속으로』</span>
@@ -2164,15 +2306,6 @@
             </div>
             <div class="book-links">
               <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『걸어서 구약 속으로』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
-            </div>
-          </li>
-          <li class="book">
-            <div class="book-info">
-              <span class="book-title">『라인 따라 걷는 중간사 지도』</span>
-              <span class="book-meta">출간 예정</span>
-            </div>
-            <div class="book-links">
-              <a class="book-link kakao" href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener" aria-label="라인바이블 카카오톡 채널에서 『라인 따라 걷는 중간사 지도』 출간 소식 받기">출간 소식 받기<span class="arr" aria-hidden="true">↗</span></a>
             </div>
           </li>
         </ul>
@@ -2247,7 +2380,7 @@
       </div>
 
       <div class="store-note">
-        <p><strong>출간 예정</strong> 『라인 따라 걷는 구약 지도 상·하』(상 263쪽 · 하 212쪽, 각 15,000원)도 유페이퍼 심사 중이며, 출간 소식과 판매 개시 안내는 <a href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener">카카오톡 채널</a>에서 받으실 수 있습니다.</p>
+        <p><strong>출간 예정</strong> 『라인 따라 걷는 구약 지도 상·하』(상 263쪽 · 하 212쪽), 『라인 따라 걷는 신구약 중간사 지도』(109쪽), 『라인 따라 걷는 종교개혁사 지도』(108쪽)가 유페이퍼 승인을 기다리고 있습니다(각 15,000원). 출간 소식과 판매 개시 안내는 <a href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener">카카오톡 채널</a>에서 받으실 수 있습니다.</p>
         <p><strong>신청 안내</strong> 구매·단체 신청서를 접수해 주시면 입금 계좌와 라이선스가 적용된 파일 발송 방법을 <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>으로 안내해 드립니다. 교재 단독(15,000원)을 바로 결제하실 분은 <a href="https://linebible.upaper.kr/content/1237335" target="_blank" rel="noopener">유페이퍼 판매 페이지</a>에서 구매하실 수 있습니다.</p>
         <div class="store-links">
           <a class="store-link store-link--main" href="https://docs.google.com/forms/d/e/1FAIpQLSeElRLF_1bA9S2DBrO0ZzxApQwzHg3d_qY2ADtJKLyNAc17Ww/viewform" target="_blank" rel="noopener">구매 · 단체 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
