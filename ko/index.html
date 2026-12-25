@@ -34,6 +34,82 @@
 <meta name="twitter:title" content="라인바이블 (LineBible) — 성경에 잇고, 성경을 잇고, 성경으로 이어가는">
 <meta name="twitter:description" content="성경에 잇고, 성경을 잇고, 성경으로 이어가는 — 라인바이블 대표 · 김강현 목사 · 광신대학교 교수 · 사경회 전문강사 공식 홈페이지">
 <meta name="twitter:image" content="https://linebible.github.io/assets/og-welcome-v2.png">
+<meta name="keywords" content="김강현, 김강현 목사, 김강현 교수, 김강현 대표, 라인바이블, 라인바이블 대표, LineBible, 성경 지도, 성경 개관, 사경회, 성경 강의, 성경 통독">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://linebible.github.io/#website",
+      "url": "https://linebible.github.io/",
+      "name": "라인바이블 (LineBible)",
+      "alternateName": "LineBible",
+      "inLanguage": ["ko", "en"],
+      "publisher": { "@id": "https://linebible.github.io/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://linebible.github.io/#organization",
+      "name": "라인바이블",
+      "alternateName": ["LineBible", "라인바이블 (LineBible)"],
+      "url": "https://linebible.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://linebible.github.io/assets/logo-mark-256.png"
+      },
+      "slogan": "성경에 잇고, 성경을 잇고, 성경으로 이어가는",
+      "description": "성경 개관 강좌·사경회·온라인 말씀 콘텐츠·교재 연구로 말씀이 삶에 닿도록 돕는 성경 사역 기관",
+      "founder": { "@id": "https://linebible.github.io/#person" },
+      "leader": { "@id": "https://linebible.github.io/#person" },
+      "email": "biblelover@kakao.com",
+      "sameAs": [
+        "https://www.youtube.com/@linebible",
+        "https://www.youtube.com/@linebible_en",
+        "https://www.instagram.com/linebible/",
+        "https://www.facebook.com/linebible",
+        "https://www.threads.com/@linebible",
+        "https://x.com/linebible",
+        "https://blog.naver.com/abundant",
+        "https://pf.kakao.com/_LvpxmX",
+        "https://www.tiktok.com/@linebible.en"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://linebible.github.io/#person",
+      "name": "김강현",
+      "alternateName": ["김강현 목사", "김강현 교수", "김강현 대표", "Rev. Kang-Hyun Kim", "Kang-Hyun Kim"],
+      "jobTitle": ["라인바이블 대표", "광신대학교 교수", "사경회 전문강사"],
+      "description": "라인바이블 대표 · 김강현 목사 · 광신대학교 교수 · 사경회 전문강사. 성경 개관 강의와 성경 지도, 사경회로 성경 전체의 흐름을 잇는 성경 사역자.",
+      "url": "https://linebible.github.io/ko/#profile",
+      "image": "https://linebible.github.io/assets/profile-web.jpg",
+      "worksFor": [
+        { "@id": "https://linebible.github.io/#organization" },
+        { "@type": "CollegeOrUniversity", "name": "광신대학교", "alternateName": "Kwangshin University" }
+      ],
+      "knowsAbout": ["성경 개관", "성경 지도", "구약 성경", "신약 성경", "사경회", "성경 읽기"],
+      "sameAs": [
+        "https://www.youtube.com/@linebible_leader",
+        "https://www.instagram.com/anytimeokay/"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://linebible.github.io/ko/#webpage",
+      "url": "https://linebible.github.io/ko/",
+      "name": "라인바이블 (LineBible) — 성경에 잇고, 성경을 잇고, 성경으로 이어가는",
+      "inLanguage": "ko",
+      "isPartOf": { "@id": "https://linebible.github.io/#website" },
+      "about": [
+        { "@id": "https://linebible.github.io/#person" },
+        { "@id": "https://linebible.github.io/#organization" }
+      ]
+    }
+  ]
+}
+</script>
 
 <link rel="icon" type="image/png" sizes="256x256" href="../assets/logo-mark-256.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../assets/apple-touch-icon.png">
@@ -448,6 +524,15 @@
     color:var(--navy);
     margin:0 0 26px;
     letter-spacing:-.02em;
+  }
+  .profile-role{
+    margin:0 0 26px;
+    font-family:var(--sans);
+    font-size:12.5px;
+    font-weight:600;
+    letter-spacing:.05em;
+    line-height:1.75;
+    color:var(--gold-ink);
   }
   .cv-block + .cv-block{margin-top:26px}
   .cv-block h3{
@@ -1881,6 +1966,7 @@
 
         <div>
           <h3 class="profile-name">김강현 목사</h3>
+          <p class="profile-role">라인바이블 대표 · 김강현 목사 · 광신대학교 교수 · 사경회 전문강사</p>
 
           <div class="cv-block">
             <h3>현직</h3>
