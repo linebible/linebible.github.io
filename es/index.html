@@ -666,6 +666,9 @@
     font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.7;
   }
   .lineup-meta{margin-top:1px;font-size:11px;font-weight:500;letter-spacing:.03em;color:var(--gold-ink)}
+  .lineup-price{display:flex;align-items:baseline;justify-content:center;gap:7px;margin:1px 0 0}
+  .lineup-price-now{font-size:19px;font-weight:800;color:var(--navy);letter-spacing:-.01em;line-height:1.2}
+  .lineup-price-was{font-size:12px;font-weight:400;color:var(--ink-soft);text-decoration:line-through}
   .lineup-links{
     display:flex;flex-wrap:wrap;justify-content:center;gap:6px;
     margin:0;padding:18px 0 0;
@@ -1886,6 +1889,9 @@
     .lineup-title.en{font-size:13px}
     .lineup-line{font-size:11px;line-height:1.6}
     .lineup-meta{font-size:9.5px}
+    .lineup-price{gap:5px}
+    .lineup-price-now{font-size:15.5px}
+    .lineup-price-was{font-size:10px}
     .lineup-links{padding-top:12px;gap:5px}
     .lineup-card .book-link{font-size:10.5px;padding:4px 8px}
     .lineup-print{margin-top:6px;font-size:10px;line-height:1.55}
@@ -2187,9 +2193,26 @@
     <div class="wrap">
       <p class="kicker">Libros</p>
       <h2 class="section-title">Libros de LineBible</h2>
-      <p class="section-lead">Por ahora nuestros libros están en coreano y en inglés, y las ediciones en español están en preparación. Mientras tanto, puede leer la edición completa en inglés de «Walking the New Testament Map, Line by Line» y probar gratis el mapa interactivo.</p>
+      <p class="section-lead">Ya salió la primera edición en español de la serie de mapas bíblicos: «Siguiendo la Línea: Mapa del Nuevo Testamento» (PDF · 196 páginas), con una oferta de lanzamiento por dos semanas. También puede leer la edición completa en inglés de «Walking the New Testament Map, Line by Line» y probar gratis el mapa interactivo.</p>
 
       <ul class="lineup-grid">
+        <li class="lineup-card">
+          <span class="lineup-status lineup-status--on">Oferta de lanzamiento</span>
+          <div class="lineup-cover">
+            <img src="../assets/nt-map-es-full-cover.jpg" alt="Portada de Siguiendo la Línea: Mapa del Nuevo Testamento — edición en español (196 páginas)" width="840" height="1260" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">Siguiendo la Línea:<br>Mapa del Nuevo Testamento</h3>
+            <p class="lineup-line">Un cuaderno de trabajo a todo color que recorre los 27 libros del Nuevo Testamento en una sola línea, de la infancia de Jesús en Belén a las siete iglesias de Apocalipsis, con 29 mapas y 147 nombres actuales. Edición en español (196 páginas, Reina-Valera 1909).</p>
+            <span class="lineup-meta">Edición en español (PDF · 196 pág.)</span>
+            <p class="lineup-price"><span class="lineup-price-now">US$7.99</span><span class="lineup-price-was">US$9.99</span></p>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link book-link--payhip" href="https://payhip.com/b/BxQbV" target="_blank" rel="noopener" aria-label="Comprar la edición en español de Siguiendo la Línea: Mapa del Nuevo Testamento — PDF, 196 páginas, US$7.99 en oferta de lanzamiento (precio habitual US$9.99), en Payhip">Comprar edición en español · US$7.99<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link" href="demo/" aria-label="Demo interactivo del mapa — capítulos de muestra del mapa del Nuevo Testamento">Demo del mapa interactivo<span class="arr" aria-hidden="true">→</span></a>
+          </div>
+          <p class="lineup-print">20% de descuento por el lanzamiento, hasta el 10 de enero de 2027. Después, US$9.99.</p>
+        </li>
         <li class="lineup-card">
           <span class="lineup-status lineup-status--on">A la venta</span>
           <div class="lineup-cover">
@@ -2201,27 +2224,9 @@
             <span class="lineup-meta">Edición en inglés (PDF · 196 pág. · US$9.99) · ISBN&nbsp;9791144472426</span>
           </div>
           <div class="lineup-links">
-            <a class="book-link book-link--payhip" href="https://payhip.com/b/J32UX" target="_blank" rel="noopener" aria-label="Comprar la edición completa en inglés de Walking the New Testament Map, Line by Line — PDF, 196 páginas, US$9.99, en Payhip">Comprar la edición completa (PDF · US$9.99)<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link book-link--payhip" href="https://payhip.com/b/J32UX" target="_blank" rel="noopener" aria-label="Comprar la edición completa en inglés de Walking the New Testament Map, Line by Line — PDF, 196 páginas, US$9.99, en Payhip">Comprar edición en inglés · US$9.99<span class="arr" aria-hidden="true">↗</span></a>
             <a class="book-link" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener" aria-label="Descargar gratis la muestra en inglés de 46 páginas de Walking the New Testament Map en Payhip">Muestra gratuita (PDF · 46 pág.)<span class="arr" aria-hidden="true">↗</span></a>
             <a class="book-link" href="demo/" aria-label="Demo interactivo del mapa — capítulos de muestra del mapa del Nuevo Testamento">Demo del mapa interactivo<span class="arr" aria-hidden="true">→</span></a>
-          </div>
-        </li>
-        <li class="lineup-card">
-          <span class="lineup-status">Próximamente</span>
-          <div class="lineup-cover lineup-cover--pending">
-            <span class="pending-cover" aria-hidden="true">
-              <small>LINEBIBLE</small>
-              <strong>en español</strong>
-              <em>Edición en preparación</em>
-            </span>
-          </div>
-          <div class="lineup-info">
-            <h3 class="lineup-title">Ediciones en español</h3>
-            <p class="lineup-line">Estamos preparando la edición en español de la serie de mapas bíblicos. Si quiere recibir aviso cuando salga, escríbanos y lo anotaremos en la lista.</p>
-            <span class="lineup-meta">En preparación</span>
-          </div>
-          <div class="lineup-links">
-            <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=LineBible%20Aviso%20de%20libros%20en%20espa%C3%B1ol" aria-label="Pedir aviso de los libros en español por correo">Avísame cuando salga<span class="arr" aria-hidden="true">→</span></a>
           </div>
         </li>
         <li class="lineup-card">
@@ -2241,19 +2246,20 @@
           </div>
         </li>
       </ul>
-      <p class="lineup-note">Los demás libros —la serie de mapas bíblicos y varios títulos de estudio— están por ahora en coreano; puede ver el catálogo completo en la <a href="../ko/#books">página en coreano <span aria-hidden="true">→</span></a></p>
+      <p class="lineup-note">Los demás títulos de la serie de mapas bíblicos y los libros de estudio están por ahora en coreano; puede ver el catálogo completo en la <a href="../ko/#books">página en coreano <span aria-hidden="true">→</span></a></p>
 
       <div class="trial-callout" id="demo">
         <img class="trial-callout-cover" src="../assets/nt-map-en-sampler-cover.jpg" alt="Portada de la muestra gratuita en inglés — Walking the New Testament Map, Line by Line" width="840" height="1243" loading="lazy" decoding="async">
         <div class="trial-callout-body">
           <span class="trial-callout-tag">Muestra gratuita · Mapa interactivo y PDF de 46 páginas</span>
           <h3 class="trial-callout-title">Pruebe capítulos de muestra gratis: mapa interactivo o muestra en PDF</h3>
-          <p class="trial-callout-desc">Toque los puntos en los mapas del capítulo 1 (la infancia de Jesús) y del capítulo 6 (de Jerusalén a Antioquía, el primer viaje misionero de Pablo) directamente en su navegador, o descargue gratis en Payhip la muestra en inglés de 46 páginas (capítulos 1 y 6). El mapa interactivo está en español y no requiere registro. Cuando quiera recorrer los 27 libros del Nuevo Testamento, la edición completa en inglés (PDF · 196 páginas · US$9.99) está en Payhip.</p>
+          <p class="trial-callout-desc">Toque los puntos en los mapas del capítulo 1 (la infancia de Jesús) y del capítulo 6 (de Jerusalén a Antioquía, el primer viaje misionero de Pablo) directamente en su navegador; el mapa interactivo está en español y no requiere registro. También puede descargar gratis en Payhip la muestra en inglés de 46 páginas (capítulos 1 y 6). Para hacer el recorrido completo de los 27 libros del Nuevo Testamento, la edición en español (PDF · 196 páginas) está en Payhip a US$7.99 durante la oferta de lanzamiento —precio habitual US$9.99—, y la edición completa en inglés, a US$9.99.</p>
         </div>
         <div class="trial-callout-actions">
           <a class="resource-btn" href="demo/">Probar los capítulos de muestra en español <span class="arr" aria-hidden="true">→</span></a>
-          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">Descargar muestra gratuita (PDF · 46 pág.) <span class="arr" aria-hidden="true">↗</span></a>
-          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/J32UX" target="_blank" rel="noopener">Comprar la edición completa (PDF · 196 pág. · US$9.99) <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/BxQbV" target="_blank" rel="noopener">Comprar edición en español (PDF · 196 pág. · US$7.99) <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/J32UX" target="_blank" rel="noopener">Comprar edición en inglés (PDF · 196 pág. · US$9.99) <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">Descargar muestra gratuita en inglés (PDF · 46 pág.) <span class="arr" aria-hidden="true">↗</span></a>
         </div>
       </div>
 
@@ -2278,11 +2284,12 @@
       </div>
 
       <div class="store-note" id="materials">
-        <p><strong>Libros electrónicos (PDF) · Impresos</strong> La edición completa en inglés de «Walking the New Testament Map, Line by Line» (PDF · 196 páginas · US$9.99) y la muestra gratuita en inglés (PDF · 46 páginas) están disponibles en Payhip. Las ediciones impresas están en preparación; para pedidos de 10 ejemplares o más de iglesias o seminarios, escriba a <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
+        <p><strong>Libros electrónicos (PDF) · Impresos</strong> La edición en español de «Siguiendo la Línea: Mapa del Nuevo Testamento» (PDF · 196 páginas) está a US$7.99 durante la oferta de lanzamiento (20% de descuento hasta el 10 de enero de 2027); su precio habitual es US$9.99. La edición completa en inglés de «Walking the New Testament Map, Line by Line» (PDF · 196 páginas · US$9.99) y la muestra gratuita en inglés (PDF · 46 páginas) también están en Payhip. Las ediciones impresas están en preparación; para pedidos de 10 ejemplares o más de iglesias o seminarios, escriba a <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
         <p><strong>Libros en coreano</strong> La serie de mapas bíblicos y los demás materiales de estudio están disponibles por ahora en coreano, a través de la página de pedidos en coreano. Para consultas sobre pedidos internacionales o por grupo, escriba a <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
         <div class="store-links">
-          <a class="store-link store-link--main" href="https://payhip.com/b/J32UX" target="_blank" rel="noopener">Comprar la edición completa en inglés (PDF · 196 pág. · US$9.99) <span class="arr" aria-hidden="true">↗</span></a>
-          <a class="store-link" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">Descargar la muestra gratuita (PDF · 46 pág.) <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="store-link store-link--main" href="https://payhip.com/b/BxQbV" target="_blank" rel="noopener">Comprar edición en español (PDF · 196 pág. · US$7.99) <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="store-link" href="https://payhip.com/b/J32UX" target="_blank" rel="noopener">Comprar edición completa en inglés (PDF · 196 pág. · US$9.99) <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="store-link" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">Descargar la muestra gratuita en inglés (PDF · 46 pág.) <span class="arr" aria-hidden="true">↗</span></a>
           <a class="store-link" href="demo/">Demo del mapa interactivo (en español)</a>
           <a class="store-link" href="../ko/#store">Página de pedidos en coreano <span class="arr" aria-hidden="true">→</span></a>
           <a class="store-link" href="mailto:biblelover@kakao.com?subject=LineBible%20Consulta%20sobre%20materiales">Escribir por correo</a>
@@ -2786,7 +2793,7 @@
             <span class="faq-icon" aria-hidden="true"></span>
           </summary>
           <div class="faq-answer">
-            <p>Los libros individuales están disponibles a través de los enlaces de la sección <a href="#books">Libros</a>: la edición completa en inglés del mapa del Nuevo Testamento está en Payhip, y otros títulos en inglés, en Amazon. Para pedidos por grupo de libros o materiales, o para cualquier consulta antes de invitar, escriba a <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
+            <p>Los libros individuales están disponibles a través de los enlaces de la sección <a href="#books">Libros</a>: las ediciones en español y en inglés del mapa del Nuevo Testamento están en Payhip, y otros títulos en inglés, en Amazon. Para pedidos por grupo de libros o materiales, o para cualquier consulta antes de invitar, escriba a <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
           </div>
         </details>
       </div>
