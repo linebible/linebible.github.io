@@ -1032,6 +1032,48 @@
   }
   .press-note strong{color:var(--navy);font-weight:500}
 
+  /* 접이식 섹션 — 기본 닫힘, 버튼을 누른 항목만 펼침 */
+  .press-acc{display:grid;gap:10px}
+  .press-acc-item{min-width:0}
+  .press-acc-head{margin:0}
+  .press-toggle{
+    display:flex;align-items:center;gap:12px;width:100%;
+    padding:19px 24px;
+    background:#ffffff;
+    border:1.5px solid rgba(27,42,68,.26);
+    border-radius:12px;
+    color:var(--navy-deep);
+    font-family:var(--serif);font-size:20px;font-weight:800;
+    letter-spacing:-.015em;line-height:1.4;
+    text-align:left;cursor:pointer;
+    box-shadow:0 10px 24px -18px rgba(20,44,70,.5),0 2px 5px rgba(20,44,70,.08);
+    transition:background .25s ease,border-color .25s ease,color .25s ease,box-shadow .25s ease,transform .25s ease;
+  }
+  .press-toggle:hover{background:var(--white);border-color:rgba(20,44,70,.62);box-shadow:0 16px 30px -18px rgba(20,44,70,.58),0 3px 8px rgba(20,44,70,.12);transform:translateY(-2px)}
+  .press-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .press-toggle-count{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.04em;color:var(--ink-soft);transition:.25s ease}
+  .press-toggle-state{
+    margin-left:auto;flex:none;
+    display:inline-flex;align-items:center;gap:6px;
+    padding:6px 14px;
+    border-radius:999px;
+    background:#1B2A44;color:#ffffff;
+    font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:.01em;
+    white-space:nowrap;
+    box-shadow:0 8px 16px -10px rgba(20,44,70,.7);
+    transition:.25s ease;
+  }
+  .press-toggle-state svg{width:13px;height:13px;display:block;color:var(--gold-light);transition:transform .25s ease,color .25s ease}
+  .press-toggle .press-state-close{display:none}
+  .press-toggle[aria-expanded="true"]{background:var(--navy);border-color:var(--navy);color:var(--white);box-shadow:0 16px 34px -22px rgba(20,44,70,.65)}
+  .press-toggle[aria-expanded="true"] .press-toggle-count{color:rgba(255,255,255,.78)}
+  .press-toggle[aria-expanded="true"] .press-toggle-state{background:#FDF9EF;color:var(--navy);box-shadow:none}
+  .press-toggle[aria-expanded="true"] .press-toggle-state svg{transform:rotate(180deg);color:var(--navy)}
+  .press-toggle[aria-expanded="true"] .press-state-open{display:none}
+  .press-toggle[aria-expanded="true"] .press-state-close{display:inline}
+  .press-panel{margin-top:12px;padding:22px 24px;border:1px solid rgba(27,58,92,.1);border-radius:14px;background:var(--white)}
+  .press-panel[hidden]{display:none}
+
   .press-tabs{
     display:flex;flex-wrap:wrap;gap:8px;
     margin:0 0 20px;
@@ -1940,6 +1982,13 @@
     .support-badge::before{top:-7px;left:50%;transform:translateX(-50%) rotate(45deg);border:0;border-top:1px solid rgba(201,162,39,.55);border-left:1px solid rgba(201,162,39,.55);border-top-left-radius:2px}
   }
   @media (max-width:560px){
+    .press-acc{gap:8px}
+    .press-toggle{padding:16px 18px;font-size:18px}
+    .press-panel{padding:16px 14px 18px}
+    .press-toggle--wrap{flex-wrap:wrap;row-gap:6px}
+    .press-toggle--wrap .press-toggle-title{flex:1 1 100%}
+    .press-toggle--wrap .press-toggle-count{order:2;flex:0 1 auto;font-size:11.5px}
+    .press-toggle--wrap .press-toggle-state{order:3;margin-left:auto}
     .wrap{padding:0 20px}
     .hero{padding-top:118px}
     .site-head{padding:16px 0}
@@ -2376,18 +2425,31 @@
       </ul>
       <p class="lineup-note">Los demás títulos de la serie de mapas bíblicos y los libros de estudio están por ahora en coreano; puede ver el catálogo completo en la <a href="../ko/#books">página en coreano <span aria-hidden="true">→</span></a></p>
 
-      <div class="trial-callout" id="demo">
-        <img class="trial-callout-cover" src="../assets/nt-map-en-sampler-cover.jpg" alt="Portada de la muestra gratuita en inglés — Walking the New Testament Map, Line by Line" width="840" height="1243" loading="lazy" decoding="async">
-        <div class="trial-callout-body">
-          <span class="trial-callout-tag">Muestra gratuita · Mapa interactivo y PDF de 46 páginas</span>
-          <h3 class="trial-callout-title">Pruebe capítulos de muestra gratis: mapa interactivo o muestra en PDF</h3>
-          <p class="trial-callout-desc">Toque los puntos en los mapas del capítulo 1 (la infancia de Jesús) y del capítulo 6 (de Jerusalén a Antioquía, el primer viaje misionero de Pablo) directamente en su navegador; el mapa interactivo está en español y no requiere registro. También puede descargar gratis en Payhip la muestra en inglés de 46 páginas (capítulos 1 y 6). Para hacer el recorrido completo de los 27 libros del Nuevo Testamento, la edición en español (PDF · 196 páginas) está en Payhip a US$7.99 durante la oferta de lanzamiento —precio habitual US$9.99—, y la edición completa en inglés, a US$9.99.</p>
-        </div>
-        <div class="trial-callout-actions">
-          <a class="resource-btn" href="demo/">Probar los capítulos de muestra en español <span class="arr" aria-hidden="true">→</span></a>
-          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/BxQbV" target="_blank" rel="noopener">Comprar edición en español (PDF · 196 pág. · US$7.99) <span class="arr" aria-hidden="true">↗</span></a>
-          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/J32UX" target="_blank" rel="noopener">Comprar edición en inglés (PDF · 196 pág. · US$9.99) <span class="arr" aria-hidden="true">↗</span></a>
-          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">Descargar muestra gratuita en inglés (PDF · 46 pág.) <span class="arr" aria-hidden="true">↗</span></a>
+      <div class="press-acc">
+        <div class="press-acc-item" id="demo">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="demo-panel">
+              <span class="press-toggle-title">Recursos · Muestra gratuita</span>
+              <span class="press-toggle-count">Mapa interactivo · PDF de 46 páginas</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">Toca para desplegar</span><span class="press-state-close">Cerrar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="demo-panel" hidden>
+            <div class="trial-callout">
+              <img class="trial-callout-cover" src="../assets/nt-map-en-sampler-cover.jpg" alt="Portada de la muestra gratuita en inglés — Walking the New Testament Map, Line by Line" width="840" height="1243" loading="lazy" decoding="async">
+              <div class="trial-callout-body">
+                <span class="trial-callout-tag">Muestra gratuita · Mapa interactivo y PDF de 46 páginas</span>
+                <h3 class="trial-callout-title">Pruebe capítulos de muestra gratis: mapa interactivo o muestra en PDF</h3>
+                <p class="trial-callout-desc">Toque los puntos en los mapas del capítulo 1 (la infancia de Jesús) y del capítulo 6 (de Jerusalén a Antioquía, el primer viaje misionero de Pablo) directamente en su navegador; el mapa interactivo está en español y no requiere registro. También puede descargar gratis en Payhip la muestra en inglés de 46 páginas (capítulos 1 y 6). Para hacer el recorrido completo de los 27 libros del Nuevo Testamento, la edición en español (PDF · 196 páginas) está en Payhip a US$7.99 durante la oferta de lanzamiento —precio habitual US$9.99—, y la edición completa en inglés, a US$9.99.</p>
+              </div>
+              <div class="trial-callout-actions">
+                <a class="resource-btn" href="demo/">Probar los capítulos de muestra en español <span class="arr" aria-hidden="true">→</span></a>
+                <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/BxQbV" target="_blank" rel="noopener">Comprar edición en español (PDF · 196 pág. · US$7.99) <span class="arr" aria-hidden="true">↗</span></a>
+                <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/J32UX" target="_blank" rel="noopener">Comprar edición en inglés (PDF · 196 pág. · US$9.99) <span class="arr" aria-hidden="true">↗</span></a>
+                <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">Descargar muestra gratuita en inglés (PDF · 46 pág.) <span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -2443,67 +2505,80 @@
       <h2 class="section-title" id="curriculum-title">Programas · Temas de enseñanza</h2>
       <p class="section-lead">El Antiguo y el Nuevo Testamento se ofrecen cada uno como una serie de cuatro sesiones. Los seminarios de mapas e historia bíblica y la predicación invitada se ajustan a la reunión y a su público.</p>
 
-      <div class="curriculum-grid">
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">01</span>
-            <span class="curriculum-badge">4 sesiones · Serie independiente</span>
-          </div>
-          <h3 class="curriculum-title">La Línea del Antiguo Testamento</h3>
-          <p class="curriculum-desc">Un recorrido en cuatro sesiones que sigue el gran hilo de los 39 libros del Antiguo Testamento, de Génesis a Malaquías, sobre los mapas bíblicos: la historia y la geografía integradas en una sola línea.</p>
-          <dl class="curriculum-meta">
-            <div><dt>Público</dt><dd>Iglesias locales (todos los miembros, departamentos), presbiterios, distritos y asociaciones, maestros, oficiales de iglesia, jóvenes y grupos de adultos mayores</dd></div>
-            <div><dt>Formato</dt><dd>90 minutos por sesión · 4 sesiones desde el domingo por la tarde hasta el miércoles por la noche · se pueden añadir sesiones matutinas (diurnas) o al amanecer</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">Formulario de invitación (en inglés) <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+      <div class="press-acc">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="curriculum-panel">
+              <span class="press-toggle-title">Programas · Temas de enseñanza</span>
+              <span class="press-toggle-count">4 series</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">Toca para desplegar</span><span class="press-state-close">Cerrar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="curriculum-panel" hidden>
+            <div class="curriculum-grid">
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">01</span>
+                  <span class="curriculum-badge">4 sesiones · Serie independiente</span>
+                </div>
+                <h3 class="curriculum-title">La Línea del Antiguo Testamento</h3>
+                <p class="curriculum-desc">Un recorrido en cuatro sesiones que sigue el gran hilo de los 39 libros del Antiguo Testamento, de Génesis a Malaquías, sobre los mapas bíblicos: la historia y la geografía integradas en una sola línea.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>Público</dt><dd>Iglesias locales (todos los miembros, departamentos), presbiterios, distritos y asociaciones, maestros, oficiales de iglesia, jóvenes y grupos de adultos mayores</dd></div>
+                  <div><dt>Formato</dt><dd>90 minutos por sesión · 4 sesiones desde el domingo por la tarde hasta el miércoles por la noche · se pueden añadir sesiones matutinas (diurnas) o al amanecer</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">Formulario de invitación (en inglés) <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
 
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">02</span>
-            <span class="curriculum-badge">4 sesiones · Serie independiente</span>
-          </div>
-          <h3 class="curriculum-title">La Línea del Nuevo Testamento</h3>
-          <p class="curriculum-desc">Desde la vida de Jesús hasta Hechos, las Epístolas y Apocalipsis, este recorrido en cuatro sesiones sigue el hilo de los 27 libros del Nuevo Testamento sobre los mapas bíblicos: Evangelios → Hechos → Epístolas → Apocalipsis.</p>
-          <dl class="curriculum-meta">
-            <div><dt>Público</dt><dd>Iglesias locales (todos los miembros, departamentos), presbiterios, distritos y asociaciones, maestros, oficiales de iglesia, jóvenes y grupos de adultos mayores</dd></div>
-            <div><dt>Formato</dt><dd>90 minutos por sesión · 4 sesiones desde el domingo por la tarde hasta el miércoles por la noche · se ofrece después de la Línea del Antiguo Testamento, como serie independiente</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">Formulario de invitación (en inglés) <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">02</span>
+                  <span class="curriculum-badge">4 sesiones · Serie independiente</span>
+                </div>
+                <h3 class="curriculum-title">La Línea del Nuevo Testamento</h3>
+                <p class="curriculum-desc">Desde la vida de Jesús hasta Hechos, las Epístolas y Apocalipsis, este recorrido en cuatro sesiones sigue el hilo de los 27 libros del Nuevo Testamento sobre los mapas bíblicos: Evangelios → Hechos → Epístolas → Apocalipsis.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>Público</dt><dd>Iglesias locales (todos los miembros, departamentos), presbiterios, distritos y asociaciones, maestros, oficiales de iglesia, jóvenes y grupos de adultos mayores</dd></div>
+                  <div><dt>Formato</dt><dd>90 minutos por sesión · 4 sesiones desde el domingo por la tarde hasta el miércoles por la noche · se ofrece después de la Línea del Antiguo Testamento, como serie independiente</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">Formulario de invitación (en inglés) <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
 
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">03</span>
-            <span class="curriculum-badge">Seminario especial</span>
-          </div>
-          <h3 class="curriculum-title">Seminarios de mapas e historia bíblica</h3>
-          <p class="curriculum-desc">Seminarios especiales que estudian, junto con los mapas y la historia bíblica, el período intertestamentario, los lugares de la Reforma y la historia de la Iglesia, y las misiones protestantes en Corea. También hay temas a la medida, como <em>Lo que aquel libro logró</em> (Escritura y avivamiento), la importancia de la crianza y la educación bíblica, y cómo guiar un grupo pequeño de 52 semanas o una lectura bíblica anual.</p>
-          <dl class="curriculum-meta">
-            <div><dt>Público</dt><dd>Maestros y padres, oficiales de iglesia, pastores y obreros, grupos de adultos mayores y escuelas</dd></div>
-            <div><dt>Formato</dt><dd>Seminario de un día, capacitación de maestros, seminario de oficiales o de pastores: una sesión o una serie, a la medida de la reunión</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">Formulario de invitación (en inglés) <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">03</span>
+                  <span class="curriculum-badge">Seminario especial</span>
+                </div>
+                <h3 class="curriculum-title">Seminarios de mapas e historia bíblica</h3>
+                <p class="curriculum-desc">Seminarios especiales que estudian, junto con los mapas y la historia bíblica, el período intertestamentario, los lugares de la Reforma y la historia de la Iglesia, y las misiones protestantes en Corea. También hay temas a la medida, como <em>Lo que aquel libro logró</em> (Escritura y avivamiento), la importancia de la crianza y la educación bíblica, y cómo guiar un grupo pequeño de 52 semanas o una lectura bíblica anual.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>Público</dt><dd>Maestros y padres, oficiales de iglesia, pastores y obreros, grupos de adultos mayores y escuelas</dd></div>
+                  <div><dt>Formato</dt><dd>Seminario de un día, capacitación de maestros, seminario de oficiales o de pastores: una sesión o una serie, a la medida de la reunión</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">Formulario de invitación (en inglés) <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
 
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">04</span>
-            <span class="curriculum-badge">Domingo · Miércoles · Viernes</span>
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">04</span>
+                  <span class="curriculum-badge">Domingo · Miércoles · Viernes</span>
+                </div>
+                <h3 class="curriculum-title">Predicación invitada · Reuniones de la Palabra</h3>
+                <p class="curriculum-desc">Predicamos en reuniones de la Palabra de iglesias locales, presbiterios, distritos y asociaciones, y en servicios de domingo, miércoles y viernes. Recibimos con gusto peticiones cuando la iglesia está sin pastor o el pastor está ausente; a iglesias coreanas en el extranjero y organizaciones misioneras podemos servirles con interpretación.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>Público</dt><dd>Iglesias locales, presbiterios, distritos y asociaciones, organizaciones misioneras, iglesias coreanas en el extranjero, iglesias militares y escuelas</dd></div>
+                  <div><dt>Formato</dt><dd>Servicios solicitados (domingo 1.º, 2.º y 3.º; domingo por la tarde; miércoles; viernes): horario y tema se acuerdan juntos</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">Formulario de invitación (en inglés) <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
+            </div>
+
+            <p class="curriculum-note">
+              <strong>La Línea del Antiguo Testamento y la Línea del Nuevo Testamento son series independientes.</strong> Por lo general se completa primero la Línea del Antiguo Testamento (cuatro sesiones) y, tras un intervalo, sigue la Línea del Nuevo Testamento (cuatro sesiones). El ministerio puede ser presencial, en línea por Zoom o híbrido, con enseñanza en inglés o con un intérprete al idioma local que acuerde la iglesia anfitriona. También es posible un tema a la medida. El proceso de invitación es: enviar el formulario de solicitud → lo revisamos y nos comunicamos con usted → acordamos juntos fecha y tema.
+            </p>
           </div>
-          <h3 class="curriculum-title">Predicación invitada · Reuniones de la Palabra</h3>
-          <p class="curriculum-desc">Predicamos en reuniones de la Palabra de iglesias locales, presbiterios, distritos y asociaciones, y en servicios de domingo, miércoles y viernes. Recibimos con gusto peticiones cuando la iglesia está sin pastor o el pastor está ausente; a iglesias coreanas en el extranjero y organizaciones misioneras podemos servirles con interpretación.</p>
-          <dl class="curriculum-meta">
-            <div><dt>Público</dt><dd>Iglesias locales, presbiterios, distritos y asociaciones, organizaciones misioneras, iglesias coreanas en el extranjero, iglesias militares y escuelas</dd></div>
-            <div><dt>Formato</dt><dd>Servicios solicitados (domingo 1.º, 2.º y 3.º; domingo por la tarde; miércoles; viernes): horario y tema se acuerdan juntos</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">Formulario de invitación (en inglés) <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+        </div>
       </div>
-
-      <p class="curriculum-note">
-        <strong>La Línea del Antiguo Testamento y la Línea del Nuevo Testamento son series independientes.</strong> Por lo general se completa primero la Línea del Antiguo Testamento (cuatro sesiones) y, tras un intervalo, sigue la Línea del Nuevo Testamento (cuatro sesiones). El ministerio puede ser presencial, en línea por Zoom o híbrido, con enseñanza en inglés o con un intérprete al idioma local que acuerde la iglesia anfitriona. También es posible un tema a la medida. El proceso de invitación es: enviar el formulario de solicitud → lo revisamos y nos comunicamos con usted → acordamos juntos fecha y tema.
-      </p>
     </div>
   </section>
 
@@ -2590,197 +2665,210 @@
       <h2 class="section-title" id="gallery-title">Mirada <span class="title-sub">Paisajes tomados con el celular, como se guarda un poema</span></h2>
       <p class="section-lead">Todas las fotos de esta página las tomó el pastor Ganghyeon Kim con su celular.<br>Haga clic en cualquiera para ver a tamaño completo las tierras de la Biblia y los paisajes que salieron al paso, y un cuadro de cada estación.</p>
 
-      <div class="gallery-tabs" role="group" aria-label="Elija una categoría de fotos">
-        <button type="button" class="gallery-tab" data-filter="all" aria-pressed="true">Todas <span class="count">(20)</span></button>
-        <button type="button" class="gallery-tab" data-filter="holy" aria-pressed="false">Tierras de la Biblia · Reforma <span class="count">(6)</span></button>
-        <button type="button" class="gallery-tab" data-filter="world" aria-pressed="false">Paisajes del mundo <span class="count">(6)</span></button>
-        <button type="button" class="gallery-tab" data-filter="local" aria-pressed="false">Corea · Estaciones <span class="count">(8)</span></button>
+      <div class="press-acc">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="gallery-panel">
+              <span class="press-toggle-title">Mirada</span>
+              <span class="press-toggle-count">20 fotos · 3 categorías</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">Toca para desplegar</span><span class="press-state-close">Cerrar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="gallery-panel" hidden>
+            <div class="gallery-tabs" role="group" aria-label="Elija una categoría de fotos">
+              <button type="button" class="gallery-tab" data-filter="all" aria-pressed="true">Todas <span class="count">(20)</span></button>
+              <button type="button" class="gallery-tab" data-filter="holy" aria-pressed="false">Tierras de la Biblia · Reforma <span class="count">(6)</span></button>
+              <button type="button" class="gallery-tab" data-filter="world" aria-pressed="false">Paisajes del mundo <span class="count">(6)</span></button>
+              <button type="button" class="gallery-tab" data-filter="local" aria-pressed="false">Corea · Estaciones <span class="count">(8)</span></button>
+            </div>
+
+            <ul class="gallery-grid" id="gallery-grid">
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Corinto, Grecia · Templo de Apolo">
+                  <img src="../assets/gallery/corinth-apollo-temple.jpg" alt="Columnas dóricas del templo de Apolo en la antigua Corinto bajo un cielo azul" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
+                    <span class="gallery-caption">Corinto, Grecia · Templo de Apolo</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="Tierras Altas de Escocia · Montañas y valle">
+                  <img src="../assets/gallery/scottish-highlands.jpg" alt="Montañas verdes y un valle bajo las nubes en las Tierras Altas de Escocia" width="1200" height="610" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Paisajes del mundo</span>
+                    <span class="gallery-caption">Tierras Altas de Escocia · Montañas y valle</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Amanecer dorado sobre el mar">
+                  <img src="../assets/gallery/sunrise-sea.jpg" alt="Sol dorado que sale sobre un mar en calma con un ave en vuelo" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Corea · Estaciones</span>
+                    <span class="gallery-caption">Amanecer dorado sobre el mar</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Canal de Corinto, Grecia">
+                  <img src="../assets/gallery/corinth-canal.jpg" alt="El canal recto de Corinto abierto entre acantilados empinados" width="1200" height="679" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
+                    <span class="gallery-caption">Canal de Corinto, Grecia</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="Ópera de Sídney, Australia">
+                  <img src="../assets/gallery/sydney-opera-house.jpg" alt="Techos blancos en forma de concha de la Ópera de Sídney bajo un cielo azul" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Paisajes del mundo</span>
+                    <span class="gallery-caption">Ópera de Sídney, Australia</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Atardecer sobre los tejados del hanok">
+                  <img src="../assets/gallery/hanok-sunset.jpg" alt="El sol poniente sobre los tejados de un hanok tradicional coreano bajo un cielo rosado" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Corea · Estaciones</span>
+                    <span class="gallery-caption">Atardecer sobre los tejados del hanok</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Meteora, Grecia · Monasterio sobre la roca">
+                  <img src="../assets/gallery/meteora-monastery.jpg" alt="Un monasterio encaramado en un pilar de roca en Meteora" width="1200" height="405" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
+                    <span class="gallery-caption">Meteora, Grecia · Monasterio sobre la roca</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="Puente de la Bahía de Sídney, Australia">
+                  <img src="../assets/gallery/sydney-harbour-bridge.jpg" alt="El puente de la Bahía de Sídney y un transbordador cuando empiezan a encenderse las luces de la noche" width="1200" height="802" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Paisajes del mundo</span>
+                    <span class="gallery-caption">Puente de la Bahía de Sídney, Australia</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Árbol de caquis a finales de otoño">
+                  <img src="../assets/gallery/persimmon-tree.jpg" alt="Caquis maduros colgando de las ramas contra un cielo azul profundo" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Corea · Estaciones</span>
+                    <span class="gallery-caption">Árbol de caquis a finales de otoño</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Pamukkale, Türkiye · Terrazas de caliza blanca">
+                  <img src="../assets/gallery/pamukkale-terraces.jpg" alt="Terrazas blancas de travertino de Pamukkale con agua turquesa" width="1200" height="567" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
+                    <span class="gallery-caption">Pamukkale, Türkiye · Terrazas de caliza blanca</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="París, Francia · Torre Eiffel">
+                  <img src="../assets/gallery/paris-eiffel-tower.jpg" alt="La Torre Eiffel alzándose contra un cielo azul con nubes a la deriva" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Paisajes del mundo</span>
+                    <span class="gallery-caption">París, Francia · Torre Eiffel</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Brote nuevo en un árbol cortado">
+                  <img src="../assets/gallery/new-sprout.jpg" alt="Un brote verde y fresco creciendo desde el corte de un tronco" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Corea · Estaciones</span>
+                    <span class="gallery-caption">Brote nuevo en un árbol cortado</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Noyón, Francia · Firma manuscrita de Juan Calvino">
+                  <img src="../assets/gallery/calvin-signature.jpg" alt="Documento de archivo con la firma manuscrita de Juan Calvino en el Museo Juan Calvino de Noyón" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
+                    <span class="gallery-caption">Noyón, Francia · Firma manuscrita de Juan Calvino</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="Estrasburgo, Francia · Petite France">
+                  <img src="../assets/gallery/strasbourg-petite-france.jpg" alt="Casas de entramado de madera junto a un canal en Petite France, Estrasburgo" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Paisajes del mundo</span>
+                    <span class="gallery-caption">Estrasburgo, Francia · Petite France</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Seoraksan · Cumbres entre las rocas">
+                  <img src="../assets/gallery/seoraksan-rocks.jpg" alt="Una cumbre imponente vista a través de un hueco entre rocas de granito en Seoraksan" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Corea · Estaciones</span>
+                    <span class="gallery-caption">Seoraksan · Cumbres entre las rocas</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Heidelberg, Alemania · Interior de la Heiliggeistkirche">
+                  <img src="../assets/gallery/heidelberg-heiliggeistkirche.jpg" alt="Bóveda gótica, columnas de piedra y sillas de madera en el interior de la Heiliggeistkirche de Heidelberg" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
+                    <span class="gallery-caption">Heidelberg, Alemania · Interior de la Heiliggeistkirche</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="Rotemburgo, Alemania · Aldea de Navidad">
+                  <img src="../assets/gallery/rothenburg-christmas-tree.jpg" alt="Un altísimo árbol de Navidad blanco y adornos festivos en la aldea navideña de Rotemburgo" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Paisajes del mundo</span>
+                    <span class="gallery-caption">Rotemburgo, Alemania · Aldea de Navidad</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Lago y cielo de otoño">
+                  <img src="../assets/gallery/autumn-lake.jpg" alt="Árboles de otoño y nubes reflejados en un lago quieto" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Corea · Estaciones</span>
+                    <span class="gallery-caption">Lago y cielo de otoño</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Puerto de Nokdong, Goheung · Puente Soryok al atardecer">
+                  <img src="../assets/gallery/nokdong-sunset.jpg" alt="El puente Soryok y el puerto de Nokdong resplandeciendo bajo un cielo rojo al atardecer" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Corea · Estaciones</span>
+                    <span class="gallery-caption">Puerto de Nokdong, Goheung · Puente Soryok al atardecer</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Puerto de Nokdong, Goheung · Botes de pesca al anochecer">
+                  <img src="../assets/gallery/nokdong-harbor-dusk.jpg" alt="Botes de pesca amarrados en el puerto de Nokdong al anochecer, con el puente Soryok iluminado al fondo" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Corea · Estaciones</span>
+                    <span class="gallery-caption">Puerto de Nokdong, Goheung · Botes de pesca al anochecer</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+
+            <p class="gallery-note"><strong>Haga clic en cualquier foto</strong> para verla más grande. Use las teclas <strong>← →</strong> para pasar de una foto a otra y <strong>ESC</strong> para cerrar.</p>
+          </div>
+        </div>
       </div>
-
-      <ul class="gallery-grid" id="gallery-grid">
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Corinto, Grecia · Templo de Apolo">
-            <img src="../assets/gallery/corinth-apollo-temple.jpg" alt="Columnas dóricas del templo de Apolo en la antigua Corinto bajo un cielo azul" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
-              <span class="gallery-caption">Corinto, Grecia · Templo de Apolo</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="Tierras Altas de Escocia · Montañas y valle">
-            <img src="../assets/gallery/scottish-highlands.jpg" alt="Montañas verdes y un valle bajo las nubes en las Tierras Altas de Escocia" width="1200" height="610" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Paisajes del mundo</span>
-              <span class="gallery-caption">Tierras Altas de Escocia · Montañas y valle</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Amanecer dorado sobre el mar">
-            <img src="../assets/gallery/sunrise-sea.jpg" alt="Sol dorado que sale sobre un mar en calma con un ave en vuelo" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Corea · Estaciones</span>
-              <span class="gallery-caption">Amanecer dorado sobre el mar</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Canal de Corinto, Grecia">
-            <img src="../assets/gallery/corinth-canal.jpg" alt="El canal recto de Corinto abierto entre acantilados empinados" width="1200" height="679" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
-              <span class="gallery-caption">Canal de Corinto, Grecia</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="Ópera de Sídney, Australia">
-            <img src="../assets/gallery/sydney-opera-house.jpg" alt="Techos blancos en forma de concha de la Ópera de Sídney bajo un cielo azul" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Paisajes del mundo</span>
-              <span class="gallery-caption">Ópera de Sídney, Australia</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Atardecer sobre los tejados del hanok">
-            <img src="../assets/gallery/hanok-sunset.jpg" alt="El sol poniente sobre los tejados de un hanok tradicional coreano bajo un cielo rosado" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Corea · Estaciones</span>
-              <span class="gallery-caption">Atardecer sobre los tejados del hanok</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Meteora, Grecia · Monasterio sobre la roca">
-            <img src="../assets/gallery/meteora-monastery.jpg" alt="Un monasterio encaramado en un pilar de roca en Meteora" width="1200" height="405" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
-              <span class="gallery-caption">Meteora, Grecia · Monasterio sobre la roca</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="Puente de la Bahía de Sídney, Australia">
-            <img src="../assets/gallery/sydney-harbour-bridge.jpg" alt="El puente de la Bahía de Sídney y un transbordador cuando empiezan a encenderse las luces de la noche" width="1200" height="802" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Paisajes del mundo</span>
-              <span class="gallery-caption">Puente de la Bahía de Sídney, Australia</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Árbol de caquis a finales de otoño">
-            <img src="../assets/gallery/persimmon-tree.jpg" alt="Caquis maduros colgando de las ramas contra un cielo azul profundo" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Corea · Estaciones</span>
-              <span class="gallery-caption">Árbol de caquis a finales de otoño</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Pamukkale, Türkiye · Terrazas de caliza blanca">
-            <img src="../assets/gallery/pamukkale-terraces.jpg" alt="Terrazas blancas de travertino de Pamukkale con agua turquesa" width="1200" height="567" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
-              <span class="gallery-caption">Pamukkale, Türkiye · Terrazas de caliza blanca</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="París, Francia · Torre Eiffel">
-            <img src="../assets/gallery/paris-eiffel-tower.jpg" alt="La Torre Eiffel alzándose contra un cielo azul con nubes a la deriva" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Paisajes del mundo</span>
-              <span class="gallery-caption">París, Francia · Torre Eiffel</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Brote nuevo en un árbol cortado">
-            <img src="../assets/gallery/new-sprout.jpg" alt="Un brote verde y fresco creciendo desde el corte de un tronco" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Corea · Estaciones</span>
-              <span class="gallery-caption">Brote nuevo en un árbol cortado</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Noyón, Francia · Firma manuscrita de Juan Calvino">
-            <img src="../assets/gallery/calvin-signature.jpg" alt="Documento de archivo con la firma manuscrita de Juan Calvino en el Museo Juan Calvino de Noyón" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
-              <span class="gallery-caption">Noyón, Francia · Firma manuscrita de Juan Calvino</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="Estrasburgo, Francia · Petite France">
-            <img src="../assets/gallery/strasbourg-petite-france.jpg" alt="Casas de entramado de madera junto a un canal en Petite France, Estrasburgo" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Paisajes del mundo</span>
-              <span class="gallery-caption">Estrasburgo, Francia · Petite France</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Seoraksan · Cumbres entre las rocas">
-            <img src="../assets/gallery/seoraksan-rocks.jpg" alt="Una cumbre imponente vista a través de un hueco entre rocas de granito en Seoraksan" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Corea · Estaciones</span>
-              <span class="gallery-caption">Seoraksan · Cumbres entre las rocas</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Tierras de la Biblia · Reforma" data-caption="Heidelberg, Alemania · Interior de la Heiliggeistkirche">
-            <img src="../assets/gallery/heidelberg-heiliggeistkirche.jpg" alt="Bóveda gótica, columnas de piedra y sillas de madera en el interior de la Heiliggeistkirche de Heidelberg" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Tierras de la Biblia · Reforma</span>
-              <span class="gallery-caption">Heidelberg, Alemania · Interior de la Heiliggeistkirche</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Paisajes del mundo" data-caption="Rotemburgo, Alemania · Aldea de Navidad">
-            <img src="../assets/gallery/rothenburg-christmas-tree.jpg" alt="Un altísimo árbol de Navidad blanco y adornos festivos en la aldea navideña de Rotemburgo" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Paisajes del mundo</span>
-              <span class="gallery-caption">Rotemburgo, Alemania · Aldea de Navidad</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Lago y cielo de otoño">
-            <img src="../assets/gallery/autumn-lake.jpg" alt="Árboles de otoño y nubes reflejados en un lago quieto" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Corea · Estaciones</span>
-              <span class="gallery-caption">Lago y cielo de otoño</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Puerto de Nokdong, Goheung · Puente Soryok al atardecer">
-            <img src="../assets/gallery/nokdong-sunset.jpg" alt="El puente Soryok y el puerto de Nokdong resplandeciendo bajo un cielo rojo al atardecer" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Corea · Estaciones</span>
-              <span class="gallery-caption">Puerto de Nokdong, Goheung · Puente Soryok al atardecer</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Corea · Estaciones" data-caption="Puerto de Nokdong, Goheung · Botes de pesca al anochecer">
-            <img src="../assets/gallery/nokdong-harbor-dusk.jpg" alt="Botes de pesca amarrados en el puerto de Nokdong al anochecer, con el puente Soryok iluminado al fondo" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Corea · Estaciones</span>
-              <span class="gallery-caption">Puerto de Nokdong, Goheung · Botes de pesca al anochecer</span>
-            </span>
-          </button>
-        </li>
-      </ul>
-
-      <p class="gallery-note"><strong>Haga clic en cualquier foto</strong> para verla más grande. Use las teclas <strong>← →</strong> para pasar de una foto a otra y <strong>ESC</strong> para cerrar.</p>
     </div>
   </section>
 
@@ -2874,67 +2962,80 @@
       <h2 class="section-title" id="faq-title">Preguntas frecuentes</h2>
       <p class="section-lead">Respuestas a las preguntas que suelen hacerse antes de invitar a LineBible a un congreso bíblico, un seminario, una conferencia especial o una predicación invitada.</p>
 
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">P</span>
-            <span class="faq-question">¿Cómo se estructura un congreso bíblico y cuánto dura?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p><strong>La Línea del Antiguo Testamento</strong> y <strong>la Línea del Nuevo Testamento</strong> son, cada una, una <strong>serie de cuatro sesiones</strong>, que se ofrece por separado y no en una sola corrida. Cada sesión dura unos <strong>90 minutos</strong>. Por lo general, el congreso va del servicio de la tarde del domingo hasta el miércoles por la noche: primero se completa la Línea del Antiguo Testamento y luego, después de un intervalo, sigue la Línea del Nuevo Testamento (cuatro sesiones).</p>
-            <p>Si hace falta, se pueden añadir sesiones matutinas (diurnas) o reuniones al amanecer.</p>
-          </div>
-        </details>
+      <div class="press-acc">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="faq-panel">
+              <span class="press-toggle-title">Preguntas frecuentes</span>
+              <span class="press-toggle-count">5 preguntas</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">Toca para desplegar</span><span class="press-state-close">Cerrar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="faq-panel" hidden>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">P</span>
+                  <span class="faq-question">¿Cómo se estructura un congreso bíblico y cuánto dura?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p><strong>La Línea del Antiguo Testamento</strong> y <strong>la Línea del Nuevo Testamento</strong> son, cada una, una <strong>serie de cuatro sesiones</strong>, que se ofrece por separado y no en una sola corrida. Cada sesión dura unos <strong>90 minutos</strong>. Por lo general, el congreso va del servicio de la tarde del domingo hasta el miércoles por la noche: primero se completa la Línea del Antiguo Testamento y luego, después de un intervalo, sigue la Línea del Nuevo Testamento (cuatro sesiones).</p>
+                  <p>Si hace falta, se pueden añadir sesiones matutinas (diurnas) o reuniones al amanecer.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">P</span>
-            <span class="faq-question">¿Qué debe preparar la iglesia anfitriona en el escenario?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>El expositor enseña desde su propio portátil (LG Gram · Windows) conectado a la pantalla del escenario, así que solo se necesita un <strong>cable HDMI estándar en el escenario</strong>; él lleva su propio adaptador USB-C a HDMI. <strong>No hace falta conectar el audio del portátil</strong> (solo imagen).</p>
-            <p>Sirve cualquier micrófono: de cable, inalámbrico o de diadema. Con una botella de agua y un vaso junto al púlpito es suficiente.</p>
-          </div>
-        </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">P</span>
+                  <span class="faq-question">¿Qué debe preparar la iglesia anfitriona en el escenario?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>El expositor enseña desde su propio portátil (LG Gram · Windows) conectado a la pantalla del escenario, así que solo se necesita un <strong>cable HDMI estándar en el escenario</strong>; él lleva su propio adaptador USB-C a HDMI. <strong>No hace falta conectar el audio del portátil</strong> (solo imagen).</p>
+                  <p>Sirve cualquier micrófono: de cable, inalámbrico o de diadema. Con una botella de agua y un vaso junto al púlpito es suficiente.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">P</span>
-            <span class="faq-question">¿Qué deben llevar los participantes?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p><strong>Una Biblia en papel, un bolígrafo y un resaltador</strong>. Se recomiendan especialmente los <strong>bolígrafos y resaltadores de tres colores</strong>. Con gusto pueden compartir este aviso en el boletín.</p>
-          </div>
-        </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">P</span>
+                  <span class="faq-question">¿Qué deben llevar los participantes?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p><strong>Una Biblia en papel, un bolígrafo y un resaltador</strong>. Se recomiendan especialmente los <strong>bolígrafos y resaltadores de tres colores</strong>. Con gusto pueden compartir este aviso en el boletín.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">P</span>
-            <span class="faq-question">¿LineBible puede ministrar en el extranjero, en presbiterios, distritos y reuniones en línea?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>Sí. Recibimos con gusto invitaciones de iglesias locales; presbiterios, distritos y asociaciones; organizaciones misioneras; maestros, oficiales de iglesia, jóvenes y grupos de adultos mayores; y escuelas e iglesias militares. A iglesias coreanas en el extranjero y organizaciones misioneras podemos servirles con interpretación. LineBible ha ministrado en Camboya, Vietnam, Australia, Alemania y más países.</p>
-            <p>El ministerio se ofrece <strong>presencial, en línea por Zoom o en forma híbrida</strong>. Dondequiera que esté, indique las fechas y el lugar que prefiere en el <a href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">formulario de invitación (en inglés)</a> y nos pondremos en contacto. Si prefiere escribir en español, hágalo a biblelover@kakao.com.</p>
-          </div>
-        </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">P</span>
+                  <span class="faq-question">¿LineBible puede ministrar en el extranjero, en presbiterios, distritos y reuniones en línea?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Sí. Recibimos con gusto invitaciones de iglesias locales; presbiterios, distritos y asociaciones; organizaciones misioneras; maestros, oficiales de iglesia, jóvenes y grupos de adultos mayores; y escuelas e iglesias militares. A iglesias coreanas en el extranjero y organizaciones misioneras podemos servirles con interpretación. LineBible ha ministrado en Camboya, Vietnam, Australia, Alemania y más países.</p>
+                  <p>El ministerio se ofrece <strong>presencial, en línea por Zoom o en forma híbrida</strong>. Dondequiera que esté, indique las fechas y el lugar que prefiere en el <a href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">formulario de invitación (en inglés)</a> y nos pondremos en contacto. Si prefiere escribir en español, hágalo a biblelover@kakao.com.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">P</span>
-            <span class="faq-question">¿Cómo puedo preguntar por libros, materiales de estudio o pedidos por grupo?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>Los libros individuales están disponibles a través de los enlaces de la sección <a href="#books">Libros</a>: las ediciones en español y en inglés del mapa del Nuevo Testamento están en Payhip, y otros títulos en inglés, en Amazon. Para pedidos por grupo de libros o materiales, o para cualquier consulta antes de invitar, escriba a <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">P</span>
+                  <span class="faq-question">¿Cómo puedo preguntar por libros, materiales de estudio o pedidos por grupo?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Los libros individuales están disponibles a través de los enlaces de la sección <a href="#books">Libros</a>: las ediciones en español y en inglés del mapa del Nuevo Testamento están en Payhip, y otros títulos en inglés, en Amazon. Para pedidos por grupo de libros o materiales, o para cualquier consulta antes de invitar, escriba a <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
+                </div>
+              </details>
+            </div>
+
+            <p class="faq-foot">Para cualquier otra consulta, escriba a <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a> o envíe el <a href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">formulario de invitación (en inglés)</a>.</p>
           </div>
-        </details>
+        </div>
       </div>
-
-      <p class="faq-foot">Para cualquier otra consulta, escriba a <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a> o envíe el <a href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">formulario de invitación (en inglés)</a>.</p>
     </div>
   </section>
 
@@ -3162,5 +3263,22 @@
   render();
 })();
 </script>
+<script>
+/* 접이식 섹션: 기본 모두 닫힘, 버튼을 누른 항목만 펼침 */
+(function(){
+  var toggles=document.querySelectorAll('.press-toggle');
+  Array.prototype.forEach.call(toggles,function(btn){
+    var panel=document.getElementById(btn.getAttribute('aria-controls'));
+    if(!panel){return;}
+    btn.addEventListener('click',function(){
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',open?'false':'true');
+      if(open){panel.setAttribute('hidden','');}
+      else{panel.removeAttribute('hidden');}
+    });
+  });
+})();
+</script>
+
 </body>
 </html>

@@ -1031,6 +1031,48 @@
   }
   .press-note strong{color:var(--navy);font-weight:500}
 
+  /* 접이식 섹션 — 기본 닫힘, 버튼을 누른 항목만 펼침 */
+  .press-acc{display:grid;gap:10px}
+  .press-acc-item{min-width:0}
+  .press-acc-head{margin:0}
+  .press-toggle{
+    display:flex;align-items:center;gap:12px;width:100%;
+    padding:19px 24px;
+    background:#ffffff;
+    border:1.5px solid rgba(27,42,68,.26);
+    border-radius:12px;
+    color:var(--navy-deep);
+    font-family:var(--serif);font-size:20px;font-weight:800;
+    letter-spacing:-.015em;line-height:1.4;
+    text-align:left;cursor:pointer;
+    box-shadow:0 10px 24px -18px rgba(20,44,70,.5),0 2px 5px rgba(20,44,70,.08);
+    transition:background .25s ease,border-color .25s ease,color .25s ease,box-shadow .25s ease,transform .25s ease;
+  }
+  .press-toggle:hover{background:var(--white);border-color:rgba(20,44,70,.62);box-shadow:0 16px 30px -18px rgba(20,44,70,.58),0 3px 8px rgba(20,44,70,.12);transform:translateY(-2px)}
+  .press-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .press-toggle-count{font-family:var(--sans);font-size:12px;font-weight:500;letter-spacing:.04em;color:var(--ink-soft);transition:.25s ease}
+  .press-toggle-state{
+    margin-left:auto;flex:none;
+    display:inline-flex;align-items:center;gap:6px;
+    padding:6px 14px;
+    border-radius:999px;
+    background:#1B2A44;color:#ffffff;
+    font-family:var(--sans);font-size:13px;font-weight:800;letter-spacing:.01em;
+    white-space:nowrap;
+    box-shadow:0 8px 16px -10px rgba(20,44,70,.7);
+    transition:.25s ease;
+  }
+  .press-toggle-state svg{width:13px;height:13px;display:block;color:var(--gold-light);transition:transform .25s ease,color .25s ease}
+  .press-toggle .press-state-close{display:none}
+  .press-toggle[aria-expanded="true"]{background:var(--navy);border-color:var(--navy);color:var(--white);box-shadow:0 16px 34px -22px rgba(20,44,70,.65)}
+  .press-toggle[aria-expanded="true"] .press-toggle-count{color:rgba(255,255,255,.78)}
+  .press-toggle[aria-expanded="true"] .press-toggle-state{background:#FDF9EF;color:var(--navy);box-shadow:none}
+  .press-toggle[aria-expanded="true"] .press-toggle-state svg{transform:rotate(180deg);color:var(--navy)}
+  .press-toggle[aria-expanded="true"] .press-state-open{display:none}
+  .press-toggle[aria-expanded="true"] .press-state-close{display:inline}
+  .press-panel{margin-top:12px;padding:22px 24px;border:1px solid rgba(27,58,92,.1);border-radius:14px;background:var(--white)}
+  .press-panel[hidden]{display:none}
+
   .press-tabs{
     display:flex;flex-wrap:wrap;gap:8px;
     margin:0 0 20px;
@@ -2116,6 +2158,13 @@
     .support-trust{grid-template-columns:1fr}
   }
   @media (max-width:560px){
+    .press-acc{gap:8px}
+    .press-toggle{padding:16px 18px;font-size:18px}
+    .press-panel{padding:16px 14px 18px}
+    .press-toggle--wrap{flex-wrap:wrap;row-gap:6px}
+    .press-toggle--wrap .press-toggle-title{flex:1 1 100%}
+    .press-toggle--wrap .press-toggle-count{order:2;flex:0 1 auto;font-size:11.5px}
+    .press-toggle--wrap .press-toggle-state{order:3;margin-left:auto}
     .wrap{padding:0 20px}
     .hero{padding-top:118px}
     .site-head{padding:16px 0}
@@ -2687,17 +2736,30 @@
       </ul>
       <p class="lineup-note">Please pray with us that new books may reach readers in due time, and consider partnering in this publishing work. <a href="#support">Partner with us <span aria-hidden="true">→</span></a></p>
 
-      <div class="trial-callout" id="demo">
-        <img class="trial-callout-cover" src="../assets/nt-map-en-sampler-cover.jpg" alt="Cover of the free English sampler — Walking the New Testament Map, Line by Line" width="840" height="1243" loading="lazy" decoding="async">
-        <div class="trial-callout-body">
-          <span class="trial-callout-tag">Free Sampler · Interactive Map &amp; 46-Page PDF</span>
-          <h3 class="trial-callout-title">Try Free Sample Chapters — Interactive Map or English Sampler PDF</h3>
-          <p class="trial-callout-desc">Click the pins on the maps of Chapter 1 (the early life of Jesus) and Chapter 6 (from Jerusalem to Antioch — Paul's first missionary journey) right in your browser, or download the 46-page English sampler PDF (Chapters 1 &amp; 6) free from Payhip. No sign-up needed for the interactive map. When you are ready for all 27 New Testament books, the Full English Edition (PDF · 196 pages · $9.99) is on Payhip.</p>
-        </div>
-        <div class="trial-callout-actions">
-          <a class="resource-btn" href="demo/">Try Free Sample Chapters <span class="arr" aria-hidden="true">→</span></a>
-          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">Download Free English Sampler (PDF · 46p) <span class="arr" aria-hidden="true">↗</span></a>
-          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/J32UX" target="_blank" rel="noopener">Buy the Full English Edition (PDF · 196p · $9.99) <span class="arr" aria-hidden="true">↗</span></a>
+      <div class="press-acc">
+        <div class="press-acc-item" id="demo">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="demo-panel">
+              <span class="press-toggle-title">Resources · Free Sampler</span>
+              <span class="press-toggle-count">Interactive Map · 46-Page PDF</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">Tap to expand</span><span class="press-state-close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="demo-panel" hidden>
+            <div class="trial-callout">
+              <img class="trial-callout-cover" src="../assets/nt-map-en-sampler-cover.jpg" alt="Cover of the free English sampler — Walking the New Testament Map, Line by Line" width="840" height="1243" loading="lazy" decoding="async">
+              <div class="trial-callout-body">
+                <span class="trial-callout-tag">Free Sampler · Interactive Map &amp; 46-Page PDF</span>
+                <h3 class="trial-callout-title">Try Free Sample Chapters — Interactive Map or English Sampler PDF</h3>
+                <p class="trial-callout-desc">Click the pins on the maps of Chapter 1 (the early life of Jesus) and Chapter 6 (from Jerusalem to Antioch — Paul's first missionary journey) right in your browser, or download the 46-page English sampler PDF (Chapters 1 &amp; 6) free from Payhip. No sign-up needed for the interactive map. When you are ready for all 27 New Testament books, the Full English Edition (PDF · 196 pages · $9.99) is on Payhip.</p>
+              </div>
+              <div class="trial-callout-actions">
+                <a class="resource-btn" href="demo/">Try Free Sample Chapters <span class="arr" aria-hidden="true">→</span></a>
+                <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">Download Free English Sampler (PDF · 46p) <span class="arr" aria-hidden="true">↗</span></a>
+                <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/J32UX" target="_blank" rel="noopener">Buy the Full English Edition (PDF · 196p · $9.99) <span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -2753,67 +2815,80 @@
       <h2 class="section-title" id="curriculum-title">Curriculum · Teaching Topics</h2>
       <p class="section-lead">The Old and New Testaments are each offered as a four-session series, and Bible-map and history seminars and guest preaching are arranged to fit the gathering and its audience.</p>
 
-      <div class="curriculum-grid">
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">01</span>
-            <span class="curriculum-badge">4 Sessions · Separate Series</span>
-          </div>
-          <h3 class="curriculum-title">Old Testament Line</h3>
-          <p class="curriculum-desc">A four-session overview that traces the great flow of all 39 Old Testament books, from Genesis to Malachi, across Bible maps — integrating history and geography into one line.</p>
-          <dl class="curriculum-meta">
-            <div><dt>Audience</dt><dd>Local churches (all members, departments), presbyteries, districts and associations, teachers, church officers, young adults, and senior fellowships</dd></div>
-            <div><dt>Format</dt><dd>90 minutes per session · 4 sessions from Sunday afternoon through Wednesday evening · morning (daytime) or dawn sessions can be added</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+      <div class="press-acc">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="curriculum-panel">
+              <span class="press-toggle-title">Curriculum · Teaching Topics</span>
+              <span class="press-toggle-count">4 tracks</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">Tap to expand</span><span class="press-state-close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="curriculum-panel" hidden>
+            <div class="curriculum-grid">
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">01</span>
+                  <span class="curriculum-badge">4 Sessions · Separate Series</span>
+                </div>
+                <h3 class="curriculum-title">Old Testament Line</h3>
+                <p class="curriculum-desc">A four-session overview that traces the great flow of all 39 Old Testament books, from Genesis to Malachi, across Bible maps — integrating history and geography into one line.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>Audience</dt><dd>Local churches (all members, departments), presbyteries, districts and associations, teachers, church officers, young adults, and senior fellowships</dd></div>
+                  <div><dt>Format</dt><dd>90 minutes per session · 4 sessions from Sunday afternoon through Wednesday evening · morning (daytime) or dawn sessions can be added</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
 
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">02</span>
-            <span class="curriculum-badge">4 Sessions · Separate Series</span>
-          </div>
-          <h3 class="curriculum-title">New Testament Line</h3>
-          <p class="curriculum-desc">From the life of Jesus through Acts, the Epistles, and Revelation, this four-session overview follows the flow of all 27 New Testament books across Bible maps: Gospels → Acts → Epistles → Revelation.</p>
-          <dl class="curriculum-meta">
-            <div><dt>Audience</dt><dd>Local churches (all members, departments), presbyteries, districts and associations, teachers, church officers, young adults, and senior fellowships</dd></div>
-            <div><dt>Format</dt><dd>90 minutes per session · 4 sessions from Sunday afternoon through Wednesday evening · held after the Old Testament Line as a separate series</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">02</span>
+                  <span class="curriculum-badge">4 Sessions · Separate Series</span>
+                </div>
+                <h3 class="curriculum-title">New Testament Line</h3>
+                <p class="curriculum-desc">From the life of Jesus through Acts, the Epistles, and Revelation, this four-session overview follows the flow of all 27 New Testament books across Bible maps: Gospels → Acts → Epistles → Revelation.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>Audience</dt><dd>Local churches (all members, departments), presbyteries, districts and associations, teachers, church officers, young adults, and senior fellowships</dd></div>
+                  <div><dt>Format</dt><dd>90 minutes per session · 4 sessions from Sunday afternoon through Wednesday evening · held after the Old Testament Line as a separate series</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
 
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">03</span>
-            <span class="curriculum-badge">Special Seminar</span>
-          </div>
-          <h3 class="curriculum-title">Bible Map · History Seminars</h3>
-          <p class="curriculum-desc">Special seminars that study intertestamental history, Reformation sites and church history, and early Korean missions together with Bible maps and history. Custom topics are also available, including <em>What That Book Accomplished</em> (Scripture &amp; Revival), the importance of biblical parenting and education, and how to lead a 52-week small group or a one-year Bible reading.</p>
-          <dl class="curriculum-meta">
-            <div><dt>Audience</dt><dd>Teachers and parents, church officers, pastors and ministry workers, senior fellowships and schools</dd></div>
-            <div><dt>Format</dt><dd>One-day seminar, teacher training, officers' seminar, or pastors' seminar — a single session or a series, tailored to the gathering</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">03</span>
+                  <span class="curriculum-badge">Special Seminar</span>
+                </div>
+                <h3 class="curriculum-title">Bible Map · History Seminars</h3>
+                <p class="curriculum-desc">Special seminars that study intertestamental history, Reformation sites and church history, and early Korean missions together with Bible maps and history. Custom topics are also available, including <em>What That Book Accomplished</em> (Scripture &amp; Revival), the importance of biblical parenting and education, and how to lead a 52-week small group or a one-year Bible reading.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>Audience</dt><dd>Teachers and parents, church officers, pastors and ministry workers, senior fellowships and schools</dd></div>
+                  <div><dt>Format</dt><dd>One-day seminar, teacher training, officers' seminar, or pastors' seminar — a single session or a series, tailored to the gathering</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
 
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">04</span>
-            <span class="curriculum-badge">Sunday · Wednesday · Friday</span>
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">04</span>
+                  <span class="curriculum-badge">Sunday · Wednesday · Friday</span>
+                </div>
+                <h3 class="curriculum-title">Guest Preaching · Word Meetings</h3>
+                <p class="curriculum-desc">We preach at Word gatherings of local churches, presbyteries, districts, and associations, and at Sunday, Wednesday, and Friday services. Requests are welcome when a senior pastor's position is vacant or the pastor is away; overseas Korean churches and mission organizations may be served with interpretation.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>Audience</dt><dd>Local churches, presbyteries, districts and associations, mission organizations, overseas Korean churches, military churches, and schools</dd></div>
+                  <div><dt>Format</dt><dd>Requested services (Sunday 1st/2nd/3rd, Sunday afternoon, Wednesday, Friday) — schedule and theme arranged together</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
+            </div>
+
+            <p class="curriculum-note">
+              <strong>The Old Testament Line and the New Testament Line are separate series.</strong> Usually the four-session Old Testament Line is completed first, and after an interval the four-session New Testament Line follows. Ministry is available in person (on-site), online via Zoom, or hybrid, with teaching in English or with a local-language interpreter arranged by the host. Custom topics are also possible. The invitation process is: submit the English request form → we review and contact you → schedule and theme confirmed together.
+            </p>
           </div>
-          <h3 class="curriculum-title">Guest Preaching · Word Meetings</h3>
-          <p class="curriculum-desc">We preach at Word gatherings of local churches, presbyteries, districts, and associations, and at Sunday, Wednesday, and Friday services. Requests are welcome when a senior pastor's position is vacant or the pastor is away; overseas Korean churches and mission organizations may be served with interpretation.</p>
-          <dl class="curriculum-meta">
-            <div><dt>Audience</dt><dd>Local churches, presbyteries, districts and associations, mission organizations, overseas Korean churches, military churches, and schools</dd></div>
-            <div><dt>Format</dt><dd>Requested services (Sunday 1st/2nd/3rd, Sunday afternoon, Wednesday, Friday) — schedule and theme arranged together</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English Invitation Form <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+        </div>
       </div>
-
-      <p class="curriculum-note">
-        <strong>The Old Testament Line and the New Testament Line are separate series.</strong> Usually the four-session Old Testament Line is completed first, and after an interval the four-session New Testament Line follows. Ministry is available in person (on-site), online via Zoom, or hybrid, with teaching in English or with a local-language interpreter arranged by the host. Custom topics are also possible. The invitation process is: submit the English request form → we review and contact you → schedule and theme confirmed together.
-      </p>
     </div>
   </section>
 
@@ -2890,197 +2965,210 @@
       <h2 class="section-title" id="gallery-title">Gaze <span class="title-sub">Scenery captured on a phone, as one would hold a poem</span></h2>
       <p class="section-lead">Every photograph here was taken by Rev. Kang-Hyun Kim with his phone.<br>Click any photo to enjoy the biblical lands and landscapes met along the way, and a frame of each season, at full size.</p>
 
-      <div class="gallery-tabs" role="group" aria-label="Choose a photo category">
-        <button type="button" class="gallery-tab" data-filter="all" aria-pressed="true">All <span class="count">(20)</span></button>
-        <button type="button" class="gallery-tab" data-filter="holy" aria-pressed="false">Biblical Lands · Reformation <span class="count">(6)</span></button>
-        <button type="button" class="gallery-tab" data-filter="world" aria-pressed="false">Worldscapes <span class="count">(6)</span></button>
-        <button type="button" class="gallery-tab" data-filter="local" aria-pressed="false">Korea · Seasons <span class="count">(8)</span></button>
+      <div class="press-acc">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="gallery-panel">
+              <span class="press-toggle-title">Gaze</span>
+              <span class="press-toggle-count">20 photos · 3 categories</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">Tap to expand</span><span class="press-state-close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="gallery-panel" hidden>
+            <div class="gallery-tabs" role="group" aria-label="Choose a photo category">
+              <button type="button" class="gallery-tab" data-filter="all" aria-pressed="true">All <span class="count">(20)</span></button>
+              <button type="button" class="gallery-tab" data-filter="holy" aria-pressed="false">Biblical Lands · Reformation <span class="count">(6)</span></button>
+              <button type="button" class="gallery-tab" data-filter="world" aria-pressed="false">Worldscapes <span class="count">(6)</span></button>
+              <button type="button" class="gallery-tab" data-filter="local" aria-pressed="false">Korea · Seasons <span class="count">(8)</span></button>
+            </div>
+
+            <ul class="gallery-grid" id="gallery-grid">
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Corinth, Greece · Temple of Apollo">
+                  <img src="../assets/gallery/corinth-apollo-temple.jpg" alt="Doric columns of the Temple of Apollo in ancient Corinth under a blue sky" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Biblical Lands · Reformation</span>
+                    <span class="gallery-caption">Corinth, Greece · Temple of Apollo</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Scottish Highlands · Mountains and Glen">
+                  <img src="../assets/gallery/scottish-highlands.jpg" alt="Green mountains and a glen beneath clouds in the Scottish Highlands" width="1200" height="610" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Worldscapes</span>
+                    <span class="gallery-caption">Scottish Highlands · Mountains and Glen</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Golden Sunrise over the Sea">
+                  <img src="../assets/gallery/sunrise-sea.jpg" alt="Golden sun rising over a calm sea with a bird in flight" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Korea · Seasons</span>
+                    <span class="gallery-caption">Golden Sunrise over the Sea</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Corinth Canal, Greece">
+                  <img src="../assets/gallery/corinth-canal.jpg" alt="The straight channel of the Corinth Canal cutting between steep cliffs" width="1200" height="679" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Biblical Lands · Reformation</span>
+                    <span class="gallery-caption">Corinth Canal, Greece</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Sydney Opera House, Australia">
+                  <img src="../assets/gallery/sydney-opera-house.jpg" alt="White shell roofs of the Sydney Opera House under a blue sky" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Worldscapes</span>
+                    <span class="gallery-caption">Sydney Opera House, Australia</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Sunset over Hanok Tiles">
+                  <img src="../assets/gallery/hanok-sunset.jpg" alt="The sun setting above traditional Korean hanok roof tiles under a pink sky" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Korea · Seasons</span>
+                    <span class="gallery-caption">Sunset over Hanok Tiles</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Meteora, Greece · Monastery on the Rock">
+                  <img src="../assets/gallery/meteora-monastery.jpg" alt="A monastery perched on a towering rock pillar in Meteora" width="1200" height="405" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Biblical Lands · Reformation</span>
+                    <span class="gallery-caption">Meteora, Greece · Monastery on the Rock</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Sydney Harbour Bridge, Australia">
+                  <img src="../assets/gallery/sydney-harbour-bridge.jpg" alt="Sydney Harbour Bridge and a ferry as evening lights come on" width="1200" height="802" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Worldscapes</span>
+                    <span class="gallery-caption">Sydney Harbour Bridge, Australia</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Persimmon Tree in Late Autumn">
+                  <img src="../assets/gallery/persimmon-tree.jpg" alt="Ripe persimmons hanging on branches against a deep blue sky" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Korea · Seasons</span>
+                    <span class="gallery-caption">Persimmon Tree in Late Autumn</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Pamukkale, Türkiye · White Limestone Terraces">
+                  <img src="../assets/gallery/pamukkale-terraces.jpg" alt="White terraced travertine pools of Pamukkale with turquoise water" width="1200" height="567" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Biblical Lands · Reformation</span>
+                    <span class="gallery-caption">Pamukkale, Türkiye · White Limestone Terraces</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Paris, France · Eiffel Tower">
+                  <img src="../assets/gallery/paris-eiffel-tower.jpg" alt="The Eiffel Tower rising against a blue sky with drifting clouds" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Worldscapes</span>
+                    <span class="gallery-caption">Paris, France · Eiffel Tower</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="New Sprout on a Cut Tree">
+                  <img src="../assets/gallery/new-sprout.jpg" alt="A fresh green sprout growing from the cut end of a tree trunk" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Korea · Seasons</span>
+                    <span class="gallery-caption">New Sprout on a Cut Tree</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Noyon, France · Handwritten Signature of John Calvin">
+                  <img src="../assets/gallery/calvin-signature.jpg" alt="Archival document bearing the handwritten signature of John Calvin at the Musée Jean Calvin in Noyon" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Biblical Lands · Reformation</span>
+                    <span class="gallery-caption">Noyon, France · Handwritten Signature of John Calvin</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Strasbourg, France · Petite France">
+                  <img src="../assets/gallery/strasbourg-petite-france.jpg" alt="Half-timbered houses along a canal in Petite France, Strasbourg" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Worldscapes</span>
+                    <span class="gallery-caption">Strasbourg, France · Petite France</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Seoraksan · Peaks Beyond the Rocks">
+                  <img src="../assets/gallery/seoraksan-rocks.jpg" alt="A dramatic peak visible through a gap between granite rocks in Seoraksan" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Korea · Seasons</span>
+                    <span class="gallery-caption">Seoraksan · Peaks Beyond the Rocks</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Heidelberg, Germany · Heiliggeistkirche Interior">
+                  <img src="../assets/gallery/heidelberg-heiliggeistkirche.jpg" alt="Gothic vaulted ceiling, stone pillars, and wooden chairs inside Heiliggeistkirche in Heidelberg" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Biblical Lands · Reformation</span>
+                    <span class="gallery-caption">Heidelberg, Germany · Heiliggeistkirche Interior</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Rothenburg, Germany · Christmas Village">
+                  <img src="../assets/gallery/rothenburg-christmas-tree.jpg" alt="A towering white Christmas tree and festive decorations in Rothenburg's Christmas village" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Worldscapes</span>
+                    <span class="gallery-caption">Rothenburg, Germany · Christmas Village</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Autumn Lake and Sky">
+                  <img src="../assets/gallery/autumn-lake.jpg" alt="Autumn trees and clouds reflected in a still lake" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Korea · Seasons</span>
+                    <span class="gallery-caption">Autumn Lake and Sky</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Nokdong Port, Goheung · Soryok Bridge at Sunset">
+                  <img src="../assets/gallery/nokdong-sunset.jpg" alt="Soryok Bridge and Nokdong Port glowing under a red sunset sky" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Korea · Seasons</span>
+                    <span class="gallery-caption">Nokdong Port, Goheung · Soryok Bridge at Sunset</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Nokdong Port, Goheung · Fishing Boats at Dusk">
+                  <img src="../assets/gallery/nokdong-harbor-dusk.jpg" alt="Fishing boats moored at Nokdong Port at dusk with the lit Soryok Bridge beyond" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">Korea · Seasons</span>
+                    <span class="gallery-caption">Nokdong Port, Goheung · Fishing Boats at Dusk</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+
+            <p class="gallery-note"><strong>Click any photo</strong> to view it larger. Use the <strong>← →</strong> keys to move between photos and <strong>ESC</strong> to close.</p>
+          </div>
+        </div>
       </div>
-
-      <ul class="gallery-grid" id="gallery-grid">
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Corinth, Greece · Temple of Apollo">
-            <img src="../assets/gallery/corinth-apollo-temple.jpg" alt="Doric columns of the Temple of Apollo in ancient Corinth under a blue sky" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Biblical Lands · Reformation</span>
-              <span class="gallery-caption">Corinth, Greece · Temple of Apollo</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Scottish Highlands · Mountains and Glen">
-            <img src="../assets/gallery/scottish-highlands.jpg" alt="Green mountains and a glen beneath clouds in the Scottish Highlands" width="1200" height="610" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Worldscapes</span>
-              <span class="gallery-caption">Scottish Highlands · Mountains and Glen</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Golden Sunrise over the Sea">
-            <img src="../assets/gallery/sunrise-sea.jpg" alt="Golden sun rising over a calm sea with a bird in flight" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Korea · Seasons</span>
-              <span class="gallery-caption">Golden Sunrise over the Sea</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Corinth Canal, Greece">
-            <img src="../assets/gallery/corinth-canal.jpg" alt="The straight channel of the Corinth Canal cutting between steep cliffs" width="1200" height="679" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Biblical Lands · Reformation</span>
-              <span class="gallery-caption">Corinth Canal, Greece</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Sydney Opera House, Australia">
-            <img src="../assets/gallery/sydney-opera-house.jpg" alt="White shell roofs of the Sydney Opera House under a blue sky" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Worldscapes</span>
-              <span class="gallery-caption">Sydney Opera House, Australia</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Sunset over Hanok Tiles">
-            <img src="../assets/gallery/hanok-sunset.jpg" alt="The sun setting above traditional Korean hanok roof tiles under a pink sky" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Korea · Seasons</span>
-              <span class="gallery-caption">Sunset over Hanok Tiles</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Meteora, Greece · Monastery on the Rock">
-            <img src="../assets/gallery/meteora-monastery.jpg" alt="A monastery perched on a towering rock pillar in Meteora" width="1200" height="405" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Biblical Lands · Reformation</span>
-              <span class="gallery-caption">Meteora, Greece · Monastery on the Rock</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Sydney Harbour Bridge, Australia">
-            <img src="../assets/gallery/sydney-harbour-bridge.jpg" alt="Sydney Harbour Bridge and a ferry as evening lights come on" width="1200" height="802" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Worldscapes</span>
-              <span class="gallery-caption">Sydney Harbour Bridge, Australia</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Persimmon Tree in Late Autumn">
-            <img src="../assets/gallery/persimmon-tree.jpg" alt="Ripe persimmons hanging on branches against a deep blue sky" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Korea · Seasons</span>
-              <span class="gallery-caption">Persimmon Tree in Late Autumn</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Pamukkale, Türkiye · White Limestone Terraces">
-            <img src="../assets/gallery/pamukkale-terraces.jpg" alt="White terraced travertine pools of Pamukkale with turquoise water" width="1200" height="567" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Biblical Lands · Reformation</span>
-              <span class="gallery-caption">Pamukkale, Türkiye · White Limestone Terraces</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Paris, France · Eiffel Tower">
-            <img src="../assets/gallery/paris-eiffel-tower.jpg" alt="The Eiffel Tower rising against a blue sky with drifting clouds" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Worldscapes</span>
-              <span class="gallery-caption">Paris, France · Eiffel Tower</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="New Sprout on a Cut Tree">
-            <img src="../assets/gallery/new-sprout.jpg" alt="A fresh green sprout growing from the cut end of a tree trunk" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Korea · Seasons</span>
-              <span class="gallery-caption">New Sprout on a Cut Tree</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Noyon, France · Handwritten Signature of John Calvin">
-            <img src="../assets/gallery/calvin-signature.jpg" alt="Archival document bearing the handwritten signature of John Calvin at the Musée Jean Calvin in Noyon" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Biblical Lands · Reformation</span>
-              <span class="gallery-caption">Noyon, France · Handwritten Signature of John Calvin</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Strasbourg, France · Petite France">
-            <img src="../assets/gallery/strasbourg-petite-france.jpg" alt="Half-timbered houses along a canal in Petite France, Strasbourg" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Worldscapes</span>
-              <span class="gallery-caption">Strasbourg, France · Petite France</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Seoraksan · Peaks Beyond the Rocks">
-            <img src="../assets/gallery/seoraksan-rocks.jpg" alt="A dramatic peak visible through a gap between granite rocks in Seoraksan" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Korea · Seasons</span>
-              <span class="gallery-caption">Seoraksan · Peaks Beyond the Rocks</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="Biblical Lands · Reformation" data-caption="Heidelberg, Germany · Heiliggeistkirche Interior">
-            <img src="../assets/gallery/heidelberg-heiliggeistkirche.jpg" alt="Gothic vaulted ceiling, stone pillars, and wooden chairs inside Heiliggeistkirche in Heidelberg" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Biblical Lands · Reformation</span>
-              <span class="gallery-caption">Heidelberg, Germany · Heiliggeistkirche Interior</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="Worldscapes" data-caption="Rothenburg, Germany · Christmas Village">
-            <img src="../assets/gallery/rothenburg-christmas-tree.jpg" alt="A towering white Christmas tree and festive decorations in Rothenburg's Christmas village" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Worldscapes</span>
-              <span class="gallery-caption">Rothenburg, Germany · Christmas Village</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Autumn Lake and Sky">
-            <img src="../assets/gallery/autumn-lake.jpg" alt="Autumn trees and clouds reflected in a still lake" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Korea · Seasons</span>
-              <span class="gallery-caption">Autumn Lake and Sky</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Nokdong Port, Goheung · Soryok Bridge at Sunset">
-            <img src="../assets/gallery/nokdong-sunset.jpg" alt="Soryok Bridge and Nokdong Port glowing under a red sunset sky" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Korea · Seasons</span>
-              <span class="gallery-caption">Nokdong Port, Goheung · Soryok Bridge at Sunset</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="Korea · Seasons" data-caption="Nokdong Port, Goheung · Fishing Boats at Dusk">
-            <img src="../assets/gallery/nokdong-harbor-dusk.jpg" alt="Fishing boats moored at Nokdong Port at dusk with the lit Soryok Bridge beyond" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">Korea · Seasons</span>
-              <span class="gallery-caption">Nokdong Port, Goheung · Fishing Boats at Dusk</span>
-            </span>
-          </button>
-        </li>
-      </ul>
-
-      <p class="gallery-note"><strong>Click any photo</strong> to view it larger. Use the <strong>← →</strong> keys to move between photos and <strong>ESC</strong> to close.</p>
     </div>
   </section>
 
@@ -3140,7 +3228,7 @@
       <div class="support-card">
         <div class="support-receipt">
           <span class="support-receipt-tag">Monthly Partnership</span>
-          <p class="support-receipt-text"><strong>Gifts are received by Mission Fund</strong>, a 501(c)(3) nonprofit in California · Tax-deductible in the U.S. and Korea</p>
+          <p class="support-receipt-text"><strong>Gifts are received by Mission Fund</strong>, a 501(c)(3) organization in California · Tax-deductible in the U.S. and Korea</p>
         </div>
 
         <ul class="support-axes">
@@ -3226,7 +3314,7 @@
               <svg viewBox="0 0 24 24" aria-hidden="true"><circle class="badge-disc" cx="12" cy="12" r="12"/><path class="badge-check" d="M6.7 12.4l3.5 3.5 7.1-7.6" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
               <strong>U.S. 501(c)(3)</strong>
             </span>
-            <span class="support-trust-text">Gifts are received by Mission Fund, a 501(c)(3) nonprofit in California. Tax-deductible in the U.S. and Korea.</span>
+            <span class="support-trust-text">Gifts are received by Mission Fund, a 501(c)(3) organization in California. Tax-deductible in the U.S. and Korea.</span>
           </li>
           <li>
             <span class="support-trust-head">
@@ -3251,7 +3339,7 @@
           </li>
         </ul>
 
-        <p class="support-fine">LineBible is a Korean nonprofit (Unique No. 216-82-76760). Gifts are received and receipted by Mission Fund, a 501(c)(3) nonprofit in California. Please consult your tax adviser about your own situation. Friends outside the U.S. and Korea are welcome to give by card.</p>
+        <p class="support-fine">LineBible is an approved association in Korea (Unique No. 216-82-76760). Gifts are received and receipted by Mission Fund, a 501(c)(3) organization in California. Please consult your tax adviser about your own situation. Friends outside the U.S. and Korea are welcome to give by card.</p>
 
         <h3 class="support-faq-title">Giving FAQ</h3>
         <div class="faq-list support-faq">
@@ -3273,7 +3361,7 @@
               <span class="faq-icon" aria-hidden="true"></span>
             </summary>
             <div class="faq-answer">
-              <p>Yes. Gifts are received by <strong>Mission Fund</strong>, a 501(c)(3) nonprofit in California, and are tax-deductible in the United States and Korea. Mission Fund provides receipts for eligible gifts. Please consult your tax adviser about your own situation.</p>
+              <p>Yes. Gifts are received by <strong>Mission Fund</strong>, a 501(c)(3) organization in California, and are tax-deductible in the United States and Korea. Mission Fund provides receipts for eligible gifts. Please consult your tax adviser about your own situation.</p>
             </div>
           </details>
 
@@ -3328,67 +3416,80 @@
       <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
       <p class="section-lead">Answers to questions often asked before inviting LineBible for a Bible conference, seminar, special lecture, or guest preaching.</p>
 
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">Q</span>
-            <span class="faq-question">How is a Bible conference structured, and how long does it take?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>The <strong>Old Testament Line</strong> and the <strong>New Testament Line</strong> are each a <strong>four-session series</strong>, offered separately rather than in one run. Each session lasts about <strong>90 minutes</strong>. A conference usually runs from Sunday afternoon service through Wednesday evening, completing the Old Testament Line first and following it, after an interval, with the New Testament Line (four sessions).</p>
-            <p>Morning (daytime) sessions or early dawn gatherings can be added as needed.</p>
-          </div>
-        </details>
+      <div class="press-acc">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="faq-panel">
+              <span class="press-toggle-title">Frequently Asked Questions</span>
+              <span class="press-toggle-count">5 questions</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">Tap to expand</span><span class="press-state-close">Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="faq-panel" hidden>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">Q</span>
+                  <span class="faq-question">How is a Bible conference structured, and how long does it take?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>The <strong>Old Testament Line</strong> and the <strong>New Testament Line</strong> are each a <strong>four-session series</strong>, offered separately rather than in one run. Each session lasts about <strong>90 minutes</strong>. A conference usually runs from Sunday afternoon service through Wednesday evening, completing the Old Testament Line first and following it, after an interval, with the New Testament Line (four sessions).</p>
+                  <p>Morning (daytime) sessions or early dawn gatherings can be added as needed.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">Q</span>
-            <span class="faq-question">What does the host need to prepare on stage?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>The speaker teaches from his own laptop (LG Gram · Windows) connected to the stage screen, so a <strong>standard HDMI cable on stage</strong> is all that is needed; he brings his own USB-C to HDMI adapter. <strong>No laptop audio connection is required</strong> (display only).</p>
-            <p>Wired, wireless, or headset microphones are all fine. A bottle of water and a cup at the podium are all we ask for.</p>
-          </div>
-        </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">Q</span>
+                  <span class="faq-question">What does the host need to prepare on stage?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>The speaker teaches from his own laptop (LG Gram · Windows) connected to the stage screen, so a <strong>standard HDMI cable on stage</strong> is all that is needed; he brings his own USB-C to HDMI adapter. <strong>No laptop audio connection is required</strong> (display only).</p>
+                  <p>Wired, wireless, or headset microphones are all fine. A bottle of water and a cup at the podium are all we ask for.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">Q</span>
-            <span class="faq-question">What should participants bring?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>A <strong>paper Bible, a pen, and a highlighter</strong>. <strong>Three-color pens and three-color highlighters</strong> are especially recommended. You are welcome to share this notice directly in your bulletin.</p>
-          </div>
-        </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">Q</span>
+                  <span class="faq-question">What should participants bring?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>A <strong>paper Bible, a pen, and a highlighter</strong>. <strong>Three-color pens and three-color highlighters</strong> are especially recommended. You are welcome to share this notice directly in your bulletin.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">Q</span>
-            <span class="faq-question">Can LineBible serve overseas, or in presbytery, district, and online gatherings?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>Yes. Invitations are welcome from local churches; presbyteries, districts, and associations; mission organizations; teachers, church officers, young adults, and senior fellowships; and schools and military churches. Overseas Korean churches and mission organizations may be served with interpretation, and LineBible has ministered in Cambodia, Vietnam, Australia, Germany, and beyond.</p>
-            <p>Ministry is available <strong>in person (on-site), online via Zoom, or hybrid</strong>. Wherever you are, simply share your preferred dates and place in the <a href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English invitation form</a>, and we will be in touch.</p>
-          </div>
-        </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">Q</span>
+                  <span class="faq-question">Can LineBible serve overseas, or in presbytery, district, and online gatherings?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Yes. Invitations are welcome from local churches; presbyteries, districts, and associations; mission organizations; teachers, church officers, young adults, and senior fellowships; and schools and military churches. Overseas Korean churches and mission organizations may be served with interpretation, and LineBible has ministered in Cambodia, Vietnam, Australia, Germany, and beyond.</p>
+                  <p>Ministry is available <strong>in person (on-site), online via Zoom, or hybrid</strong>. Wherever you are, simply share your preferred dates and place in the <a href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English invitation form</a>, and we will be in touch.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">Q</span>
-            <span class="faq-question">How can I ask about books, study materials, or group orders?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>Individual Korean books are available through the bookstore and eBook links in the <a href="#books">Books</a> section, and the English book is available on Amazon. For group orders of books or study materials, or any question before inviting, email <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">Q</span>
+                  <span class="faq-question">How can I ask about books, study materials, or group orders?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>Individual Korean books are available through the bookstore and eBook links in the <a href="#books">Books</a> section, and the English book is available on Amazon. For group orders of books or study materials, or any question before inviting, email <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a>.</p>
+                </div>
+              </details>
+            </div>
+
+            <p class="faq-foot">For anything else, write to <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a> or send the <a href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English invitation form</a>.</p>
           </div>
-        </details>
+        </div>
       </div>
-
-      <p class="faq-foot">For anything else, write to <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a> or send the <a href="https://docs.google.com/forms/d/e/1FAIpQLSeyj4gw2CmozP5zh3A82nRD7K-ujRpcj5ZnCUTzTS6VnPAMsw/viewform" target="_blank" rel="noopener">English invitation form</a>.</p>
     </div>
   </section>
 
@@ -3615,5 +3716,22 @@
   render();
 })();
 </script>
+<script>
+/* 접이식 섹션: 기본 모두 닫힘, 버튼을 누른 항목만 펼침 */
+(function(){
+  var toggles=document.querySelectorAll('.press-toggle');
+  Array.prototype.forEach.call(toggles,function(btn){
+    var panel=document.getElementById(btn.getAttribute('aria-controls'));
+    if(!panel){return;}
+    btn.addEventListener('click',function(){
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',open?'false':'true');
+      if(open){panel.setAttribute('hidden','');}
+      else{panel.removeAttribute('hidden');}
+    });
+  });
+})();
+</script>
+
 </body>
 </html>

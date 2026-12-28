@@ -2257,6 +2257,10 @@
     .press-acc{gap:8px}
     .press-toggle{padding:16px 18px;font-size:18px}
     .press-panel{padding:16px 14px 18px}
+    .press-toggle--wrap{flex-wrap:wrap;row-gap:6px}
+    .press-toggle--wrap .press-toggle-title{flex:1 1 100%}
+    .press-toggle--wrap .press-toggle-count{order:2;flex:0 1 auto;font-size:11.5px}
+    .press-toggle--wrap .press-toggle-state{order:3;margin-left:auto}
     .schedule-toggle .press-toggle-state{order:2;margin-left:auto}
     .schedule-toggle .press-toggle-count{order:3;flex-basis:100%;font-size:11.5px}
     .schedule-acc-panel .schedule-tabs{margin:0 0 12px;padding:2px 0 8px}
@@ -3760,67 +3764,80 @@
       <h2 class="section-title" id="curriculum-title">사경회 커리큘럼 · 강의 주제</h2>
       <p class="section-lead">구약과 신약은 각각 4회의 별도 과정으로 진행하며, 성경 지도·역사 특강과 강단 메시지는 집회의 형편과 대상에 맞추어 조율합니다.</p>
 
-      <div class="curriculum-grid">
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">01</span>
-            <span class="curriculum-badge">4회 과정 · 별도</span>
-          </div>
-          <h3 class="curriculum-title">구약 사경회</h3>
-          <p class="curriculum-desc">창세기부터 말라기까지 구약 39권의 큰 흐름을 성경 지도 위에 따라가며, 역사와 지리를 하나로 통합해 잇는 4회 개관 강의입니다.</p>
-          <dl class="curriculum-meta">
-            <div><dt>대상</dt><dd>개교회(전교인·부서), 노회·지방회·연합회, 교사·제직·청년·신우회</dd></div>
-            <div><dt>진행</dt><dd>회당 1시간 30분 · 주일 오후예배~수요예배 4회 기준 · 오전(낮)·새벽 집회 추가 가능</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+      <div class="press-acc">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="curriculum-panel">
+              <span class="press-toggle-title">사경회 커리큘럼 · 강의 주제</span>
+              <span class="press-toggle-count">4개 과정</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">눌러서 펼쳐보기</span><span class="press-state-close">접기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="curriculum-panel" hidden>
+            <div class="curriculum-grid">
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">01</span>
+                  <span class="curriculum-badge">4회 과정 · 별도</span>
+                </div>
+                <h3 class="curriculum-title">구약 사경회</h3>
+                <p class="curriculum-desc">창세기부터 말라기까지 구약 39권의 큰 흐름을 성경 지도 위에 따라가며, 역사와 지리를 하나로 통합해 잇는 4회 개관 강의입니다.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>대상</dt><dd>개교회(전교인·부서), 노회·지방회·연합회, 교사·제직·청년·신우회</dd></div>
+                  <div><dt>진행</dt><dd>회당 1시간 30분 · 주일 오후예배~수요예배 4회 기준 · 오전(낮)·새벽 집회 추가 가능</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
 
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">02</span>
-            <span class="curriculum-badge">4회 과정 · 별도</span>
-          </div>
-          <h3 class="curriculum-title">신약 사경회</h3>
-          <p class="curriculum-desc">예수님의 생애부터 사도행전·서신서·요한계시록까지, 신약 27권의 흐름을 복음서 → 사도행전 → 서신서 → 계시록 순으로 성경 지도 위에 잇는 4회 개관 강의입니다.</p>
-          <dl class="curriculum-meta">
-            <div><dt>대상</dt><dd>개교회(전교인·부서), 노회·지방회·연합회, 교사·제직·청년·신우회</dd></div>
-            <div><dt>진행</dt><dd>회당 1시간 30분 · 주일 오후예배~수요예배 4회 기준 · 구약 사경회 후 별도 진행</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">02</span>
+                  <span class="curriculum-badge">4회 과정 · 별도</span>
+                </div>
+                <h3 class="curriculum-title">신약 사경회</h3>
+                <p class="curriculum-desc">예수님의 생애부터 사도행전·서신서·요한계시록까지, 신약 27권의 흐름을 복음서 → 사도행전 → 서신서 → 계시록 순으로 성경 지도 위에 잇는 4회 개관 강의입니다.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>대상</dt><dd>개교회(전교인·부서), 노회·지방회·연합회, 교사·제직·청년·신우회</dd></div>
+                  <div><dt>진행</dt><dd>회당 1시간 30분 · 주일 오후예배~수요예배 4회 기준 · 구약 사경회 후 별도 진행</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
 
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">03</span>
-            <span class="curriculum-badge">특강</span>
-          </div>
-          <h3 class="curriculum-title">성경 지도 · 역사 특강</h3>
-          <p class="curriculum-desc">신구약 중간사, 종교개혁지와 교회사, 한국교회 초기 선교 등 성경 지도와 역사를 함께 살펴보는 특강입니다. 『그 책이 이루어 놓은 사실』(성경과 부흥), 말씀 교육의 중요성(부모·교사), 1년 52주 소그룹·성경일독 인도법 등 맞춤 주제도 가능합니다.</p>
-          <dl class="curriculum-meta">
-            <div><dt>대상</dt><dd>교사·학부모, 제직·직분자, 목회자·사역자, 신우회·학교</dd></div>
-            <div><dt>진행</dt><dd>원데이 특강·교사 강습회·제직 세미나·목회자 세미나 등 집회 형편에 맞춘 1회 또는 연속 강의</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">03</span>
+                  <span class="curriculum-badge">특강</span>
+                </div>
+                <h3 class="curriculum-title">성경 지도 · 역사 특강</h3>
+                <p class="curriculum-desc">신구약 중간사, 종교개혁지와 교회사, 한국교회 초기 선교 등 성경 지도와 역사를 함께 살펴보는 특강입니다. 『그 책이 이루어 놓은 사실』(성경과 부흥), 말씀 교육의 중요성(부모·교사), 1년 52주 소그룹·성경일독 인도법 등 맞춤 주제도 가능합니다.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>대상</dt><dd>교사·학부모, 제직·직분자, 목회자·사역자, 신우회·학교</dd></div>
+                  <div><dt>진행</dt><dd>원데이 특강·교사 강습회·제직 세미나·목회자 세미나 등 집회 형편에 맞춘 1회 또는 연속 강의</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
 
-        <article class="curriculum-card">
-          <div class="curriculum-head">
-            <span class="curriculum-no">04</span>
-            <span class="curriculum-badge">주일 · 수요 · 금요</span>
+              <article class="curriculum-card">
+                <div class="curriculum-head">
+                  <span class="curriculum-no">04</span>
+                  <span class="curriculum-badge">주일 · 수요 · 금요</span>
+                </div>
+                <h3 class="curriculum-title">강단 메시지 · 말씀 집회</h3>
+                <p class="curriculum-desc">개교회·노회·지방회·연합회의 말씀 집회와 주일·수요·금요 예배 강단에서 말씀을 전합니다. 담임 공석·부재 시에도 요청하실 수 있으며, 해외 한인교회·선교단체는 통역을 통한 진행이 가능합니다.</p>
+                <dl class="curriculum-meta">
+                  <div><dt>대상</dt><dd>개교회, 노회·지방회·연합회, 선교단체, 해외 한인교회·군인교회·학교</dd></div>
+                  <div><dt>진행</dt><dd>요청 예배(주일 1·2·3부 / 주일오후 / 수요 / 금요)와 일정·주제를 함께 조율</dd></div>
+                </dl>
+                <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
+              </article>
+            </div>
+
+            <p class="curriculum-note">
+              <strong>구약 사경회와 신약 사경회는 별도 과정입니다.</strong> 보통 구약 사경회 4회를 먼저 마친 뒤, 일정 기간 후에 신약 사경회 4회를 이어 갑니다. 집회 성격과 대상에 맞춘 맞춤 주제도 가능하며, 초청 절차는 신청서 작성 → 확인 후 연락 → 일정·주제 조율 순으로 진행됩니다.
+            </p>
           </div>
-          <h3 class="curriculum-title">강단 메시지 · 말씀 집회</h3>
-          <p class="curriculum-desc">개교회·노회·지방회·연합회의 말씀 집회와 주일·수요·금요 예배 강단에서 말씀을 전합니다. 담임 공석·부재 시에도 요청하실 수 있으며, 해외 한인교회·선교단체는 통역을 통한 진행이 가능합니다.</p>
-          <dl class="curriculum-meta">
-            <div><dt>대상</dt><dd>개교회, 노회·지방회·연합회, 선교단체, 해외 한인교회·군인교회·학교</dd></div>
-            <div><dt>진행</dt><dd>요청 예배(주일 1·2·3부 / 주일오후 / 수요 / 금요)와 일정·주제를 함께 조율</dd></div>
-          </dl>
-          <a class="curriculum-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서 작성하기 <span class="arr" aria-hidden="true">↗</span></a>
-        </article>
+        </div>
       </div>
-
-      <p class="curriculum-note">
-        <strong>구약 사경회와 신약 사경회는 별도 과정입니다.</strong> 보통 구약 사경회 4회를 먼저 마친 뒤, 일정 기간 후에 신약 사경회 4회를 이어 갑니다. 집회 성격과 대상에 맞춘 맞춤 주제도 가능하며, 초청 절차는 신청서 작성 → 확인 후 연락 → 일정·주제 조율 순으로 진행됩니다.
-      </p>
     </div>
   </section>
 
@@ -3831,53 +3848,66 @@
       <h2 class="section-title" id="resources-title">자료실</h2>
       <p class="section-lead">성경 읽기와 사경회를 돕는 자료를 내려받으실 수 있습니다.</p>
 
-      <div class="resource-grid">
-        <article class="resource-card">
-          <a class="resource-preview" href="../assets/reading-plan-2027-01.jpg" target="_blank" rel="noopener" aria-label="「걸어서 구약 속으로」 2027년 1월 읽기표 크게 보기">
-            <img src="../assets/reading-plan-2027-01.jpg" alt="「걸어서 구약 속으로」 2027년 1월 읽기표 — 신명기 13장~사사기 21장, 80~105걸음" width="1080" height="1350" loading="lazy">
-          </a>
-          <div class="resource-body">
-            <span class="resource-tag">읽기표 · JPG</span>
-            <h3 class="resource-title">「걸어서 구약 속으로」 2027년 1월 읽기표</h3>
-            <p class="resource-desc">『걸어서 구약 속으로』 1년 완주 코스의 첫 달 읽기표입니다. 2027년 1월 한 달 동안 신명기 13장부터 사사기 21장까지(걸음 80~105) 하루 한 걸음씩 읽고, 주일은 밀린 걸음을 따라잡는 날로 비워 둡니다.</p>
-            <div class="resource-actions">
-              <a class="resource-btn" href="../assets/reading-plan-2027-01.jpg" download="걸어서구약속으로-2027년-1월-읽기표.jpg">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
-                내려받기
-              </a>
-            </div>
-          </div>
-        </article>
+      <div class="press-acc">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="resources-panel">
+              <span class="press-toggle-title">자료실</span>
+              <span class="press-toggle-count">읽기표 · 소개서 · 무료 체험 3건</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">눌러서 펼쳐보기</span><span class="press-state-close">접기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="resources-panel" hidden>
+            <div class="resource-grid">
+              <article class="resource-card">
+                <a class="resource-preview" href="../assets/reading-plan-2027-01.jpg" target="_blank" rel="noopener" aria-label="「걸어서 구약 속으로」 2027년 1월 읽기표 크게 보기">
+                  <img src="../assets/reading-plan-2027-01.jpg" alt="「걸어서 구약 속으로」 2027년 1월 읽기표 — 신명기 13장~사사기 21장, 80~105걸음" width="1080" height="1350" loading="lazy">
+                </a>
+                <div class="resource-body">
+                  <span class="resource-tag">읽기표 · JPG</span>
+                  <h3 class="resource-title">「걸어서 구약 속으로」 2027년 1월 읽기표</h3>
+                  <p class="resource-desc">『걸어서 구약 속으로』 1년 완주 코스의 첫 달 읽기표입니다. 2027년 1월 한 달 동안 신명기 13장부터 사사기 21장까지(걸음 80~105) 하루 한 걸음씩 읽고, 주일은 밀린 걸음을 따라잡는 날로 비워 둡니다.</p>
+                  <div class="resource-actions">
+                    <a class="resource-btn" href="../assets/reading-plan-2027-01.jpg" download="걸어서구약속으로-2027년-1월-읽기표.jpg">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+                      내려받기
+                    </a>
+                  </div>
+                </div>
+              </article>
 
-        <article class="resource-card">
-          <a class="resource-preview resource-preview--doc" href="../assets/linebible-brochure.pdf" target="_blank" rel="noopener" aria-label="라인바이블 공식 소개서 PDF 새 창에서 보기">
-            <img src="../assets/linebible-brochure-cover.jpg" alt="라인바이블 공식 소개서 표지 — 강사 초청 안내" width="600" height="849" loading="lazy">
-          </a>
-          <div class="resource-body">
-            <span class="resource-tag">소개서 · PDF · 5쪽</span>
-            <h3 class="resource-title">라인바이블 공식 소개서</h3>
-            <p class="resource-desc">라인바이블 소개와 대표 소개, 저서, 사역 기록, 사경회·세미나·특강 안내, 초청 절차, 후원 안내를 담은 강사 초청용 공식 소개서입니다.</p>
-            <div class="resource-actions">
-              <a class="resource-btn" href="../assets/linebible-brochure.pdf" download="라인바이블-소개서.pdf">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
-                내려받기
-              </a>
+              <article class="resource-card">
+                <a class="resource-preview resource-preview--doc" href="../assets/linebible-brochure.pdf" target="_blank" rel="noopener" aria-label="라인바이블 공식 소개서 PDF 새 창에서 보기">
+                  <img src="../assets/linebible-brochure-cover.jpg" alt="라인바이블 공식 소개서 표지 — 강사 초청 안내" width="600" height="849" loading="lazy">
+                </a>
+                <div class="resource-body">
+                  <span class="resource-tag">소개서 · PDF · 5쪽</span>
+                  <h3 class="resource-title">라인바이블 공식 소개서</h3>
+                  <p class="resource-desc">라인바이블 소개와 대표 소개, 저서, 사역 기록, 사경회·세미나·특강 안내, 초청 절차, 후원 안내를 담은 강사 초청용 공식 소개서입니다.</p>
+                  <div class="resource-actions">
+                    <a class="resource-btn" href="../assets/linebible-brochure.pdf" download="라인바이블-소개서.pdf">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 21h16"/></svg>
+                      내려받기
+                    </a>
+                  </div>
+                </div>
+              </article>
             </div>
+            <div class="trial-callout">
+              <div class="trial-callout-body">
+                <span class="trial-callout-tag">무료 체험</span>
+                <h3 class="trial-callout-title">신약 지도 무료 체험관</h3>
+                <p class="trial-callout-desc">복음서 라인 1~10단계와 사도바울 여정 1~10단계를 브라우저에서 바로 체험해 보실 수 있습니다. 영문 샘플북(PDF · 46쪽)도 Payhip에서 무료로 내려받으실 수 있습니다.</p>
+              </div>
+              <div class="trial-callout-actions">
+                <a class="resource-btn" href="../demo/">무료 지도 체험하기 <span class="arr" aria-hidden="true">→</span></a>
+                <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">영문 샘플북 무료 (Payhip · 46p) <span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <p class="resources-note">읽기표를 누르면 큰 이미지로 볼 수 있으며, 소개서 표지를 누르면 PDF를 새 창에서 바로 볼 수 있습니다.</p>
           </div>
-        </article>
-      </div>
-      <div class="trial-callout">
-        <div class="trial-callout-body">
-          <span class="trial-callout-tag">무료 체험</span>
-          <h3 class="trial-callout-title">신약 지도 무료 체험관</h3>
-          <p class="trial-callout-desc">복음서 라인 1~10단계와 사도바울 여정 1~10단계를 브라우저에서 바로 체험해 보실 수 있습니다. 영문 샘플북(PDF · 46쪽)도 Payhip에서 무료로 내려받으실 수 있습니다.</p>
-        </div>
-        <div class="trial-callout-actions">
-          <a class="resource-btn" href="../demo/">무료 지도 체험하기 <span class="arr" aria-hidden="true">→</span></a>
-          <a class="resource-btn resource-btn--payhip" href="https://payhip.com/b/j6wMg" target="_blank" rel="noopener">영문 샘플북 무료 (Payhip · 46p) <span class="arr" aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <p class="resources-note">읽기표를 누르면 큰 이미지로 볼 수 있으며, 소개서 표지를 누르면 PDF를 새 창에서 바로 볼 수 있습니다.</p>
     </div>
   </section>
 
@@ -3888,67 +3918,80 @@
       <h2 class="section-title" id="faq-title">자주 묻는 질문</h2>
       <p class="section-lead">사경회 · 세미나 · 특강 · 메시지 초청을 앞두고 자주 묻는 내용을 모았습니다.</p>
 
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">Q</span>
-            <span class="faq-question">사경회는 어떻게 구성되고, 기간은 얼마나 걸리나요?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>구약 사경회(구약 라인 따라가기)와 신약 사경회(신약 라인 따라가기)는 각각 <strong>4회 과정</strong>이며, 한 번에 신구약을 모두 다루는 것이 아니라 <strong>별도 과정</strong>으로 진행합니다. 회당 <strong>1시간 30분</strong> 기준이고, 보통 주일 오후예배부터 수요예배까지 4회로 구약 사경회를 먼저 마친 뒤, 일정 기간 후에 신약 사경회 4회를 이어 갑니다.</p>
-            <p>필요에 따라 오전 강의(낮 집회)나 새벽 집회를 추가할 수 있습니다.</p>
-          </div>
-        </details>
+      <div class="press-acc">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="faq-panel">
+              <span class="press-toggle-title">자주 묻는 질문</span>
+              <span class="press-toggle-count">5문항</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">눌러서 펼쳐보기</span><span class="press-state-close">접기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="faq-panel" hidden>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">Q</span>
+                  <span class="faq-question">사경회는 어떻게 구성되고, 기간은 얼마나 걸리나요?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>구약 사경회(구약 라인 따라가기)와 신약 사경회(신약 라인 따라가기)는 각각 <strong>4회 과정</strong>이며, 한 번에 신구약을 모두 다루는 것이 아니라 <strong>별도 과정</strong>으로 진행합니다. 회당 <strong>1시간 30분</strong> 기준이고, 보통 주일 오후예배부터 수요예배까지 4회로 구약 사경회를 먼저 마친 뒤, 일정 기간 후에 신약 사경회 4회를 이어 갑니다.</p>
+                  <p>필요에 따라 오전 강의(낮 집회)나 새벽 집회를 추가할 수 있습니다.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">Q</span>
-            <span class="faq-question">강단·방송실에서는 무엇을 준비해야 하나요?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>강사가 강단에서 직접 노트북(<strong>LG 그램 · Windows</strong>)으로 지도를 띄워 강의하므로, 강단 스크린(프로젝터)과 연결할 <strong>일반 HDMI 케이블</strong>만 준비해 주시면 됩니다. C타입-HDMI 변환 젠더는 강사가 직접 지참합니다. <strong>노트북 음성(오디오) 연결은 필요하지 않습니다</strong>(화면 출력만 사용).</p>
-            <p>마이크는 유선·무선·이어마이크 모두 가능하며, 강단에는 생수와 컵만 준비해 주시면 됩니다.</p>
-          </div>
-        </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">Q</span>
+                  <span class="faq-question">강단·방송실에서는 무엇을 준비해야 하나요?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>강사가 강단에서 직접 노트북(<strong>LG 그램 · Windows</strong>)으로 지도를 띄워 강의하므로, 강단 스크린(프로젝터)과 연결할 <strong>일반 HDMI 케이블</strong>만 준비해 주시면 됩니다. C타입-HDMI 변환 젠더는 강사가 직접 지참합니다. <strong>노트북 음성(오디오) 연결은 필요하지 않습니다</strong>(화면 출력만 사용).</p>
+                  <p>마이크는 유선·무선·이어마이크 모두 가능하며, 강단에는 생수와 컵만 준비해 주시면 됩니다.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">Q</span>
-            <span class="faq-question">참석자들은 무엇을 준비하면 되나요?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p><strong>종이 성경책, 볼펜, 형광펜</strong>을 지참해 주세요. <strong>3색 볼펜과 3색 형광펜</strong>을 특히 권장합니다. 주보나 성도 공지에 그대로 안내하실 수 있습니다.</p>
-          </div>
-        </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">Q</span>
+                  <span class="faq-question">참석자들은 무엇을 준비하면 되나요?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p><strong>종이 성경책, 볼펜, 형광펜</strong>을 지참해 주세요. <strong>3색 볼펜과 3색 형광펜</strong>을 특히 권장합니다. 주보나 성도 공지에 그대로 안내하실 수 있습니다.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">Q</span>
-            <span class="faq-question">지방·해외나 노회·지방회·연합회에서도 초청할 수 있나요?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>네, 가능합니다. 개교회뿐 아니라 노회·지방회·연합회, 선교단체, 교사·제직·청년·신우회, 학교·군인교회 등에서 초청하실 수 있습니다. 해외 한인교회·선교단체는 통역을 통한 사경회·세미나·특강·메시지 진행이 가능하며, 그동안 캄보디아·베트남·호주·독일 등에서 사역해 왔습니다.</p>
-            <p>지역과 관계없이 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서</a>로 희망 일시와 장소를 적어 주시면 일정을 확인해 연락드립니다.</p>
-          </div>
-        </details>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">Q</span>
+                  <span class="faq-question">지방·해외나 노회·지방회·연합회에서도 초청할 수 있나요?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>네, 가능합니다. 개교회뿐 아니라 노회·지방회·연합회, 선교단체, 교사·제직·청년·신우회, 학교·군인교회 등에서 초청하실 수 있습니다. 해외 한인교회·선교단체는 통역을 통한 사경회·세미나·특강·메시지 진행이 가능하며, 그동안 캄보디아·베트남·호주·독일 등에서 사역해 왔습니다.</p>
+                  <p>지역과 관계없이 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서</a>로 희망 일시와 장소를 적어 주시면 일정을 확인해 연락드립니다.</p>
+                </div>
+              </details>
 
-        <details class="faq-item">
-          <summary>
-            <span class="faq-q" aria-hidden="true">Q</span>
-            <span class="faq-question">저서 단체 주문과 사전 문의는 어떻게 하나요?</span>
-            <span class="faq-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="faq-answer">
-            <p>개별 구매는 위 <a href="#books">저서</a>의 서점·eBook 링크를 이용해 주세요. 교회·기관 등의 저서 단체 주문이나 초청 전 사전 문의는 <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a> 또는 <a href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener">카카오톡 채널</a>로 보내 주시면 확인 후 빠르게 연락드립니다. 초청 신청서로도 문의하실 수 있습니다.</p>
+              <details class="faq-item">
+                <summary>
+                  <span class="faq-q" aria-hidden="true">Q</span>
+                  <span class="faq-question">저서 단체 주문과 사전 문의는 어떻게 하나요?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>개별 구매는 위 <a href="#books">저서</a>의 서점·eBook 링크를 이용해 주세요. 교회·기관 등의 저서 단체 주문이나 초청 전 사전 문의는 <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a> 또는 <a href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener">카카오톡 채널</a>로 보내 주시면 확인 후 빠르게 연락드립니다. 초청 신청서로도 문의하실 수 있습니다.</p>
+                </div>
+              </details>
+            </div>
+
+            <p class="faq-foot">더 궁금한 점은 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서</a>나 <a href="mailto:biblelover@kakao.com">메일</a>·<a href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener">카카오톡 채널</a>로 문의해 주세요.</p>
           </div>
-        </details>
+        </div>
       </div>
-
-      <p class="faq-foot">더 궁금한 점은 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeONfYzyBsBdy6HX47i-TDMaNXGqMqpYkLtA461Toyk2koNdw/viewform" target="_blank" rel="noopener">초청 신청서</a>나 <a href="mailto:biblelover@kakao.com">메일</a>·<a href="https://pf.kakao.com/_LvpxmX" target="_blank" rel="noopener">카카오톡 채널</a>로 문의해 주세요.</p>
     </div>
   </section>
 
@@ -3959,197 +4002,210 @@
       <h2 class="section-title" id="gallery-title">시선 <span class="title-sub">시를 품듯 휴대폰에 담은 풍경</span></h2>
       <p class="section-lead">여기에 실린 사진들은 모두 김강현 대표가 휴대폰으로 직접 촬영한 사진들입니다.<br>길 위에서 만난 성경의 무대와 풍경, 계절의 한 컷을 사진을 눌러 크게 감상하실 수 있습니다.</p>
 
-      <div class="gallery-tabs" role="group" aria-label="사진 분류 선택">
-        <button type="button" class="gallery-tab" data-filter="all" aria-pressed="true">전체 <span class="count">(20)</span></button>
-        <button type="button" class="gallery-tab" data-filter="holy" aria-pressed="false">성경 무대 · 종교개혁 <span class="count">(6)</span></button>
-        <button type="button" class="gallery-tab" data-filter="world" aria-pressed="false">해외 풍경 <span class="count">(6)</span></button>
-        <button type="button" class="gallery-tab" data-filter="local" aria-pressed="false">국내·계절 <span class="count">(8)</span></button>
+      <div class="press-acc">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="gallery-panel">
+              <span class="press-toggle-title">시선</span>
+              <span class="press-toggle-count">사진 20장 · 3가지 분류</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">눌러서 펼쳐보기</span><span class="press-state-close">접기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="gallery-panel" hidden>
+            <div class="gallery-tabs" role="group" aria-label="사진 분류 선택">
+              <button type="button" class="gallery-tab" data-filter="all" aria-pressed="true">전체 <span class="count">(20)</span></button>
+              <button type="button" class="gallery-tab" data-filter="holy" aria-pressed="false">성경 무대 · 종교개혁 <span class="count">(6)</span></button>
+              <button type="button" class="gallery-tab" data-filter="world" aria-pressed="false">해외 풍경 <span class="count">(6)</span></button>
+              <button type="button" class="gallery-tab" data-filter="local" aria-pressed="false">국내·계절 <span class="count">(8)</span></button>
+            </div>
+
+            <ul class="gallery-grid" id="gallery-grid">
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="그리스 고린도 · 아폴론 신전">
+                  <img src="../assets/gallery/corinth-apollo-temple.jpg" alt="푸른 하늘 아래 서 있는 고린도 아폴론 신전의 도리아식 기둥들" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">성경 무대 · 종교개혁</span>
+                    <span class="gallery-caption">그리스 고린도 · 아폴론 신전</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="스코틀랜드 하이랜드 · 산과 계곡">
+                  <img src="../assets/gallery/scottish-highlands.jpg" alt="구름 낀 스코틀랜드 하이랜드의 푸른 산과 계곡" width="1200" height="610" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">해외 풍경</span>
+                    <span class="gallery-caption">스코틀랜드 하이랜드 · 산과 계곡</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="바다 위 황금빛 일출">
+                  <img src="../assets/gallery/sunrise-sea.jpg" alt="잔잔한 바다 위로 떠오르는 황금빛 해와 날아가는 새" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">국내·계절</span>
+                    <span class="gallery-caption">바다 위 황금빛 일출</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="그리스 고린도 운하">
+                  <img src="../assets/gallery/corinth-canal.jpg" alt="절벽 사이로 곧게 뻗은 고린도 운하" width="1200" height="679" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">성경 무대 · 종교개혁</span>
+                    <span class="gallery-caption">그리스 고린도 운하</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="호주 시드니 오페라하우스">
+                  <img src="../assets/gallery/sydney-opera-house.jpg" alt="푸른 하늘 아래 시드니 오페라하우스의 흰 조개껍질 지붕" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">해외 풍경</span>
+                    <span class="gallery-caption">호주 시드니 오페라하우스</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="한옥 기와 위로 지는 해">
+                  <img src="../assets/gallery/hanok-sunset.jpg" alt="분홍빛 노을 하늘과 한옥의 기와 지붕 위로 걸린 해" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">국내·계절</span>
+                    <span class="gallery-caption">한옥 기와 위로 지는 해</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="그리스 메테오라 · 바위 위의 수도원">
+                  <img src="../assets/gallery/meteora-monastery.jpg" alt="하늘로 솟은 메테오라의 바위 기둥 위에 자리한 수도원" width="1200" height="405" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">성경 무대 · 종교개혁</span>
+                    <span class="gallery-caption">그리스 메테오라 · 바위 위의 수도원</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="호주 시드니 하버 브리지">
+                  <img src="../assets/gallery/sydney-harbour-bridge.jpg" alt="해 질 녘 불빛이 들어오는 시드니 하버 브리지와 유람선" width="1200" height="802" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">해외 풍경</span>
+                    <span class="gallery-caption">호주 시드니 하버 브리지</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="늦가을 감나무">
+                  <img src="../assets/gallery/persimmon-tree.jpg" alt="짙은 파란 하늘을 배경으로 주렁주렁 달린 감" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">국내·계절</span>
+                    <span class="gallery-caption">늦가을 감나무</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="튀르키예 파묵칼레 · 하얀 석회 온천 계단">
+                  <img src="../assets/gallery/pamukkale-terraces.jpg" alt="하얗게 층층이 빛나는 파묵칼레의 석회 온천 계단과 청록빛 물" width="1200" height="567" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">성경 무대 · 종교개혁</span>
+                    <span class="gallery-caption">튀르키예 파묵칼레 · 하얀 석회 온천 계단</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="프랑스 파리 · 에펠탑">
+                  <img src="../assets/gallery/paris-eiffel-tower.jpg" alt="구름 흐르는 파란 하늘 아래 우뚝 선 파리 에펠탑" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">해외 풍경</span>
+                    <span class="gallery-caption">프랑스 파리 · 에펠탑</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="잘린 나무에서 돋은 새 순">
+                  <img src="../assets/gallery/new-sprout.jpg" alt="잘린 나무줄기 끝에서 힘차게 돋아난 새 순" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">국내·계절</span>
+                    <span class="gallery-caption">잘린 나무에서 돋은 새 순</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="프랑스 누아용 · 장 칼빈 친필 서명">
+                  <img src="../assets/gallery/calvin-signature.jpg" alt="장 칼빈의 친필 서명이 담긴 누아용 장 칼빈 박물관 소장 자료" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">성경 무대 · 종교개혁</span>
+                    <span class="gallery-caption">프랑스 누아용 · 장 칼빈 친필 서명</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="프랑스 스트라스부르 · 쁘띠 프랑스">
+                  <img src="../assets/gallery/strasbourg-petite-france.jpg" alt="운하와 반목조 가옥이 어우러진 스트라스부르 쁘띠 프랑스" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">해외 풍경</span>
+                    <span class="gallery-caption">프랑스 스트라스부르 · 쁘띠 프랑스</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="설악산 · 바위 틈 너머 봉우리">
+                  <img src="../assets/gallery/seoraksan-rocks.jpg" alt="설악산 바위 틈 사이로 보이는 웅장한 봉우리" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">국내·계절</span>
+                    <span class="gallery-caption">설악산 · 바위 틈 너머 봉우리</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="holy">
+                <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="독일 하이델베르크 · 성령교회 내부">
+                  <img src="../assets/gallery/heidelberg-heiliggeistkirche.jpg" alt="하이델베르크 성령교회의 고딕 천장과 돌기둥, 나무 의자들" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">성경 무대 · 종교개혁</span>
+                    <span class="gallery-caption">독일 하이델베르크 · 성령교회 내부</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="world">
+                <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="독일 로텐부르크 · 크리스마스 마을">
+                  <img src="../assets/gallery/rothenburg-christmas-tree.jpg" alt="로텐부르크 크리스마스 마을의 거대한 흰 트리와 장식들" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">해외 풍경</span>
+                    <span class="gallery-caption">독일 로텐부르크 · 크리스마스 마을</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="가을 호수와 하늘">
+                  <img src="../assets/gallery/autumn-lake.jpg" alt="단풍 든 나무와 구름이 잔잔한 호수에 그대로 비친 풍경" width="900" height="1200" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">국내·계절</span>
+                    <span class="gallery-caption">가을 호수와 하늘</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="고흥 녹동항 · 노을 진 소록대교">
+                  <img src="../assets/gallery/nokdong-sunset.jpg" alt="노을로 붉게 물든 하늘 아래 불빛이 켜진 소록대교와 고흥 녹동항" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">국내·계절</span>
+                    <span class="gallery-caption">고흥 녹동항 · 노을 진 소록대교</span>
+                  </span>
+                </button>
+              </li>
+              <li class="gallery-item" data-category="local">
+                <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="고흥 녹동항 · 노을 아래 어선들">
+                  <img src="../assets/gallery/nokdong-harbor-dusk.jpg" alt="노을 지는 고흥 녹동항 부두에 정박한 어선들 너머로 불빛이 켜진 소록대교" width="1200" height="900" loading="lazy" decoding="async">
+                  <span class="gallery-meta">
+                    <span class="gallery-tag">국내·계절</span>
+                    <span class="gallery-caption">고흥 녹동항 · 노을 아래 어선들</span>
+                  </span>
+                </button>
+              </li>
+            </ul>
+
+            <p class="gallery-note"><strong>사진을 누르면</strong> 크게 보실 수 있으며, 키보드의 <strong>← →</strong> 키로 이전 · 다음 사진을, <strong>ESC</strong> 키로 닫으실 수 있습니다.</p>
+          </div>
+        </div>
       </div>
-
-      <ul class="gallery-grid" id="gallery-grid">
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="그리스 고린도 · 아폴론 신전">
-            <img src="../assets/gallery/corinth-apollo-temple.jpg" alt="푸른 하늘 아래 서 있는 고린도 아폴론 신전의 도리아식 기둥들" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">성경 무대 · 종교개혁</span>
-              <span class="gallery-caption">그리스 고린도 · 아폴론 신전</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="스코틀랜드 하이랜드 · 산과 계곡">
-            <img src="../assets/gallery/scottish-highlands.jpg" alt="구름 낀 스코틀랜드 하이랜드의 푸른 산과 계곡" width="1200" height="610" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">해외 풍경</span>
-              <span class="gallery-caption">스코틀랜드 하이랜드 · 산과 계곡</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="바다 위 황금빛 일출">
-            <img src="../assets/gallery/sunrise-sea.jpg" alt="잔잔한 바다 위로 떠오르는 황금빛 해와 날아가는 새" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">국내·계절</span>
-              <span class="gallery-caption">바다 위 황금빛 일출</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="그리스 고린도 운하">
-            <img src="../assets/gallery/corinth-canal.jpg" alt="절벽 사이로 곧게 뻗은 고린도 운하" width="1200" height="679" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">성경 무대 · 종교개혁</span>
-              <span class="gallery-caption">그리스 고린도 운하</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="호주 시드니 오페라하우스">
-            <img src="../assets/gallery/sydney-opera-house.jpg" alt="푸른 하늘 아래 시드니 오페라하우스의 흰 조개껍질 지붕" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">해외 풍경</span>
-              <span class="gallery-caption">호주 시드니 오페라하우스</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="한옥 기와 위로 지는 해">
-            <img src="../assets/gallery/hanok-sunset.jpg" alt="분홍빛 노을 하늘과 한옥의 기와 지붕 위로 걸린 해" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">국내·계절</span>
-              <span class="gallery-caption">한옥 기와 위로 지는 해</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="그리스 메테오라 · 바위 위의 수도원">
-            <img src="../assets/gallery/meteora-monastery.jpg" alt="하늘로 솟은 메테오라의 바위 기둥 위에 자리한 수도원" width="1200" height="405" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">성경 무대 · 종교개혁</span>
-              <span class="gallery-caption">그리스 메테오라 · 바위 위의 수도원</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="호주 시드니 하버 브리지">
-            <img src="../assets/gallery/sydney-harbour-bridge.jpg" alt="해 질 녘 불빛이 들어오는 시드니 하버 브리지와 유람선" width="1200" height="802" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">해외 풍경</span>
-              <span class="gallery-caption">호주 시드니 하버 브리지</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="늦가을 감나무">
-            <img src="../assets/gallery/persimmon-tree.jpg" alt="짙은 파란 하늘을 배경으로 주렁주렁 달린 감" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">국내·계절</span>
-              <span class="gallery-caption">늦가을 감나무</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="튀르키예 파묵칼레 · 하얀 석회 온천 계단">
-            <img src="../assets/gallery/pamukkale-terraces.jpg" alt="하얗게 층층이 빛나는 파묵칼레의 석회 온천 계단과 청록빛 물" width="1200" height="567" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">성경 무대 · 종교개혁</span>
-              <span class="gallery-caption">튀르키예 파묵칼레 · 하얀 석회 온천 계단</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="프랑스 파리 · 에펠탑">
-            <img src="../assets/gallery/paris-eiffel-tower.jpg" alt="구름 흐르는 파란 하늘 아래 우뚝 선 파리 에펠탑" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">해외 풍경</span>
-              <span class="gallery-caption">프랑스 파리 · 에펠탑</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="잘린 나무에서 돋은 새 순">
-            <img src="../assets/gallery/new-sprout.jpg" alt="잘린 나무줄기 끝에서 힘차게 돋아난 새 순" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">국내·계절</span>
-              <span class="gallery-caption">잘린 나무에서 돋은 새 순</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="프랑스 누아용 · 장 칼빈 친필 서명">
-            <img src="../assets/gallery/calvin-signature.jpg" alt="장 칼빈의 친필 서명이 담긴 누아용 장 칼빈 박물관 소장 자료" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">성경 무대 · 종교개혁</span>
-              <span class="gallery-caption">프랑스 누아용 · 장 칼빈 친필 서명</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="프랑스 스트라스부르 · 쁘띠 프랑스">
-            <img src="../assets/gallery/strasbourg-petite-france.jpg" alt="운하와 반목조 가옥이 어우러진 스트라스부르 쁘띠 프랑스" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">해외 풍경</span>
-              <span class="gallery-caption">프랑스 스트라스부르 · 쁘띠 프랑스</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="설악산 · 바위 틈 너머 봉우리">
-            <img src="../assets/gallery/seoraksan-rocks.jpg" alt="설악산 바위 틈 사이로 보이는 웅장한 봉우리" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">국내·계절</span>
-              <span class="gallery-caption">설악산 · 바위 틈 너머 봉우리</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="holy">
-          <button type="button" class="gallery-card" data-category-label="성경 무대 · 종교개혁" data-caption="독일 하이델베르크 · 성령교회 내부">
-            <img src="../assets/gallery/heidelberg-heiliggeistkirche.jpg" alt="하이델베르크 성령교회의 고딕 천장과 돌기둥, 나무 의자들" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">성경 무대 · 종교개혁</span>
-              <span class="gallery-caption">독일 하이델베르크 · 성령교회 내부</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="world">
-          <button type="button" class="gallery-card" data-category-label="해외 풍경" data-caption="독일 로텐부르크 · 크리스마스 마을">
-            <img src="../assets/gallery/rothenburg-christmas-tree.jpg" alt="로텐부르크 크리스마스 마을의 거대한 흰 트리와 장식들" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">해외 풍경</span>
-              <span class="gallery-caption">독일 로텐부르크 · 크리스마스 마을</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="가을 호수와 하늘">
-            <img src="../assets/gallery/autumn-lake.jpg" alt="단풍 든 나무와 구름이 잔잔한 호수에 그대로 비친 풍경" width="900" height="1200" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">국내·계절</span>
-              <span class="gallery-caption">가을 호수와 하늘</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="고흥 녹동항 · 노을 진 소록대교">
-            <img src="../assets/gallery/nokdong-sunset.jpg" alt="노을로 붉게 물든 하늘 아래 불빛이 켜진 소록대교와 고흥 녹동항" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">국내·계절</span>
-              <span class="gallery-caption">고흥 녹동항 · 노을 진 소록대교</span>
-            </span>
-          </button>
-        </li>
-        <li class="gallery-item" data-category="local">
-          <button type="button" class="gallery-card" data-category-label="국내·계절" data-caption="고흥 녹동항 · 노을 아래 어선들">
-            <img src="../assets/gallery/nokdong-harbor-dusk.jpg" alt="노을 지는 고흥 녹동항 부두에 정박한 어선들 너머로 불빛이 켜진 소록대교" width="1200" height="900" loading="lazy" decoding="async">
-            <span class="gallery-meta">
-              <span class="gallery-tag">국내·계절</span>
-              <span class="gallery-caption">고흥 녹동항 · 노을 아래 어선들</span>
-            </span>
-          </button>
-        </li>
-      </ul>
-
-      <p class="gallery-note"><strong>사진을 누르면</strong> 크게 보실 수 있으며, 키보드의 <strong>← →</strong> 키로 이전 · 다음 사진을, <strong>ESC</strong> 키로 닫으실 수 있습니다.</p>
     </div>
   </section>
 
@@ -4238,7 +4294,7 @@
 
 
 <script>
-/* 언론 접이식 목록: 기본 모두 닫힘, 버튼을 누른 항목만 펼침 */
+/* 접이식 섹션(언론·커리큘럼·자료실·FAQ·갤러리·지난 사역 일정): 기본 모두 닫힘, 버튼을 누른 항목만 펼침 */
 (function(){
   var toggles=document.querySelectorAll('.press-toggle');
   Array.prototype.forEach.call(toggles,function(btn){
