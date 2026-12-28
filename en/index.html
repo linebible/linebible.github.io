@@ -327,6 +327,9 @@
   .hero-pdf-btn:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
   .hero-pdf-btn svg{width:17px;height:17px;flex:none}
   .hero-pdf-btn .arr{font-size:15px;font-weight:400;margin-left:-2px}
+  .hero-give{margin:16px 0 0;font-size:14px;font-weight:600}
+  .hero-give a{display:inline-flex;align-items:center;gap:6px;color:var(--gold-ink);border-bottom:1px solid rgba(201,162,39,.55);padding-bottom:2px;transition:.25s ease}
+  .hero-give a:hover{color:var(--navy);border-color:var(--navy)}
   .hero-trial-btn{background:var(--navy);color:#FDF9EF;box-shadow:0 18px 36px -22px rgba(20,44,70,.7)}
   .hero-trial-btn:hover{background:var(--navy-deep);color:#FDF9EF}
   .hero-invite-btn{background:rgba(255,255,255,.45);color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(27,58,92,.5)}
@@ -1262,6 +1265,127 @@
   }
   .support-account-caution .red-bold,
   .support-badge .red-bold{color:#B91C1C;font-weight:800;white-space:nowrap}
+  .support-micro{
+    margin:12px 0 0;
+    font-size:12.5px;font-weight:600;letter-spacing:.04em;
+    color:var(--gold-ink);
+  }
+  .support-alt{
+    margin:10px 0 0;
+    font-size:14px;font-weight:300;color:var(--ink-soft);line-height:1.7;
+  }
+  .support-alt a{color:var(--gold-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  .support-alt a:hover{color:var(--navy)}
+  .support-partners{
+    margin:0 0 22px;
+    padding:18px 22px 16px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.1);
+    border-left:3px solid var(--gold);
+    border-radius:12px;
+  }
+  .support-partners-head{
+    display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;
+    margin:0 0 10px;
+  }
+  .support-partners-name{
+    font-family:var(--serif);font-size:23px;font-weight:700;
+    color:var(--navy);letter-spacing:-.01em;line-height:1.2;
+  }
+  .support-partners-sub{
+    margin:0;
+    font-size:14px;font-weight:300;color:var(--ink-soft);line-height:1.6;
+  }
+  .support-partners-list{
+    list-style:none;margin:0;padding:0;
+    display:grid;gap:5px;
+  }
+  .support-partners-list li{
+    position:relative;padding-left:16px;
+    font-size:14px;font-weight:300;color:var(--ink-soft);line-height:1.7;
+  }
+  .support-partners-list li::before{
+    content:"";position:absolute;left:2px;top:.78em;
+    width:6px;height:6px;border-radius:50%;background:var(--gold);
+  }
+  .support-partners-list strong{color:var(--navy);font-weight:600}
+  .support-steps{
+    margin:26px 0 0;
+    padding:20px 22px 18px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.1);
+    border-radius:12px;
+  }
+  .support-steps-title{
+    margin:0 0 13px;
+    font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--navy);
+  }
+  .support-steps-list{
+    list-style:none;margin:0;padding:0;
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;
+  }
+  .support-steps-list li{
+    display:flex;align-items:flex-start;gap:10px;
+    padding:13px 14px;
+    background:#FBF7EC;
+    border:1px solid rgba(201,162,39,.32);
+    border-radius:10px;
+  }
+  .support-step-num{
+    flex:none;display:inline-flex;align-items:center;justify-content:center;
+    width:24px;height:24px;border-radius:50%;
+    background:var(--navy);color:var(--gold-light);
+    font-family:var(--serif);font-size:14px;font-weight:700;line-height:1;
+  }
+  .support-steps-list p{
+    margin:0;
+    font-size:13.5px;font-weight:400;color:var(--navy);line-height:1.6;
+  }
+  .support-steps-list strong{font-weight:700;color:var(--navy-deep)}
+  .support-steps-note{
+    margin:12px 0 0;
+    font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.7;
+  }
+  .support-trust{
+    list-style:none;margin:26px 0 0;padding:0;
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;
+  }
+  .support-trust li{
+    padding:15px 18px 14px;
+    background:rgba(255,255,255,.72);
+    border:1px solid rgba(27,58,92,.1);
+    border-radius:12px;
+  }
+  .support-trust-head{display:flex;align-items:center;gap:8px;margin:0 0 4px}
+  .support-trust-head svg{width:18px;height:18px;flex:none}
+  .support-trust-head .badge-disc{fill:var(--gold)}
+  .support-trust-head .badge-check{stroke:var(--navy-deep)}
+  .support-trust-head strong{
+    font-size:14.5px;font-weight:700;color:var(--navy);letter-spacing:-.01em;line-height:1.4;
+  }
+  .support-trust-text{
+    display:block;
+    font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.65;
+  }
+  .support-fine{
+    margin:18px 0 0;
+    font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.75;
+  }
+  .support-faq-title{
+    margin:32px 0 12px;
+    font-family:var(--serif);font-size:23px;font-weight:700;
+    color:var(--navy);letter-spacing:-.01em;line-height:1.3;
+  }
+  .support-faq .faq-item{background:rgba(255,255,255,.72)}
+  .support-account-num a{color:var(--gold-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  .support-account-num a:hover{color:var(--navy)}
+  .support-prayer{
+    margin:18px 0 0;
+    font-size:13.5px;font-weight:300;color:var(--ink-soft);line-height:1.8;
+  }
+  .support-prayer a{color:var(--gold-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  .support-prayer a:hover{color:var(--navy)}
 
   /* ───────── MISSIONARY HOME ───────── */
   .ministry{background:var(--white)}
@@ -1962,6 +2086,8 @@
     .support-btn{width:100%;justify-content:center}
     .support-badge{width:auto;margin:4px auto 0;justify-content:center;gap:6px}
     .support-badge::before{top:-7px;left:50%;transform:translateX(-50%) rotate(45deg);border:0;border-top:1px solid rgba(201,162,39,.55);border-left:1px solid rgba(201,162,39,.55);border-top-left-radius:2px}
+    .support-steps-list{grid-template-columns:1fr}
+    .support-trust{grid-template-columns:1fr}
   }
   @media (max-width:560px){
     .wrap{padding:0 20px}
@@ -2016,6 +2142,16 @@
     .support-btn{width:100%;justify-content:center;padding:16px 22px;font-size:15px}
     .support-account{padding:16px 16px}
     .support-account-num{font-size:15px}
+    .support-partners{padding:16px 16px 14px}
+    .support-partners-name{font-size:21px}
+    .support-partners-list li{font-size:13.5px}
+    .support-steps{padding:16px 16px 14px}
+    .support-steps-list p{font-size:13px}
+    .support-trust li{padding:13px 15px}
+    .support-trust-text{font-size:12.5px}
+    .support-faq-title{font-size:21px}
+    .support-fine{font-size:12px}
+    .support-prayer{font-size:13px}
     .lineup-grid{gap:10px}
     .lineup-card{padding:18px 12px 16px;border-radius:18px}
     .lineup-status{margin-bottom:12px;padding:5px 9px;font-size:10px;letter-spacing:0}
@@ -2164,7 +2300,8 @@
       <a class="head-link" href="#books">Books</a>
       <a class="head-link" href="#curriculum">Ministry</a>
       <a class="head-link" href="#gallery">Gallery</a>
-      <a class="head-link head-link--gold" href="#contact">Invitation</a>
+      <a class="head-link head-link--gold" href="#support">Give</a>
+      <a class="head-link" href="#contact">Invitation</a>
       <a class="head-link head-link--en" href="../ko/" hreflang="ko" lang="ko" aria-label="한국어 홈페이지">KR</a>
       <a class="head-link head-link--en" href="../es/" hreflang="es" lang="es" aria-label="Página en español">ES</a>
     </nav>
@@ -2194,6 +2331,7 @@
         <a class="hero-pdf-btn hero-trial-btn" href="demo/">Try Free Sample Chapters <span class="arr" aria-hidden="true">→</span></a>
         <a class="hero-pdf-btn hero-invite-btn" href="#curriculum">Ministry Overview <span class="arr" aria-hidden="true">→</span></a>
       </div>
+      <p class="hero-give"><a href="#support">Partner with us <span class="arr" aria-hidden="true">→</span></a></p>
       <ul class="pillars">
         <li><b>01</b>Bible Overview Lectures</li>
         <li><b>02</b>Bible Conferences</li>
@@ -2515,7 +2653,7 @@
           <p class="lineup-print">Print · POD single copies in preparation · 10+ copies for church or seminar groups</p>
         </li>
       </ul>
-      <p class="lineup-note">Please pray with us that new books may reach readers in due time, and consider partnering in this publishing work. <a href="#support">Partnership <span aria-hidden="true">→</span></a></p>
+      <p class="lineup-note">Please pray with us that new books may reach readers in due time, and consider partnering in this publishing work. <a href="#support">Partner with us <span aria-hidden="true">→</span></a></p>
 
       <div class="trial-callout" id="demo">
         <img class="trial-callout-cover" src="../assets/nt-map-en-sampler-cover.jpg" alt="Cover of the free English sampler — Walking the New Testament Map, Line by Line" width="840" height="1243" loading="lazy" decoding="async">
@@ -2960,17 +3098,17 @@
     </div>
   </section>
 
-  <!-- ══════ PARTNERSHIP · MISSION FUND ══════ -->
+  <!-- ══════ PARTNER WITH US · LINE PARTNERS ══════ -->
   <section class="support" id="support" aria-labelledby="support-title">
     <div class="wrap">
-      <p class="kicker">Partnership</p>
-      <h2 class="section-title" id="support-title">Walk With Us · Mission Fund</h2>
-      <p class="section-lead">Partner with LineBible in raising up the next generation and the mission field through the Word.</p>
+      <p class="kicker">Partner With Us</p>
+      <h2 class="section-title" id="support-title">Help people read the whole Bible — line by line.</h2>
+      <p class="section-lead">LineBible makes Bible study guides, maps, and conferences that open the whole Bible to ordinary believers, Sunday school teachers, and pastors. Your gift keeps that work going — and sends it to the next generation and the nations.</p>
 
       <div class="support-card">
         <div class="support-receipt">
-          <span class="support-receipt-tag">Mission Fund</span>
-          <p class="support-receipt-text"><strong>Giving through Mission Fund</strong> · Korean religious-organization gift receipt (No. 41)</p>
+          <span class="support-receipt-tag">Monthly Partnership</span>
+          <p class="support-receipt-text"><strong>Gifts are received by Mission Fund</strong>, a 501(c)(3) nonprofit in California · Tax-deductible in the U.S. and Korea</p>
         </div>
 
         <ul class="support-axes">
@@ -2979,8 +3117,8 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7.5 4.5 4 5v12c3.5-.5 6-.2 8 1.5 2-1.7 4.5-2 8-1.5V5c-3.5-.5-6 0-8 1.5Z"/><path d="M12 6.5v12"/></svg>
             </span>
             <span class="support-axis-text">
-              <strong class="support-axis-title">Word Content</strong>
-              <span class="support-axis-key">Bible Maps · Next Generation · Nations</span>
+              <strong class="support-axis-title">Bible study guides</strong>
+              <span class="support-axis-key">Maps and line-by-line notes from Genesis to Revelation — six volumes in Korean, with the New Testament now in English and Spanish</span>
             </span>
           </li>
           <li class="support-axis">
@@ -2988,42 +3126,165 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 12 5l9.5 4.5L12 14 2.5 9.5Z"/><path d="M6.5 11.4v4.3c1.8 1.3 3.6 2 5.5 2s3.7-.7 5.5-2v-4.3"/><path d="M21.5 9.5V15"/></svg>
             </span>
             <span class="support-axis-text">
-              <strong class="support-axis-title">Bible Education</strong>
-              <span class="support-axis-key">Bible Conferences · Seminars</span>
+              <strong class="support-axis-title">Bible conferences</strong>
+              <span class="support-axis-key">Four-session Old and New Testament Lines, 90 minutes each — for churches, small groups, and pastors</span>
             </span>
           </li>
           <li class="support-axis">
             <span class="support-axis-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11.5 12 4l8.5 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M9.8 19.5v-5h4.4v5"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.4 2.6 3.7 5.6 3.7 9s-1.3 6.4-3.7 9c-2.4-2.6-3.7-5.6-3.7-9S9.6 5.6 12 3Z"/></svg>
             </span>
             <span class="support-axis-text">
-              <strong class="support-axis-title">Missionary Home</strong>
-              <span class="support-axis-key">Missionary Housing Connections</span>
+              <strong class="support-axis-title">Next generation &amp; the nations</strong>
+              <span class="support-axis-key">Editions for the next generation, English- and Spanish-speaking believers, and the mission field</span>
             </span>
           </li>
         </ul>
-        <p class="support-open">We welcome the partnership of individual believers as well as churches, organizations, and mission societies.</p>
+
+        <div class="support-partners">
+          <div class="support-partners-head">
+            <span class="support-partners-name">Line Partners</span>
+            <p class="support-partners-sub">Our monthly community of partners who keep the line going.</p>
+          </div>
+          <ul class="support-partners-list">
+            <li>A prayer letter and ministry news <strong>every three months</strong></li>
+            <li><strong>First news</strong> when a new study guide or Bible map is released</li>
+          </ul>
+        </div>
+
+        <p class="support-open">Churches, small groups, and individuals are all welcome.</p>
 
         <div class="support-actions">
           <a class="support-btn" href="https://go.missionfund.org/linebible" target="_blank" rel="noopener">
-            Give through Mission Fund <span class="arr" aria-hidden="true">↗</span>
+            Give Monthly <span class="arr" aria-hidden="true">↗</span>
           </a>
           <span class="support-badge">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <circle class="badge-disc" cx="12" cy="12" r="12"/>
               <path class="badge-check" d="M6.7 12.4l3.5 3.5 7.1-7.6" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            Tax receipt available <strong class="red-bold">(Korea &amp; U.S. 501(c)(3))</strong>
+            U.S. 501(c)(3) · Tax-deductible · 100% delivered
           </span>
         </div>
-        <p class="support-note">
-          Gifts through Mission Fund are processed under the name <strong>“Mission Fund”</strong>, and you can give from anywhere in the world by <strong>Visa or MasterCard</strong>. Tax-deductible receipts are issued in <strong>Korea</strong> (year-end gift receipt, early the following year) and in the <strong>United States</strong> (501(c)(3) nonprofit). The Mission Fund page is in Korean.
-        </p>
+        <p class="support-micro">Monthly · Tax-deductible (U.S.) · Secure giving</p>
+        <p class="support-alt">Prefer a one-time gift, or a church or small group partnership? <a href="mailto:biblelover@kakao.com?subject=LineBible%20Partnership">Email us <span aria-hidden="true">→</span></a></p>
+
+        <div class="support-steps">
+          <h3 class="support-steps-title">How to give in U.S. dollars</h3>
+          <ol class="support-steps-list">
+            <li>
+              <span class="support-step-num" aria-hidden="true">1</span>
+              <p>On the next page, choose <strong lang="ko">달러($)</strong> for U.S. dollars.</p>
+            </li>
+            <li>
+              <span class="support-step-num" aria-hidden="true">2</span>
+              <p>Choose <strong lang="ko">신용카드</strong> (credit card).</p>
+            </li>
+            <li>
+              <span class="support-step-num" aria-hidden="true">3</span>
+              <p>Fill in the English form. Your gift is set up as a monthly donation.</p>
+            </li>
+          </ol>
+          <p class="support-steps-note">The next page opens in Korean — those two choices switch the form to English. Visa and Mastercard are accepted.</p>
+        </div>
+
+        <ul class="support-trust">
+          <li>
+            <span class="support-trust-head">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle class="badge-disc" cx="12" cy="12" r="12"/><path class="badge-check" d="M6.7 12.4l3.5 3.5 7.1-7.6" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <strong>U.S. 501(c)(3)</strong>
+            </span>
+            <span class="support-trust-text">Gifts are received by Mission Fund, a 501(c)(3) nonprofit in California. Tax-deductible in the U.S. and Korea.</span>
+          </li>
+          <li>
+            <span class="support-trust-head">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle class="badge-disc" cx="12" cy="12" r="12"/><path class="badge-check" d="M6.7 12.4l3.5 3.5 7.1-7.6" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <strong>100% delivered</strong>
+            </span>
+            <span class="support-trust-text">No administrative deduction. Transaction fees may apply.</span>
+          </li>
+          <li>
+            <span class="support-trust-head">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle class="badge-disc" cx="12" cy="12" r="12"/><path class="badge-check" d="M6.7 12.4l3.5 3.5 7.1-7.6" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <strong>Give in U.S. dollars</strong>
+            </span>
+            <span class="support-trust-text">Visa or Mastercard. Your monthly gift is charged automatically each month.</span>
+          </li>
+          <li>
+            <span class="support-trust-head">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle class="badge-disc" cx="12" cy="12" r="12"/><path class="badge-check" d="M6.7 12.4l3.5 3.5 7.1-7.6" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <strong>Change or cancel</strong>
+            </span>
+            <span class="support-trust-text">Need to change the amount or stop the gift? Email us and we will help.</span>
+          </li>
+        </ul>
+
+        <p class="support-fine">LineBible is a Korean nonprofit (Unique No. 216-82-76760). Gifts are received and receipted by Mission Fund, a 501(c)(3) nonprofit in California. Please consult your tax adviser about your own situation. Friends outside the U.S. and Korea are welcome to give by card.</p>
+
+        <h3 class="support-faq-title">Giving FAQ</h3>
+        <div class="faq-list support-faq">
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q" aria-hidden="true">Q</span>
+              <span class="faq-question">Where does my gift go?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Every gift goes to the work of LineBible: writing and editing study guides and Bible maps, preparing Bible conferences, and translating the guides for the next generation and the nations. <strong>100% of your gift reaches LineBible</strong> (card processing fees may apply).</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q" aria-hidden="true">Q</span>
+              <span class="faq-question">Is my gift tax-deductible in the U.S.?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Gifts are received by <strong>Mission Fund</strong>, a 501(c)(3) nonprofit in California, and are tax-deductible in the United States and Korea. Mission Fund provides receipts for eligible gifts. Please consult your tax adviser about your own situation.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q" aria-hidden="true">Q</span>
+              <span class="faq-question">How do I give in U.S. dollars?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Click <strong>Give Monthly</strong>. On the next page, choose <strong lang="ko">달러($)</strong> for U.S. dollars, then <strong lang="ko">신용카드</strong> (credit card). The form is in English. Visa and Mastercard are accepted.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q" aria-hidden="true">Q</span>
+              <span class="faq-question">Can I change or cancel my monthly gift?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Email us at <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a> and we will help you change the amount or stop the gift.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span class="faq-q" aria-hidden="true">Q</span>
+              <span class="faq-question">I’d rather give once, or my church would like to partner with you. What should I do?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>We’d love to hear from you. Email <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a> and we will help you arrange a one-time gift or a church partnership, including wire transfer details.</p>
+            </div>
+          </details>
+        </div>
 
         <div class="support-account">
-          <span class="support-account-label">International &amp; Other Giving</span>
-          <p class="support-account-num">For international giving, church-to-church partnership, or wire transfer details, please contact <span class="support-account-holder">biblelover@kakao.com</span>.</p>
+          <span class="support-account-label">Other Ways to Give</span>
+          <p class="support-account-num">Prefer a one-time gift, a wire transfer, or a church-to-church partnership? Write to us at <a href="mailto:biblelover@kakao.com">biblelover@kakao.com</a> and we will send you the details.</p>
         </div>
+
+        <p class="support-prayer">Not able to give right now? Join our prayer partners — <a href="mailto:biblelover@kakao.com?subject=LineBible%20Prayer%20Partners">email us</a> and we will send you our prayer letter every three months.</p>
       </div>
     </div>
   </section>
