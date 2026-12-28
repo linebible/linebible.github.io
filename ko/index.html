@@ -1174,16 +1174,36 @@
     line-height:1.6;letter-spacing:-.01em;
   }
   .support-receipt-text strong{font-weight:700;color:var(--gold-ink)}
-  .support-message{
-    margin:0 0 12px;
-    font-family:var(--serif);
-    font-size:clamp(17px,2.3vw,20px);
-    font-weight:700;
-    color:var(--navy);
-    line-height:1.7;
-    letter-spacing:-.01em;
+  .support-axes{
+    list-style:none;margin:0 0 22px;padding:0;
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;
   }
-  .support-message strong{color:var(--gold-ink);font-weight:700}
+  .support-axis{
+    display:flex;flex-direction:column;align-items:center;text-align:center;
+    padding:20px 14px 18px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.1);
+    border-radius:14px;
+  }
+  .support-axis-icon{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:46px;height:46px;margin-bottom:11px;
+    border-radius:50%;
+    background:#FAF3DC;
+    border:1px solid rgba(201,162,39,.45);
+    color:var(--navy);
+    flex:none;
+  }
+  .support-axis-icon svg{width:24px;height:24px;display:block}
+  .support-axis-text{display:block}
+  .support-axis-title{
+    display:block;margin:0 0 4px;
+    font-size:15.5px;font-weight:700;color:var(--navy);letter-spacing:-.01em;
+  }
+  .support-axis-key{
+    display:block;
+    font-size:12.5px;font-weight:300;color:var(--ink-soft);line-height:1.6;
+  }
   .support-open{
     margin:0 0 28px;
     font-size:14.5px;font-weight:300;color:var(--ink-soft);line-height:1.8;
@@ -2069,6 +2089,12 @@
     .support-card{padding:22px 18px}
     .support-receipt{padding:13px 15px;margin-bottom:22px}
     .support-receipt-text{font-size:13.5px}
+    .support-axes{grid-template-columns:1fr;gap:8px}
+    .support-axis{flex-direction:row;align-items:center;text-align:left;gap:13px;padding:12px 15px}
+    .support-axis-icon{width:38px;height:38px;margin:0}
+    .support-axis-icon svg{width:20px;height:20px}
+    .support-axis-title{font-size:14.5px;margin-bottom:2px}
+    .support-axis-key{font-size:12px}
     .hero-actions{margin-top:26px}
     .line-tab{padding:12px 15px}
     .line-panel{padding:20px 18px}
@@ -3259,7 +3285,7 @@
     <div class="wrap">
       <p class="kicker">Partnership</p>
       <h2 class="section-title" id="support-title">사역 동역 · 정기 후원</h2>
-      <p class="section-lead">성경 지도 콘텐츠와 교재 보급, 선교사의 집 사역까지 — 말씀으로 다음 세대와 선교 현장을 세우는 라인바이블 사역에 정기 후원으로 동역해 주세요.</p>
+      <p class="section-lead">말씀으로 다음 세대와 선교 현장을 세우는 라인바이블 사역에 정기 후원으로 동역해 주세요.</p>
 
       <div class="support-card">
         <div class="support-receipt">
@@ -3267,9 +3293,35 @@
           <p class="support-receipt-text"><strong>연말정산 세액공제 가능</strong> · 종교단체 기부금(41번) 영수증 발급</p>
         </div>
 
-        <p class="support-message">
-          작은 정성이라도 꾸준히 이어 주실 때, 성경 사역으로 <strong>영혼 · 열방 · 다음 세대</strong>를 살리는 일에 큰 힘이 됩니다.
-        </p>
+        <ul class="support-axes">
+          <li class="support-axis">
+            <span class="support-axis-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7.5 4.5 4 5v12c3.5-.5 6-.2 8 1.5 2-1.7 4.5-2 8-1.5V5c-3.5-.5-6 0-8 1.5Z"/><path d="M12 6.5v12"/></svg>
+            </span>
+            <span class="support-axis-text">
+              <strong class="support-axis-title">말씀 콘텐츠</strong>
+              <span class="support-axis-key">성경 지도 · 다음세대 · 열방</span>
+            </span>
+          </li>
+          <li class="support-axis">
+            <span class="support-axis-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5 12 5l9.5 4.5L12 14 2.5 9.5Z"/><path d="M6.5 11.4v4.3c1.8 1.3 3.6 2 5.5 2s3.7-.7 5.5-2v-4.3"/><path d="M21.5 9.5V15"/></svg>
+            </span>
+            <span class="support-axis-text">
+              <strong class="support-axis-title">성경 교육</strong>
+              <span class="support-axis-key">사경회 · 세미나</span>
+            </span>
+          </li>
+          <li class="support-axis">
+            <span class="support-axis-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11.5 12 4l8.5 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M9.8 19.5v-5h4.4v5"/></svg>
+            </span>
+            <span class="support-axis-text">
+              <strong class="support-axis-title">선교사의 집</strong>
+              <span class="support-axis-key">선교사 숙소 연결</span>
+            </span>
+          </li>
+        </ul>
         <p class="support-open">개인 성도님뿐 아니라 교회 · 기관 · 단체의 정기 후원 및 선교 동역도 환영합니다.</p>
 
         <div class="support-actions">
