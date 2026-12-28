@@ -398,64 +398,89 @@
     background:radial-gradient(circle,rgba(201,162,39,.16),transparent 70%);
   }
   .creed .wrap{position:relative;z-index:2}
-  .line-grid{
+  .line-meaning{position:relative}
+  .line-tabs{
     display:grid;
-    grid-template-columns:minmax(180px,230px) minmax(0,1fr);
-    gap:clamp(16px,2.6vw,30px);
-    align-items:stretch;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:clamp(8px,1.6vw,18px);
+    max-width:860px;
+    margin:0 auto;
   }
-  .line-tabs{display:flex;flex-direction:column;gap:10px}
   .line-tab{
-    flex:1;
-    display:flex;align-items:center;gap:14px;
-    width:100%;padding:16px 20px;
-    border-radius:14px;
+    position:relative;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:clamp(8px,1vw,12px);
+    min-width:0;
+    padding:clamp(18px,2.4vw,26px) 6px clamp(16px,2vw,22px);
+    border-radius:16px;
     border:1px solid rgba(255,255,255,.15);
-    background:rgba(255,255,255,.05);
+    background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.025));
     color:rgba(255,255,255,.82);
-    font:inherit;text-align:left;
+    font:inherit;text-align:center;
     cursor:pointer;
-    transition:background .25s ease,border-color .25s ease,color .25s ease,box-shadow .25s ease;
+    -webkit-tap-highlight-color:transparent;
+    transition:background .25s ease,border-color .25s ease,color .25s ease,box-shadow .25s ease,transform .25s ease;
   }
-  .line-tab:hover{background:rgba(255,255,255,.11);border-color:rgba(227,203,116,.55);color:#fff}
+  .line-tab::after{
+    content:"";position:absolute;left:50%;bottom:10px;
+    width:18px;height:2px;border-radius:2px;
+    background:var(--navy-deep);opacity:0;
+    transform:translateX(-50%) scaleX(.4);
+    transition:opacity .25s ease,transform .25s ease;
+  }
+  .line-tab:hover{background:rgba(255,255,255,.11);border-color:rgba(227,203,116,.55);color:#fff;transform:translateY(-2px)}
+  .line-tab:active{transform:translateY(0)}
   .line-tab:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
   .line-tab.is-active{
-    background:var(--gold);
+    background:linear-gradient(180deg,var(--gold-light) 0%,var(--gold) 100%);
     border-color:var(--gold);
     color:var(--navy-deep);
-    box-shadow:0 20px 40px -26px rgba(0,0,0,.7);
+    box-shadow:0 22px 44px -24px rgba(0,0,0,.72),0 0 0 4px rgba(227,203,116,.14);
+    transform:translateY(-2px);
   }
+  .line-tab.is-active::after{opacity:.85;transform:translateX(-50%) scaleX(1)}
   .line-letter{
     font-family:var(--serif);font-weight:800;
-    font-size:clamp(26px,2.8vw,32px);
-    line-height:1;letter-spacing:.02em;
-    color:var(--gold-light);min-width:1.05em;
+    font-size:clamp(34px,4.4vw,48px);
+    line-height:1;letter-spacing:.04em;
+    color:var(--gold-light);
     transition:color .25s ease;
   }
   .line-tab.is-active .line-letter{color:var(--navy-deep)}
-  .line-tab-copy{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
   .line-word{
-    font-family:var(--sans);font-size:15px;font-weight:500;
-    letter-spacing:.1em;line-height:1;
-  }
-  .line-hint{
-    font-family:var(--sans);font-size:11.5px;font-weight:500;
-    letter-spacing:.1em;line-height:1;
-    color:rgba(227,203,116,.72);
+    font-family:var(--sans);font-size:clamp(12.5px,1.25vw,14.5px);font-weight:600;
+    letter-spacing:.08em;line-height:1;
+    color:rgba(255,255,255,.72);
     transition:color .25s ease;
   }
-  .line-tab:hover .line-hint{color:rgba(246,241,228,.86)}
-  .line-tab.is-active .line-hint{color:rgba(20,44,70,.72)}
-  .line-panels{position:relative;display:grid}
+  .line-tab:hover .line-word{color:#fff}
+  .line-tab.is-active .line-word{color:rgba(20,44,70,.86)}
+  .line-tap-hint{
+    max-height:44px;overflow:hidden;
+    margin:15px 0 0;
+    font-family:var(--sans);font-size:12.5px;font-weight:500;
+    letter-spacing:.12em;line-height:1.6;
+    color:rgba(227,203,116,.8);
+    transition:max-height .3s ease,margin .3s ease,opacity .25s ease;
+  }
+  .line-meaning.is-open .line-tap-hint{max-height:0;margin-top:0;opacity:0}
+  .line-panels{
+    display:grid;grid-template-rows:0fr;
+    max-width:860px;margin:0 auto;
+    opacity:0;
+    transition:grid-template-rows .42s cubic-bezier(.22,.7,.3,1),opacity .3s ease,margin-top .42s cubic-bezier(.22,.7,.3,1);
+  }
+  .line-panels.is-open{grid-template-rows:1fr;opacity:1;margin-top:clamp(14px,1.8vw,20px)}
+  .line-panels-inner{display:grid;min-height:0;overflow:hidden;border-radius:18px}
   .line-panel{
     grid-area:1 / 1;
     display:flex;flex-direction:column;justify-content:center;
-    padding:clamp(24px,3.2vw,36px) clamp(22px,3.2vw,40px);
+    padding:clamp(24px,3vw,34px) clamp(22px,3.2vw,40px);
     border-radius:18px;
-    border:1px solid rgba(255,255,255,.13);
-    background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.025));
+    border:1px solid rgba(255,255,255,.14);
+    background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03));
     text-align:left;
-    opacity:0;visibility:hidden;transform:translateY(10px);
+    opacity:0;visibility:hidden;transform:translateY(8px);
     transition:opacity .35s ease,transform .35s ease,visibility .35s ease;
   }
   .line-panel.is-active{opacity:1;visibility:visible;transform:none}
@@ -2075,9 +2100,10 @@
   }
   @media (max-width:760px){
     .book-grid--covers{grid-template-columns:1fr}
-    .line-grid{grid-template-columns:1fr;gap:14px}
-    .line-tab{padding:13px 16px;border-radius:12px;gap:12px}
-    .line-word{font-size:14px}
+    .line-tabs{gap:10px}
+    .line-tab{padding:16px 4px 14px;border-radius:14px;gap:8px}
+    .line-letter{font-size:clamp(30px,8vw,40px)}
+    .line-word{font-size:12.5px;letter-spacing:.05em}
     .line-panel{padding:22px 20px;border-radius:16px}
     .line-panel-text{font-size:16px;line-height:1.82}
   }
@@ -2131,7 +2157,12 @@
     .support-axis-title{font-size:14.5px;margin-bottom:2px}
     .support-axis-key{font-size:12px}
     .hero-actions{margin-top:26px}
-    .line-tab{padding:12px 15px}
+    .line-tabs{gap:8px}
+    .line-tab{padding:14px 2px 12px;border-radius:13px;gap:7px}
+    .line-tab::after{bottom:7px;width:14px}
+    .line-letter{font-size:31px}
+    .line-word{font-size:10.5px;letter-spacing:.02em}
+    .line-tap-hint{font-size:11.5px;letter-spacing:.08em;margin-top:13px}
     .line-panel{padding:20px 18px}
     .line-panel-text{font-size:15.5px;line-height:1.8}
     .hero-pdf-btn{width:100%;max-width:340px;padding:15px 20px;font-size:14.5px;gap:9px}
@@ -2344,23 +2375,24 @@
   <!-- ══════ THE MEANING OF LINE — L · I · N · E ══════ -->
   <section class="creed line-meaning" id="line-meaning" aria-label="L·I·N·E — the meaning of our name">
     <div class="wrap">
-      <div class="line-grid">
-        <div class="line-tabs" role="tablist" aria-orientation="vertical" aria-label="The meaning of LINE">
-          <button class="line-tab is-active" id="line-tab-l" type="button" role="tab" aria-selected="true" aria-controls="line-panel-l" tabindex="0" data-line="l">
-            <span class="line-letter" aria-hidden="true">L</span><span class="line-tab-copy"><span class="line-word">Link</span><span class="line-hint" aria-hidden="true">Select</span></span>
-          </button>
-          <button class="line-tab" id="line-tab-i" type="button" role="tab" aria-selected="false" aria-controls="line-panel-i" tabindex="-1" data-line="i">
-            <span class="line-letter" aria-hidden="true">I</span><span class="line-tab-copy"><span class="line-word">Insight</span><span class="line-hint" aria-hidden="true">Select</span></span>
-          </button>
-          <button class="line-tab" id="line-tab-n" type="button" role="tab" aria-selected="false" aria-controls="line-panel-n" tabindex="-1" data-line="n">
-            <span class="line-letter" aria-hidden="true">N</span><span class="line-tab-copy"><span class="line-word">Next</span><span class="line-hint" aria-hidden="true">Select</span></span>
-          </button>
-          <button class="line-tab" id="line-tab-e" type="button" role="tab" aria-selected="false" aria-controls="line-panel-e" tabindex="-1" data-line="e">
-            <span class="line-letter" aria-hidden="true">E</span><span class="line-tab-copy"><span class="line-word">Everyone</span><span class="line-hint" aria-hidden="true">Select</span></span>
-          </button>
-        </div>
-        <div class="line-panels">
-          <article class="line-panel is-active" id="line-panel-l" role="tabpanel" aria-labelledby="line-tab-l" data-line="l">
+      <div class="line-tabs" role="tablist" aria-orientation="horizontal" aria-label="The meaning of LINE">
+        <button class="line-tab" id="line-tab-l" type="button" role="tab" aria-selected="false" aria-controls="line-panel-l" data-line="l">
+          <span class="line-letter">L</span><span class="line-word">Link</span>
+        </button>
+        <button class="line-tab" id="line-tab-i" type="button" role="tab" aria-selected="false" aria-controls="line-panel-i" data-line="i">
+          <span class="line-letter">I</span><span class="line-word">Insight</span>
+        </button>
+        <button class="line-tab" id="line-tab-n" type="button" role="tab" aria-selected="false" aria-controls="line-panel-n" data-line="n">
+          <span class="line-letter">N</span><span class="line-word">Next</span>
+        </button>
+        <button class="line-tab" id="line-tab-e" type="button" role="tab" aria-selected="false" aria-controls="line-panel-e" data-line="e">
+          <span class="line-letter">E</span><span class="line-word">Everyone</span>
+        </button>
+      </div>
+      <p class="line-tap-hint">Tap a letter to see its meaning</p>
+      <div class="line-panels" id="line-panels">
+        <div class="line-panels-inner">
+          <article class="line-panel" id="line-panel-l" role="tabpanel" aria-labelledby="line-tab-l" data-line="l" aria-hidden="true">
             <p class="line-panel-eyebrow">L · Link</p>
             <p class="line-panel-text">We connect the whole story of Scripture — from Genesis to Revelation — rather than isolated verses. When the Word connects to daily life, the road we are to walk comes into view.</p>
           </article>
@@ -3529,47 +3561,58 @@
 </script>
 
 <script>
-/* 이름의 뜻 — L · I · N · E 세로 탭: 클릭·↑/↓ 방향키로 전환 */
+/* 이름의 뜻 — L · I · N · E 가로 탭: 글자를 누르면 해당 뜻이 아래 패널에 열리고, 다시 누르면 닫힘 */
 (function(){
   var section=document.getElementById('line-meaning');
   if(!section){return;}
   var tablist=section.querySelector('[role="tablist"]');
   var tabs=Array.prototype.slice.call(section.querySelectorAll('.line-tab'));
   var panels=Array.prototype.slice.call(section.querySelectorAll('.line-panel'));
-  if(!tabs.length||!tablist){return;}
+  var tray=section.querySelector('.line-panels');
+  if(!tabs.length||!tablist||!tray){return;}
+  var current=-1;
 
-  function select(index,focusTab){
-    index=(index+tabs.length)%tabs.length;
+  function render(){
+    var open=current>=0;
+    section.classList.toggle('is-open',open);
+    tray.classList.toggle('is-open',open);
     tabs.forEach(function(tab,i){
-      var on=(i===index);
+      var on=(i===current);
       tab.classList.toggle('is-active',on);
       tab.setAttribute('aria-selected',on?'true':'false');
-      tab.setAttribute('tabindex',on?'0':'-1');
-      if(on&&focusTab){tab.focus();}
     });
     panels.forEach(function(panel,i){
-      var on=(i===index);
+      var on=(i===current);
       panel.classList.toggle('is-active',on);
       if(on){panel.removeAttribute('aria-hidden');}
       else{panel.setAttribute('aria-hidden','true');}
     });
   }
 
+  function select(index,focusTab){
+    current=(index+tabs.length)%tabs.length;
+    render();
+    if(focusTab){tabs[current].focus();}
+  }
+
   tabs.forEach(function(tab,i){
     tab.addEventListener('click',function(){
-      select(i,false);
-      try{tab.focus({preventScroll:true});}catch(e){tab.focus();}
+      if(current===i){current=-1;}else{current=i;}
+      render();
     });
   });
 
   tablist.addEventListener('keydown',function(e){
     var cur=tabs.indexOf(document.activeElement);
     if(cur<0){return;}
-    if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();select(cur+1,true);}
-    else if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();select(cur-1,true);}
+    if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();select(cur+1,true);}
+    else if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();select(cur-1,true);}
     else if(e.key==='Home'){e.preventDefault();select(0,true);}
     else if(e.key==='End'){e.preventDefault();select(tabs.length-1,true);}
+    else if(e.key==='Escape'){e.preventDefault();current=-1;render();}
   });
+
+  render();
 })();
 </script>
 </body>
