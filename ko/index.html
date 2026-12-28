@@ -881,7 +881,7 @@
     border-radius:14px;
     box-shadow:0 12px 28px -24px rgba(20,44,70,.5);
   }
-  .academic-badges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .academic-badges{display:grid;grid-template-columns:1fr;gap:12px}
   .academic-badge{
     display:flex;align-items:center;gap:12px;
     padding:14px 16px;
@@ -898,7 +898,6 @@
   }
   .academic-mark--scholar{background:var(--navy);color:#F7E7A8}
   .academic-mark--scholar svg{width:24px;height:24px;display:block}
-  .academic-mark--orcid{background:#A6CE39;color:#fff;font-family:var(--sans);font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1}
   .academic-badge-text{display:flex;flex-direction:column;gap:1px;min-width:0}
   .academic-badge-text strong{font-family:var(--sans);font-size:14px;font-weight:700;color:var(--navy);letter-spacing:-.01em;line-height:1.35}
   .academic-badge-text small{font-size:11.5px;font-weight:400;color:var(--ink-soft);letter-spacing:.01em;line-height:1.45;word-break:break-all}
@@ -2046,7 +2045,7 @@
     .books-group-head h3{font-size:15.5px}
     .books-group-note{flex-basis:100%;justify-content:flex-start;text-align:left;font-size:13px;line-height:1.7}
     .academic-card{padding:18px 16px 16px;gap:14px}
-    .academic-badges{grid-template-columns:1fr;gap:10px}
+    .academic-badges{gap:10px}
     .academic-badge{padding:12px 14px}
     .academic-name{font-size:15.5px}
     .academic-metrics li{padding:5px 11px}
@@ -2517,18 +2516,13 @@
         <div class="books-group-head">
           <h3>학술 논문</h3>
           <span class="rule"></span>
-          <span class="books-group-count">Google Scholar · ORCID</span>
+          <span class="books-group-count">Google Scholar</span>
         </div>
         <div class="academic-card">
           <div class="academic-badges">
             <a class="academic-badge" href="https://scholar.google.com/citations?hl=ko&amp;user=0ywcBeAAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar에서 Kang Hyun Kim 학술 프로필 보기 (새 창)">
               <span class="academic-mark academic-mark--scholar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3Zm0 13.1L4.6 12.1 3 13l9 5 9-5-1.6-.9L12 16.1Z"/></svg></span>
               <span class="academic-badge-text"><strong>Google Scholar</strong><small>학술 프로필 · 인용 정보</small></span>
-              <span class="arr" aria-hidden="true">↗</span>
-            </a>
-            <a class="academic-badge" href="https://orcid.org/0000-0002-9347-5050" target="_blank" rel="noopener" aria-label="ORCID iD 0000-0002-9347-5050 열기 (새 창)">
-              <span class="academic-mark academic-mark--orcid" aria-hidden="true">iD</span>
-              <span class="academic-badge-text"><strong>ORCID</strong><small>0000-0002-9347-5050</small></span>
               <span class="arr" aria-hidden="true">↗</span>
             </a>
           </div>
