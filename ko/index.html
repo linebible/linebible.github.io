@@ -1466,6 +1466,11 @@
   }
   .schedule-group--past .schedule-group-head h3{color:var(--navy-soft)}
   .schedule-group[hidden]{display:none}
+  /* 지난 사역 일정 접이식 버튼 — 언론(press-toggle)과 같은 디자인·동작 */
+  .schedule-acc-head{margin:0}
+  .schedule-toggle{flex-wrap:wrap;row-gap:2px}
+  .schedule-acc-panel .schedule-item--past{background:linear-gradient(180deg,#FDFBF5,#F7F2E6)}
+  .schedule-acc-panel .schedule-panel:focus-visible{outline-offset:2px}
   .schedule-item--past{
     background:rgba(255,255,255,.62);
     border-left-color:rgba(27,58,92,.3);
@@ -2215,6 +2220,9 @@
     .press-acc{gap:8px}
     .press-toggle{padding:16px 18px;font-size:17px}
     .press-panel{padding:16px 14px 18px}
+    .schedule-toggle .press-toggle-state{order:2;margin-left:auto}
+    .schedule-toggle .press-toggle-count{order:3;flex-basis:100%;font-size:11.5px}
+    .schedule-acc-panel .schedule-tabs{margin:0 0 12px;padding:2px 0 8px}
     .press-panel .press-group-head h4{font-size:14.5px}
     .gallery-tabs{flex-wrap:wrap;gap:6px;margin:0 0 18px}
     .gallery-tab{padding:9px 14px;font-size:13px}
@@ -3469,10 +3477,14 @@
       </div>
 
       <div class="schedule-group schedule-group--past" id="schedule-records">
-        <div class="schedule-group-head">
-          <h3>지난 사역 일정 <span class="range">(2024. 9 ~ 2026. 12 · 총 43건)</span></h3>
-          <span class="rule" aria-hidden="true"></span>
-        </div>
+        <h3 class="press-acc-head schedule-acc-head">
+          <button type="button" class="press-toggle schedule-toggle" aria-expanded="false" aria-controls="schedule-records-panel">
+            <span class="press-toggle-title">지난 사역 일정</span>
+            <span class="press-toggle-count">2024. 9 ~ 2026. 12 · 총 43건</span>
+            <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">펼쳐보기</span><span class="press-state-close">접기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+          </button>
+        </h3>
+        <div class="press-panel schedule-acc-panel" id="schedule-records-panel" hidden>
 
         <div class="schedule-tabs" role="tablist" aria-label="지난 사역 일정 연도별 보기">
           <button type="button" class="schedule-tab" role="tab" id="schedule-tab-2026" aria-controls="schedule-panel-2026" aria-selected="true">2026 <span class="count">(29)</span></button>
@@ -3692,6 +3704,7 @@
             </li>
           </ol>
         </div>
+        </div><!-- /.schedule-acc-panel -->
       </div>
 
       <div class="schedule-actions">
