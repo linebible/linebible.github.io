@@ -869,6 +869,55 @@
   .books-group-note a:hover{color:var(--navy);border-color:var(--navy)}
   .book-grid--single{grid-template-columns:minmax(0,460px)}
 
+  /* ───────── Insignias de perfil académico ───────── */
+  .academic-card{
+    display:grid;gap:18px;
+    max-width:760px;
+    padding:24px 24px 22px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.08);
+    border-left:3px solid var(--gold);
+    border-radius:14px;
+    box-shadow:0 12px 28px -24px rgba(20,44,70,.5);
+  }
+  .academic-badges{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .academic-badge{
+    display:flex;align-items:center;gap:12px;
+    padding:14px 16px;
+    background:linear-gradient(180deg,#FDFBF5,#F7F2E6);
+    border:1px solid rgba(27,58,92,.10);
+    border-radius:12px;
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,background .22s ease;
+  }
+  .academic-badge:hover{transform:translateY(-2px);border-color:rgba(27,58,92,.28);box-shadow:0 16px 28px -22px rgba(20,44,70,.55);background:var(--white)}
+  .academic-badge:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .academic-mark{
+    flex:none;display:inline-flex;align-items:center;justify-content:center;
+    width:42px;height:42px;border-radius:10px;
+  }
+  .academic-mark--scholar{background:var(--navy);color:#F7E7A8}
+  .academic-mark--scholar svg{width:24px;height:24px;display:block}
+  .academic-mark--orcid{background:#A6CE39;color:#fff;font-family:var(--sans);font-size:17px;font-weight:800;letter-spacing:-.02em;line-height:1}
+  .academic-badge-text{display:flex;flex-direction:column;gap:1px;min-width:0}
+  .academic-badge-text strong{font-family:var(--sans);font-size:14px;font-weight:700;color:var(--navy);letter-spacing:-.01em;line-height:1.35}
+  .academic-badge-text small{font-size:11.5px;font-weight:400;color:var(--ink-soft);letter-spacing:.01em;line-height:1.45;word-break:break-all}
+  .academic-badge > .arr{margin-left:auto;flex:none;font-size:12px;color:var(--gold-ink);opacity:.8}
+  .academic-body{display:grid;gap:10px}
+  .academic-id{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+  .academic-name{font-family:var(--serif);font-size:17px;font-weight:700;color:var(--navy);letter-spacing:-.01em}
+  .academic-meta{font-size:11.5px;font-weight:500;letter-spacing:.04em;color:var(--gold-ink);text-transform:uppercase}
+  .academic-desc{margin:0;font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.7}
+  .academic-metrics{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+  .academic-metrics li{
+    display:inline-flex;align-items:baseline;gap:6px;
+    padding:6px 13px;border-radius:999px;
+    background:rgba(201,162,39,.12);
+    border:1px solid rgba(201,162,39,.38);
+  }
+  .academic-metrics strong{font-size:15px;font-weight:800;color:var(--navy);letter-spacing:-.01em;line-height:1.3}
+  .academic-metrics span{font-size:11.5px;font-weight:400;color:var(--gold-ink);letter-spacing:.01em}
+  .academic-note{margin:0;font-size:11px;font-weight:300;color:var(--ink-soft);letter-spacing:.01em}
+
   /* ───────── 언론 ───────── */
   .press{background:var(--white)}
   .press-group + .press-group{margin-top:38px}
@@ -1900,6 +1949,11 @@
     .lineup-print{margin-top:6px;font-size:10px;line-height:1.55}
     .books-group-head h3{font-size:15.5px}
     .books-group-note{flex-basis:100%;justify-content:flex-start;text-align:left;font-size:13px;line-height:1.7}
+    .academic-card{padding:18px 16px 16px;gap:14px}
+    .academic-badges{grid-template-columns:1fr;gap:10px}
+    .academic-badge{padding:12px 14px}
+    .academic-name{font-size:15.5px}
+    .academic-metrics li{padding:5px 11px}
     .book-grid--series{grid-template-columns:1fr}
     .book-grid--covers{grid-template-columns:1fr}
     .contact p{font-size:13.5px}
@@ -2266,24 +2320,39 @@
         </div>
       </div>
 
-      <div class="books-group">
+      <div class="books-group academic-group" id="academic">
         <div class="books-group-head">
           <h3>Perfil académico</h3>
           <span class="rule"></span>
-          <span class="books-group-count">Google Scholar</span>
+          <span class="books-group-count">Google Scholar · ORCID</span>
         </div>
-        <ul class="book-grid book-grid--single">
-          <li class="book">
-            <div class="book-info">
-              <span class="book-title en">Ganghyeon Kim · ORCID 0000-0002-9347-5050</span>
-              <span class="book-meta">Perfil académico</span>
-              <p class="book-desc">La lista de artículos académicos y la información de citas está disponible en el perfil de Google Scholar.</p>
+        <div class="academic-card">
+          <div class="academic-badges">
+            <a class="academic-badge" href="https://scholar.google.com/citations?hl=es&amp;user=0ywcBeAAAAAJ" target="_blank" rel="noopener" aria-label="Ganghyeon Kim en Google Scholar (se abre en una nueva pestaña)">
+              <span class="academic-mark academic-mark--scholar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3Zm0 13.1L4.6 12.1 3 13l9 5 9-5-1.6-.9L12 16.1Z"/></svg></span>
+              <span class="academic-badge-text"><strong>Google Scholar</strong><small>Perfil académico · Citas</small></span>
+              <span class="arr" aria-hidden="true">↗</span>
+            </a>
+            <a class="academic-badge" href="https://orcid.org/0000-0002-9347-5050" target="_blank" rel="noopener" aria-label="ORCID iD 0000-0002-9347-5050 (se abre en una nueva pestaña)">
+              <span class="academic-mark academic-mark--orcid" aria-hidden="true">iD</span>
+              <span class="academic-badge-text"><strong>ORCID</strong><small>0000-0002-9347-5050</small></span>
+              <span class="arr" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="academic-body">
+            <div class="academic-id">
+              <span class="academic-name">Ganghyeon Kim</span>
+              <span class="academic-meta">Perfil académico</span>
             </div>
-            <div class="book-links">
-              <a class="book-link" href="https://scholar.google.com/citations?hl=es&amp;user=0ywcBeAAAAAJ" target="_blank" rel="noopener" aria-label="Ganghyeon Kim en Google Scholar">Google Scholar<span class="arr" aria-hidden="true">↗</span></a>
-            </div>
-          </li>
-        </ul>
+            <p class="academic-desc">La lista de artículos académicos y la información de citas está disponible en el perfil de Google Scholar.</p>
+            <ul class="academic-metrics" aria-label="Métricas de Google Scholar (a diciembre de 2026)">
+              <li><strong>209</strong><span>Citas</span></li>
+              <li><strong>10</strong><span>h-index</span></li>
+              <li><strong>10</strong><span>i10-index</span></li>
+            </ul>
+            <p class="academic-note">Perfil de Google Scholar · a diciembre de 2026</p>
+          </div>
+        </div>
       </div>
 
       <div class="store-note" id="materials">
