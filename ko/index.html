@@ -1132,6 +1132,32 @@
   .ch-icon--tiktok svg{width:28px;height:28px}
   .ch-icon--clip{background:#6B4EE6;border-color:transparent}
   .ch-icon--clip svg{width:29px;height:29px}
+  .ch-icon--band{background:#10b024;border-color:transparent;overflow:hidden}
+  .ch-icon--band svg{width:46px;height:46px}
+  /* 네이버 밴드 「걸어서 구약 속으로」 1년 완주 코스 — 채널 그리드 맨 위 전체 폭 카드 */
+  .channel--band{
+    grid-column:1 / -1;
+    gap:16px;
+    padding:20px 24px;
+    background:linear-gradient(110deg,#F1FAEE 0%,var(--white) 58%);
+    border-color:rgba(16,176,36,.24);
+  }
+  .channel--band:hover{background:var(--navy);border-color:var(--navy)}
+  .channel--band .ch-name{font-size:18px}
+  .channel--band .ch-handle{font-size:13px;line-height:1.5;white-space:normal;overflow:visible;text-overflow:clip}
+  .ch-band-cta{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;gap:3px;
+    padding:10px 20px;border-radius:999px;
+    background:var(--navy);color:var(--white);
+    font-size:13px;font-weight:500;letter-spacing:-.01em;white-space:nowrap;
+    transition:.28s ease;
+  }
+  .channel--band:hover .ch-band-cta{background:var(--gold);color:var(--navy-deep)}
+  @media (max-width:560px){
+    .channel--band{flex-wrap:wrap;row-gap:12px;padding:18px}
+    .channel--band .ch-band-cta{flex:1 1 100%;justify-content:center}
+  }
   .ch-text{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1 1 auto}
   .ch-name{
     font-family:var(--serif);
@@ -3187,6 +3213,16 @@
         <span class="rule" aria-hidden="true"></span>
       </div>
       <ul class="channel-grid">
+        <li>
+          <a class="channel channel--band" href="https://band.us/n/afa4ban5Z9pae" target="_blank" rel="noopener" aria-label="네이버 밴드 「걸어서 구약 속으로」 1년 완주 코스 초대 링크 열기">
+            <span class="ch-icon ch-icon--band" aria-hidden="true"><svg viewBox="0 0 79.375 79.374" focusable="false"><defs><linearGradient id="lb-band-grad" x2="1" gradientTransform="matrix(0 177.49 177.49 0 199.5 507.18)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#06a31c"/><stop offset=".25" stop-color="#10b024"/><stop offset=".5" stop-color="#21c531"/><stop offset=".8" stop-color="#3edf3d"/><stop offset=".93" stop-color="#5beb3a"/><stop offset="1" stop-color="#7af131"/></linearGradient><clipPath id="lb-band-clip"><path d="M0 793.7h793.7V0H0z"/></clipPath></defs><path fill="url(#lb-band-grad)" d="M147.5 684.67c-20.294 0-36.747-16.452-36.747-36.746v-104c0-20.295 16.453-36.747 36.747-36.747h104c20.295 0 36.747 16.452 36.747 36.747v104c0 20.294-16.452 36.746-36.747 36.746z" transform="matrix(.4472 0 0 -.4472 -49.529 306.18)"/><g clip-path="url(#lb-band-clip)" transform="matrix(.4472 0 0 -.4472 -49.529 306.18)"><path fill="#fff" d="M186.89 582.48c0 6.966 5.647 12.614 12.614 12.614 6.966 0 12.614-5.648 12.614-12.614s-5.648-12.613-12.614-12.613c-6.967 0-12.614 5.647-12.614 12.613m12.614-43.152c-23.832 0-43.152 19.32-43.152 43.152v58.587c0 6.325 5.127 11.452 11.452 11.452 6.324 0 11.452-5.127 11.452-11.452V582.48c0-11.183 9.065-20.248 20.248-20.248 11.182 0 20.248 9.065 20.248 20.248s-9.066 20.249-20.248 20.249c-4.77 0-9.154-1.651-12.614-4.41v9.031a27.748 27.748 0 0 0 12.614 3.013c15.399 0 27.883-12.484 27.883-27.883s-12.484-27.883-27.883-27.883c-15.4 0-27.883 12.484-27.883 27.883v58.587a3.817 3.817 0 0 1-7.635 0V582.48c0-19.616 15.902-35.517 35.518-35.517 19.615 0 35.517 15.901 35.517 35.517s-15.902 35.518-35.517 35.518c-4.443 0-8.694-.817-12.614-2.308v8.066a43.104 43.104 0 0 0 12.614 1.876c23.832 0 43.152-19.319 43.152-43.152 0-23.832-19.32-43.152-43.152-43.152m0 93.939a50.87 50.87 0 0 1-12.614-1.581v9.381c0 10.541-8.545 19.087-19.086 19.087s-19.087-8.546-19.087-19.087V582.48c0-28.048 22.738-50.786 50.787-50.786s50.786 22.738 50.786 50.786c0 28.049-22.737 50.787-50.786 50.787"/></g></svg></span>
+            <span class="ch-text">
+              <span class="ch-name">걸어서 구약 속으로 · 네이버 밴드</span>
+              <span class="ch-handle">매일 구약 묵상을 함께 읽는 1년 완주 코스</span>
+            </span>
+            <span class="ch-band-cta">밴드 참여하기 <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
         <li>
           <a class="channel" href="https://www.youtube.com/@linebible" target="_blank" rel="noopener">
             <span class="ch-icon ch-icon--youtube" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="#FF0000" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>
