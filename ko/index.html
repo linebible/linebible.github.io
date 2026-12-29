@@ -1955,6 +1955,12 @@
   }
   .curriculum-note strong{color:var(--navy);font-weight:500}
 
+  /* ───────── 사경회 현장 영상 (커리큘럼 접이식 안) ───────── */
+  .field-video{max-width:760px;display:flex;flex-direction:column;gap:14px}
+  .field-video .video-frame{border-radius:12px}
+  .field-video-body{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+  .field-video .video-title{font-size:19px}
+
   /* ───────── 무료 체험 · 교재/지도 구매 ───────── */
   .store{background:linear-gradient(180deg,#FBF7EC 0%,#F4ECDA 100%)}
   .store-cta{display:flex;flex-wrap:wrap;gap:12px;margin:-14px 0 26px}
@@ -2338,6 +2344,7 @@
     .video-more{font-size:11.5px}
     .video-grid{grid-template-columns:1fr}
     .video-body{padding:16px 16px 18px}
+    .field-video .video-title{font-size:17px}
     .curriculum-grid{grid-template-columns:1fr}
     .curriculum-card{padding:20px 18px 18px}
     .curriculum-title{font-size:17px}
@@ -3911,6 +3918,30 @@
             <p class="curriculum-note">
               <strong>구약 사경회와 신약 사경회는 별도 과정입니다.</strong> 보통 구약 사경회 4회를 먼저 마친 뒤, 일정 기간 후에 신약 사경회 4회를 이어 갑니다. 집회 성격과 대상에 맞춘 맞춤 주제도 가능하며, 초청 절차는 신청서 작성 → 확인 후 연락 → 일정·주제 조율 순으로 진행됩니다.
             </p>
+          </div>
+        </div>
+
+        <div class="press-acc-item" id="field-video">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="field-video-panel">
+              <span class="press-toggle-title">사경회 현장 영상</span>
+              <span class="press-toggle-count">2025 평창지방회 연합사경회 · 1분 28초</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">눌러서 펼쳐보기</span><span class="press-state-close">접기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel" id="field-video-panel" hidden>
+            <div class="field-video">
+              <button type="button" class="video-frame" data-video="Rh8WTqgVGPE" aria-label="「2025 평창지방회 연합사경회 현장」 영상 재생">
+                <img src="../assets/video-pyeongchang-2025.jpg" alt="2025 평창지방회 연합사경회 현장 — 구약의 라인을 따라 영상 썸네일" width="1280" height="720" loading="lazy">
+                <span class="video-play" aria-hidden="true">▶</span>
+              </button>
+              <div class="field-video-body">
+                <span class="video-tag">사경회 현장 · 2025</span>
+                <h4 class="video-title">2025 평창지방회 연합사경회 현장 — 구약의 라인을 따라</h4>
+                <p class="video-desc">평창지방회 연합사경회에서 구약 39권의 흐름을 성경 지도 위에 따라간 현장을 담은 1분 28초 영상입니다.</p>
+                <a class="video-link" href="https://www.youtube.com/watch?v=Rh8WTqgVGPE" target="_blank" rel="noopener">유튜브에서 보기 <span class="arr" aria-hidden="true">↗</span></a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
