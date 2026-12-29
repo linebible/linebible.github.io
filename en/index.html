@@ -933,16 +933,6 @@
   .academic-name{font-family:var(--serif);font-size:17px;font-weight:700;color:var(--navy);letter-spacing:-.01em}
   .academic-meta{font-size:11.5px;font-weight:500;letter-spacing:.04em;color:var(--gold-ink);text-transform:uppercase}
   .academic-desc{margin:0;font-size:13px;font-weight:300;color:var(--ink-soft);line-height:1.7}
-  .academic-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
-  .academic-metrics li{
-    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
-    padding:12px 8px;border-radius:12px;text-align:center;
-    background:linear-gradient(180deg,rgba(201,162,39,.16),rgba(201,162,39,.06));
-    border:1px solid rgba(201,162,39,.42);
-  }
-  .academic-metrics strong{font-family:var(--sans);font-size:24px;font-weight:800;color:var(--navy);letter-spacing:-.02em;line-height:1.15;font-variant-numeric:tabular-nums}
-  .academic-metrics span{font-size:12px;font-weight:500;color:var(--gold-ink);letter-spacing:.01em;line-height:1.3}
-  .academic-note{margin:0;font-size:11px;font-weight:300;color:var(--ink-soft);letter-spacing:.01em}
 
   /* ───────── 언론 ───────── */
   .press{background:var(--white)}
@@ -1506,8 +1496,63 @@
   .ministry-btn--primary{background:var(--navy);border-color:var(--navy);color:#FDF9EF}
   .ministry-btn--primary:hover{background:var(--navy-deep);border-color:var(--navy-deep);color:#FDF9EF}
   .ministry-btn .arr{font-size:13px;font-weight:400}
+  .ministry-vision{
+    margin-top:26px;padding-top:24px;
+    display:grid;gap:12px;
+    border-top:1px solid rgba(27,58,92,.13);
+  }
+  .ministry-vision-title{
+    margin:0;
+    font-family:var(--serif);font-size:19px;font-weight:700;color:var(--navy);
+    letter-spacing:-.015em;line-height:1.4;
+  }
+  .ministry-vision-text{
+    margin:0;font-size:15px;font-weight:300;color:var(--ink-soft);line-height:1.85;
+  }
+  .ministry-vision-text strong{font-weight:600;color:var(--navy)}
+  .ministry-vision-text a{color:var(--gold-ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  .ministry-vision-text a:hover{color:var(--navy)}
+  .ministry-open{
+    list-style:none;margin:0;padding:0;
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;
+  }
+  .ministry-open li{
+    padding:14px 16px;
+    background:var(--white);
+    border:1px solid rgba(27,58,92,.1);
+    border-radius:12px;
+    font-size:13.5px;font-weight:300;color:var(--ink-soft);line-height:1.7;
+  }
+  .ministry-open strong{
+    display:block;margin-bottom:3px;
+    font-size:14px;font-weight:700;color:var(--navy);
+  }
+  .ministry-contact{
+    padding:15px 16px;
+    background:rgba(27,58,92,.045);
+    border:1px solid rgba(27,58,92,.1);
+    border-radius:12px;
+  }
+  .ministry-contact-label{
+    margin:0 0 8px;
+    font-size:12.5px;font-weight:700;color:var(--gold-ink);letter-spacing:.01em;
+  }
+  .ministry-channels{
+    list-style:none;margin:0;padding:0;
+    display:grid;gap:6px;
+  }
+  .ministry-channels li{
+    display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;align-items:baseline;
+    font-size:13.5px;line-height:1.6;
+  }
+  .ministry-channels li > span{font-size:12px;font-weight:600;color:var(--navy);letter-spacing:.01em}
+  .ministry-channels a{color:var(--ink-soft);font-weight:400;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+  .ministry-channels a:hover{color:var(--gold-ink)}
+  .ministry-channels .arr{display:inline-block;margin-left:2px;font-size:11px;text-decoration:none}
   @media (max-width:720px){
     .ministry-points{grid-template-columns:1fr}
+    .ministry-open{grid-template-columns:1fr}
+    .ministry-channels li{grid-template-columns:1fr;gap:1px}
     .ministry-btn{width:100%}
   }
 
@@ -2259,10 +2304,6 @@
     .academic-badges{gap:10px}
     .academic-badge{padding:13px 14px}
     .academic-name{font-size:15.5px}
-    .academic-metrics{gap:8px}
-    .academic-metrics li{padding:10px 4px}
-    .academic-metrics strong{font-size:20px}
-    .academic-metrics span{font-size:11px}
     .book-grid--series{grid-template-columns:1fr}
     .book-grid--covers{grid-template-columns:1fr}
     .contact p{font-size:13.5px}
@@ -2804,12 +2845,6 @@
               <span class="academic-meta">Academic profile</span>
             </div>
             <p class="academic-desc">A list of academic articles and citation information is available on the Google Scholar profile.</p>
-            <ul class="academic-metrics" aria-label="Google Scholar metrics (as of December 2026)">
-              <li><strong>209</strong><span>Citations</span></li>
-              <li><strong>10</strong><span>h-index</span></li>
-              <li><strong>10</strong><span>i10-index</span></li>
-            </ul>
-            <p class="academic-note">Google Scholar profile · as of December 2026</p>
           </div>
         </div>
       </div>
@@ -3234,6 +3269,23 @@
           <a class="ministry-btn" href="https://www.facebook.com/missionaryhome/" target="_blank" rel="noopener">
             Facebook · Missionary Home <span class="arr" aria-hidden="true">↗</span>
           </a>
+        </div>
+
+        <div class="ministry-vision">
+          <p class="ministry-vision-title">Our vision · A Missionary Home of our own</p>
+          <p class="ministry-vision-text">Today we begin by connecting missionaries who need a place to stay with those who can offer one. Looking ahead, we ask for your prayers and support so that <strong>LineBible can establish a Missionary Home of its own and serve missionaries there with stability and care</strong>. If you would like to stand with us, please use <a href="#support">Partner With Us</a> just below.</p>
+          <ul class="ministry-open">
+            <li><strong>Land or buildings welcome</strong>Anywhere in Korea or abroad, we warmly welcome anyone who would give — or offer for long-term free use — land or a building for missionaries' rest. Old rural houses or closed schools that could become a place of rest are welcome too.</li>
+            <li><strong>Share what you know</strong>If you know of a missionary house or Missionary Home anywhere in Korea or abroad, please let us know. We will gather these leads and connect them with more missionaries.</li>
+          </ul>
+          <div class="ministry-contact">
+            <p class="ministry-contact-label">Questions · Information · Gifts</p>
+            <ul class="ministry-channels">
+              <li><span>Email</span><a href="mailto:biblelover@kakao.com?subject=LineBible%20Missionary%20Home%20Inquiry">biblelover@kakao.com</a></li>
+              <li><span>Registration · information form</span><a href="https://docs.google.com/forms/d/e/1FAIpQLSfaf3bG_jJZdQcVnqKMjg8zJrO_NadeT1RfdvXM8NcJiIiu5g/viewform" target="_blank" rel="noopener">Housing request / offer · information form (Korean) <span class="arr" aria-hidden="true">↗</span></a></li>
+              <li><span>Facebook message</span><a href="https://www.facebook.com/missionaryhome/" target="_blank" rel="noopener">Message the Missionary Home page <span class="arr" aria-hidden="true">↗</span></a></li>
+            </ul>
+          </div>
         </div>
       </article>
     </div>
