@@ -717,6 +717,9 @@
   }
   .lineup-note a:hover{color:var(--navy);border-color:var(--navy)}
   .lineup-note + .books-group{margin-top:46px}
+  .books-upcoming{margin-top:18px}
+  .press-panel.books-upcoming-panel{padding:18px}
+  .books-upcoming-panel .lineup-grid{gap:14px}
   .lineup-note + .trial-callout{margin-top:24px}
   .book-grid{
     display:grid;
@@ -2078,6 +2081,8 @@
     .press-acc{gap:8px}
     .press-toggle{padding:16px 18px;font-size:18px}
     .press-panel{padding:16px 14px 18px}
+    .press-panel.books-upcoming-panel{padding:10px}
+    .books-upcoming-panel .lineup-grid{gap:8px}
     .press-toggle--wrap{flex-wrap:wrap;row-gap:6px}
     .press-toggle--wrap .press-toggle-title{flex:1 1 100%}
     .press-toggle--wrap .press-toggle-count{order:2;flex:0 1 auto;font-size:11.5px}
@@ -2455,7 +2460,7 @@
   <section class="books" id="books">
     <div class="wrap">
       <h2 class="section-title">LIBROS</h2>
-      <p class="section-lead">Ya salió la primera edición en español de la serie de mapas bíblicos: «Siguiendo la Línea: Mapa del Nuevo Testamento» (PDF · 196 páginas), con una oferta de lanzamiento por dos semanas. También puede leer la edición completa en inglés de «Walking the New Testament Map, Line by Line» y probar gratis el mapa interactivo.</p>
+      <p class="section-lead">Ya salió la edición en español de la serie de mapas bíblicos: «Siguiendo la Línea: Mapa del Nuevo Testamento», en PDF (196 páginas) con oferta de lanzamiento por dos semanas y en Kindle en Amazon. También puede leer la edición completa en inglés (PDF, Kindle y libro impreso) y probar gratis el mapa interactivo. La línea infantil «LineBible Kids» abre con el libro de colorear de mapas bíblicos.</p>
 
       <ul class="lineup-grid">
         <li class="lineup-card">
@@ -2471,9 +2476,10 @@
           </div>
           <div class="lineup-links">
             <a class="book-link book-link--payhip" href="https://payhip.com/b/BxQbV" target="_blank" rel="noopener" aria-label="Comprar la edición en español de Siguiendo la Línea: Mapa del Nuevo Testamento — PDF, 196 páginas, US$7.99 en oferta de lanzamiento (precio habitual US$9.99), en Payhip">Comprar edición en español · US$7.99<span class="arr" aria-hidden="true">↗</span></a>
+            <a class="book-link" href="https://www.amazon.com/dp/B0HY6QLM3L" target="_blank" rel="noopener" aria-label="Comprar «Siguiendo la Línea: Mapa del Nuevo Testamento» en Kindle, Amazon, US$9.99">Kindle (Amazon · US$9.99)<span class="arr" aria-hidden="true">↗</span></a>
             <a class="book-link" href="demo/" aria-label="Demo interactivo del mapa — capítulos de muestra del mapa del Nuevo Testamento">Demo del mapa interactivo<span class="arr" aria-hidden="true">→</span></a>
           </div>
-          <p class="lineup-print">20% de descuento por el lanzamiento, hasta el 10 de enero de 2027. Después, US$9.99.</p>
+          <p class="lineup-print">20% de descuento por el lanzamiento, hasta el 10 de enero de 2027. Después, US$9.99. Kindle en Amazon a US$9.99.</p>
         </li>
         <li class="lineup-card">
           <span class="lineup-status lineup-status--on">A la venta</span>
@@ -2507,8 +2513,109 @@
             <a class="book-link" href="https://www.audible.com/search?searchAuthor=Kang-Hyun+Kim" target="_blank" rel="noopener" aria-label="Early Korean Protestant Colporteurs en Audible">Audible<span class="arr" aria-hidden="true">↗</span></a>
           </div>
         </li>
+        <li class="lineup-card">
+          <span class="lineup-status">En revisión</span>
+          <div class="lineup-cover">
+            <img src="../assets/coloring-book-kids-es.jpg" alt="Portada de LineBible Kids · Libro de Colorear: Mapas Bíblicos — edición en español" width="840" height="1260" loading="lazy" decoding="async">
+          </div>
+          <div class="lineup-info">
+            <h3 class="lineup-title">Libro de Colorear:<br>Mapas Bíblicos</h3>
+            <p class="lineup-line">LineBible Kids, Libro 1 — 50 viajes de Abraham a las siete iglesias, con una historia para leer en voz alta, un versículo RV1909 y un mapa bíblico en cada página a una sola cara.</p>
+            <span class="lineup-meta">Edición en español · 110 páginas · Edades 7–10 · en revisión en Amazon KDP</span>
+          </div>
+          <div class="lineup-links">
+            <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=Aviso%20de%20salida%20%C2%B7%20Libro%20de%20Colorear%3A%20Mapas%20B%C3%ADblicos" aria-label="Recibir aviso cuando el libro de colorear en español esté disponible en Amazon">Aviso de salida<span class="arr" aria-hidden="true">→</span></a>
+          </div>
+          <p class="lineup-print">Libro impreso · en revisión en Amazon KDP · el enlace de compra se añadirá al publicarse</p>
+        </li>
       </ul>
       <p class="lineup-note">Los demás títulos de la serie de mapas bíblicos y los libros de estudio están por ahora en coreano; puede ver el catálogo completo en la <a href="../ko/#books">página en coreano <span aria-hidden="true">→</span></a></p>
+
+      <div class="press-acc books-upcoming">
+        <div class="press-acc-item">
+          <h3 class="press-acc-head">
+            <button type="button" class="press-toggle press-toggle--wrap" aria-expanded="false" aria-controls="books-upcoming-panel">
+              <span class="press-toggle-title">Próximos · En preparación</span>
+              <span class="press-toggle-count">5 títulos</span>
+              <span class="press-toggle-state" aria-hidden="true"><span class="press-state-open">Toca para desplegar</span><span class="press-state-close">Cerrar</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+            </button>
+          </h3>
+          <div class="press-panel books-upcoming-panel" id="books-upcoming-panel" hidden>
+            <ul class="lineup-grid">
+            <li class="lineup-card">
+              <span class="lineup-status">Próximamente</span>
+              <div class="lineup-cover">
+                <img src="../assets/books/siguiendo-ot-1.jpg" alt="Portada de Siguiendo la Línea: Mapa del Antiguo Testamento I — edición en español" width="420" height="630" loading="lazy" decoding="async">
+              </div>
+              <div class="lineup-info">
+                <h3 class="lineup-title">Siguiendo la Línea:<br>Mapa del Antiguo Testamento I</h3>
+                <p class="lineup-line">De Génesis a 2 Samuel — patriarcas, éxodo, jueces y reyes en un cuaderno de trabajo de 251 páginas.</p>
+                <span class="lineup-meta">Edición en español (PDF · 251 pág.) · publicación en preparación</span>
+              </div>
+              <div class="lineup-links">
+                <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=Aviso%20de%20salida%20%C2%B7%20Siguiendo%20la%20L%C3%ADnea" aria-label="Recibir aviso sobre la salida del Mapa del Antiguo Testamento I en español">Aviso de salida<span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="lineup-card">
+              <span class="lineup-status">Próximamente</span>
+              <div class="lineup-cover">
+                <img src="../assets/books/siguiendo-ot-2.jpg" alt="Portada de Siguiendo la Línea: Mapa del Antiguo Testamento II — edición en español" width="420" height="630" loading="lazy" decoding="async">
+              </div>
+              <div class="lineup-info">
+                <h3 class="lineup-title">Siguiendo la Línea:<br>Mapa del Antiguo Testamento II</h3>
+                <p class="lineup-line">De 1 Reyes a Malaquías — reyes, profetas y el regreso del exilio en 203 páginas.</p>
+                <span class="lineup-meta">Edición en español (PDF · 203 pág.) · publicación en preparación</span>
+              </div>
+              <div class="lineup-links">
+                <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=Aviso%20de%20salida%20%C2%B7%20Siguiendo%20la%20L%C3%ADnea" aria-label="Recibir aviso sobre la salida del Mapa del Antiguo Testamento II en español">Aviso de salida<span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="lineup-card">
+              <span class="lineup-status">Próximamente</span>
+              <div class="lineup-cover">
+                <img src="../assets/books/siguiendo-intertestamental.jpg" alt="Portada de Siguiendo la Línea: Mapa del Periodo Intertestamentario — edición en español" width="420" height="630" loading="lazy" decoding="async">
+              </div>
+              <div class="lineup-info">
+                <h3 class="lineup-title">Siguiendo la Línea:<br>Mapa del Periodo Intertestamentario</h3>
+                <p class="lineup-line">De Persia a Herodes — los siglos entre Malaquías y el Nuevo Testamento, en 111 páginas.</p>
+                <span class="lineup-meta">Edición en español (PDF · 111 pág.) · publicación en preparación</span>
+              </div>
+              <div class="lineup-links">
+                <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=Aviso%20de%20salida%20%C2%B7%20Siguiendo%20la%20L%C3%ADnea" aria-label="Recibir aviso sobre la salida del Mapa del Periodo Intertestamentario en español">Aviso de salida<span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="lineup-card">
+              <span class="lineup-status">Próximamente</span>
+              <div class="lineup-cover">
+                <img src="../assets/books/siguiendo-reforma.jpg" alt="Portada de Siguiendo la Línea: Mapa de la Reforma — edición en español" width="420" height="630" loading="lazy" decoding="async">
+              </div>
+              <div class="lineup-info">
+                <h3 class="lineup-title">Siguiendo la Línea:<br>Mapa de la Reforma</h3>
+                <p class="lineup-line">De Wycliffe a Westfalia — la línea de la Reforma trazada en 103 páginas.</p>
+                <span class="lineup-meta">Edición en español (PDF · 103 pág.) · publicación en preparación</span>
+              </div>
+              <div class="lineup-links">
+                <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=Aviso%20de%20salida%20%C2%B7%20Siguiendo%20la%20L%C3%ADnea" aria-label="Recibir aviso sobre la salida del Mapa de la Reforma en español">Aviso de salida<span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            <li class="lineup-card">
+              <span class="lineup-status">Próximamente</span>
+              <div class="lineup-cover">
+                <img src="../assets/books/siguiendo-iglesia-coreana.jpg" alt="Portada de Siguiendo la Línea: Mapa de los Primeros Pasos de la Iglesia Coreana — edición en español" width="420" height="630" loading="lazy" decoding="async">
+              </div>
+              <div class="lineup-info">
+                <h3 class="lineup-title">Siguiendo la Línea:<br>Mapa de los Primeros Pasos de la Iglesia Coreana</h3>
+                <p class="lineup-line">De los primeros contactos con Corea al avivamiento de Pyongyang, en 129 páginas.</p>
+                <span class="lineup-meta">Edición en español (PDF · 129 pág.) · publicación en preparación</span>
+              </div>
+              <div class="lineup-links">
+                <a class="book-link kakao" href="mailto:biblelover@kakao.com?subject=Aviso%20de%20salida%20%C2%B7%20Siguiendo%20la%20L%C3%ADnea" aria-label="Recibir aviso sobre la salida del Mapa de los Primeros Pasos de la Iglesia Coreana en español">Aviso de salida<span class="arr" aria-hidden="true">→</span></a>
+              </div>
+            </li>
+            </ul>
+          </div>
+        </div>
+      </div>
 
       <div class="press-acc">
         <div class="press-acc-item" id="demo">
