@@ -2382,6 +2382,8 @@
     *{transition:none !important;animation:none !important}
   }
 </style>
+
+<link rel="stylesheet" href="../assets/newyear-2027/newyear-popup.css">
 </head>
 <body>
 
@@ -4685,5 +4687,38 @@
   render();
 })();
 </script>
+
+<!-- ===== 2027 새해 인사 팝업 (국문 /ko/) — 노출 2026-12-31 ~ 2027-01-07 자동 만료 ===== -->
+<div class="ny-modal" id="nyModal" lang="ko" role="dialog" aria-modal="true" aria-labelledby="nyTitle" aria-describedby="nyVerse" hidden>
+  <div class="ny-backdrop" data-ny-close></div>
+  <div class="ny-card">
+    <button class="ny-x" type="button" aria-label="닫기" data-ny-close>
+      <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 1.5l11 11M12.5 1.5l-11 11"/></svg>
+    </button>
+    <div class="ny-body">
+      <div class="ny-frame">
+        <svg class="ny-spark ny-spark--l" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.6l2.4 7.9 7.9 2.5-7.9 2.5L12 22.4l-2.4-7.9L1.7 12l7.9-2.5z"/></svg>
+        <svg class="ny-spark ny-spark--r" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.6l2.4 7.9 7.9 2.5-7.9 2.5L12 22.4l-2.4-7.9L1.7 12l7.9-2.5z"/></svg>
+        <div class="ny-arch">
+          <img src="../assets/newyear-2027/newyear-character-2027-clean.gif" alt="새해 인사를 전하는 한복 입은 캐릭터" width="368" height="400">
+        </div>
+      </div>
+      <h2 class="ny-title" id="nyTitle">Happy New Year <span class="ny-year">2027</span></h2>
+      <p class="ny-greet">새해 복 많이 누리세요</p>
+      <div class="ny-rule" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.6l2.4 7.9 7.9 2.5-7.9 2.5L12 22.4l-2.4-7.9L1.7 12l7.9-2.5z"/></svg></div>
+      <p class="ny-verse" id="nyVerse">2027년에도 나가고 들어오는 모든 길 위에 주님의 빛과 평안이 함께하시기를 기도합니다. <span class="ny-ref">(시편 121:8)</span></p>
+      <div class="ny-sign">
+        <img class="ny-logo" src="../assets/logo-wide-transparent.png" alt="라인바이블 LineBible" width="102" height="19">
+        <div class="ny-by">라인바이블 대표 김강현 드림</div>
+      </div>
+    </div>
+    <div class="ny-foot">
+      <label class="ny-today"><input type="checkbox" id="nyToday"><span>오늘 하루 보지 않기</span></label>
+      <button class="ny-btn" type="button" data-ny-close>닫기</button>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/newyear-2027/newyear-popup.js"></script>
 </body>
 </html>

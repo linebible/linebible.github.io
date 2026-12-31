@@ -1,0 +1,234 @@
+/* ============================================================
+   LineBible — 2027 새해 인사 모달 팝업 (v1 시안)
+   노출 기간: 2026-12-31 ~ 2027-01-07 (자동 만료)
+   클래스 접두사 ny- 로 사이트 기존 스타일과 충돌하지 않게 함
+   ============================================================ */
+.ny-modal{
+  --ny-navy:#1B3A5C;
+  --ny-navy-deep:#142C46;
+  --ny-gold:#C9A227;
+  --ny-gold-ink:#8A6D0F;
+  --ny-ink:#22303C;
+  --ny-ink-soft:#5B6B7A;
+  --ny-cream:#FBF6EA;
+  --ny-cream-deep:#F3EBD8;
+  --ny-serif-ko:"Nanum Myeongjo","Noto Serif KR",serif;
+  --ny-serif-lat:"Cormorant Garamond","Noto Serif KR",Georgia,"Times New Roman",serif;
+  --ny-sans:"Noto Sans KR","Inter","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  position:fixed; inset:0; z-index:9999;
+  display:flex; align-items:center; justify-content:center;
+  padding:18px;
+  font-family:var(--ny-sans); color:var(--ny-ink);
+  box-sizing:border-box;
+}
+.ny-modal *,.ny-modal *::before,.ny-modal *::after{box-sizing:border-box}
+.ny-modal[hidden]{display:none}
+
+.ny-backdrop{
+  position:absolute; inset:0;
+  background:radial-gradient(120% 90% at 50% 40%, rgba(16,34,54,.46) 0%, rgba(10,22,38,.62) 100%);
+  -webkit-backdrop-filter:blur(1px); backdrop-filter:blur(1px);
+  animation:ny-fade .4s ease both;
+  cursor:pointer;
+}
+
+.ny-card{
+  position:relative;
+  width:min(430px, 100%);
+  max-height:calc(100vh - 28px);
+  max-height:calc(100dvh - 28px);
+  overflow:auto;
+  background:linear-gradient(180deg,#FDFAF1 0%, #FAF4E6 58%, #F7F0DF 100%);
+  border:1px solid rgba(201,162,39,.42);
+  border-radius:28px;
+  box-shadow:0 34px 80px -28px rgba(6,16,30,.72), 0 8px 24px -12px rgba(6,16,30,.35);
+  animation:ny-rise .55s cubic-bezier(.2,.8,.25,1) both;
+  scrollbar-width:thin;
+}
+/* 카드 안쪽 얇은 금색 이중선 */
+.ny-card:focus{outline:none}
+.ny-card::before{
+  content:""; position:absolute; inset:6px; border-radius:22px;
+  border:1px solid rgba(201,162,39,.20); pointer-events:none; z-index:1;
+}
+
+/* 우측 상단 × 닫기 */
+.ny-x{
+  position:absolute; top:14px; right:14px; z-index:3;
+  width:36px; height:36px; padding:0; margin:0;
+  display:grid; place-items:center;
+  border-radius:50%;
+  border:1px solid rgba(27,58,92,.16);
+  background:rgba(255,255,255,.78);
+  color:var(--ny-navy);
+  cursor:pointer;
+  transition:background .15s, transform .15s;
+  -webkit-tap-highlight-color:transparent;
+}
+.ny-x:hover{background:#fff; transform:scale(1.05)}
+.ny-x:focus-visible,.ny-btn:focus-visible{outline:2px solid var(--ny-gold); outline-offset:2px}
+.ny-x svg{display:block; width:14px; height:14px}
+
+.ny-body{
+  position:relative; z-index:2;
+  padding:30px 30px 22px;
+  text-align:center;
+}
+
+/* 아치형 캐릭터 프레임 */
+.ny-frame{
+  position:relative;
+  width:214px; margin:0 auto 20px;
+}
+.ny-frame::before{ /* 바깥 금색 실선 */
+  content:""; position:absolute; inset:-7px;
+  border:1px solid rgba(201,162,39,.55);
+  border-radius:116px 116px 34px 34px;
+  pointer-events:none;
+}
+.ny-arch{
+  position:relative;
+  width:100%; aspect-ratio:214 / 236;
+  border-radius:108px 108px 26px 26px;
+  overflow:hidden;
+  isolation:isolate;
+  background:
+    radial-gradient(90% 62% at 50% 24%, #FFFFFF 0%, rgba(255,255,255,0) 70%),
+    linear-gradient(180deg, #DCEBF8 0%, #E6F1FA 46%, #F2F7FA 100%);
+  box-shadow:inset 0 0 0 1px rgba(27,58,92,.08), 0 18px 30px -22px rgba(27,58,92,.55);
+}
+.ny-arch img{
+  display:block; width:100%; height:100%;
+  object-fit:cover; object-position:50% 40%;
+  mix-blend-mode:multiply;   /* 흰 배경을 하늘색 배경에 녹임 */
+  user-select:none; -webkit-user-drag:none;
+}
+/* 아치 위 작은 금빛 별 */
+.ny-spark{
+  position:absolute; z-index:2; color:var(--ny-gold);
+  width:14px; height:14px; opacity:.85; pointer-events:none;
+  animation:ny-twinkle 2.8s ease-in-out infinite;
+}
+.ny-spark--l{left:-16px; top:34px; width:15px; height:15px}
+.ny-spark--r{right:-14px; top:76px; width:10px; height:10px; animation-delay:1.1s; opacity:.7}
+
+/* 제목 */
+.ny-title{
+  margin:0;
+  font-family:var(--ny-serif-lat);
+  font-weight:600;
+  font-size:35px; line-height:1.12; letter-spacing:.005em;
+  color:var(--ny-navy);
+  text-wrap:balance;
+}
+.ny-title .ny-year{color:var(--ny-gold); font-weight:700}
+.ny-modal[lang="ko"] .ny-title{
+  font-family:var(--ny-serif-ko); font-weight:800; font-size:30px; letter-spacing:.01em; line-height:1.25;
+}
+.ny-modal[lang="ko"] .ny-title .ny-year{font-weight:800}
+
+.ny-greet{
+  margin:11px 0 0;
+  font-family:var(--ny-serif-ko); font-weight:700;
+  font-size:21px; letter-spacing:.03em; color:var(--ny-gold-ink);
+}
+
+.ny-rule{
+  display:flex; align-items:center; justify-content:center; gap:8px;
+  margin:16px auto 0; color:var(--ny-gold);
+}
+.ny-rule::before,.ny-rule::after{
+  content:""; height:1px; width:34px;
+  background:linear-gradient(90deg, rgba(201,162,39,0), rgba(201,162,39,.65));
+}
+.ny-rule::after{transform:scaleX(-1)}
+.ny-rule svg{width:9px; height:9px; display:block}
+
+.ny-verse{
+  margin:14px auto 0; max-width:342px;
+  font-size:14.5px; line-height:1.82; font-weight:400;
+  color:#40536A; letter-spacing:-.003em;
+  word-break:keep-all; text-wrap:balance;
+}
+.ny-verse .ny-ref{color:var(--ny-gold-ink); font-weight:500; white-space:nowrap}
+
+.ny-sign{margin-top:20px; display:flex; flex-direction:column; align-items:center; gap:9px}
+.ny-logo{display:block; height:19px; width:auto}
+.ny-by{
+  font-size:13.5px; font-weight:600; letter-spacing:.04em; color:var(--ny-navy);
+}
+.ny-modal[lang="en"] .ny-by,.ny-modal[lang="es"] .ny-by{font-family:var(--ny-sans); font-weight:500; letter-spacing:.05em}
+
+/* 하단 버튼 바 */
+.ny-foot{
+  position:relative; z-index:2;
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  padding:13px 22px 14px;
+  background:rgba(238,229,208,.58);
+  border-top:1px solid rgba(27,58,92,.10);
+}
+.ny-today{
+  display:inline-flex; align-items:center; gap:8px;
+  font-size:13px; color:var(--ny-ink-soft); cursor:pointer;
+  user-select:none; -webkit-tap-highlight-color:transparent;
+}
+.ny-today input{
+  appearance:none; -webkit-appearance:none;
+  width:16px; height:16px; margin:0;
+  border:1.5px solid rgba(27,58,92,.42); border-radius:4px;
+  background:#fff; cursor:pointer;
+  display:inline-grid; place-content:center;
+  transition:background .15s, border-color .15s;
+}
+.ny-today input:checked{background:var(--ny-navy); border-color:var(--ny-navy)}
+.ny-today input:checked::after{
+  content:""; width:8px; height:4.5px;
+  border-left:1.8px solid #fff; border-bottom:1.8px solid #fff;
+  transform:rotate(-45deg) translate(0,-1px);
+}
+.ny-btn{
+  appearance:none; -webkit-appearance:none;
+  margin:0; border:0; cursor:pointer;
+  padding:9px 22px; border-radius:999px;
+  background:var(--ny-navy); color:#fff;
+  font-family:inherit; font-size:13.5px; font-weight:600; letter-spacing:.06em;
+  box-shadow:0 8px 16px -10px rgba(20,44,70,.7);
+  transition:background .15s, transform .15s;
+  -webkit-tap-highlight-color:transparent;
+}
+.ny-btn:hover{background:var(--ny-navy-deep); transform:translateY(-1px)}
+
+@keyframes ny-fade{from{opacity:0}to{opacity:1}}
+@keyframes ny-rise{from{opacity:0; transform:translateY(18px) scale(.97)}to{opacity:1; transform:none}}
+@keyframes ny-twinkle{0%,100%{opacity:.85; transform:scale(1)}50%{opacity:.35; transform:scale(.8)}}
+.ny-modal.ny-closing .ny-card{animation:ny-out .28s ease both}
+.ny-modal.ny-closing .ny-backdrop{animation:ny-fade .28s ease reverse both}
+@keyframes ny-out{to{opacity:0; transform:translateY(10px) scale(.98)}}
+
+/* 모바일 */
+@media (max-width:520px){
+  .ny-modal{padding:12px}
+  .ny-card{width:min(400px,100%); border-radius:24px; max-height:calc(100vh - 20px); max-height:calc(100dvh - 20px)}
+  .ny-card::before{inset:5px; border-radius:19px}
+  .ny-body{padding:24px 20px 18px}
+  .ny-frame{width:184px; margin-bottom:17px}
+  .ny-frame::before{inset:-6px; border-radius:102px 102px 30px 30px}
+  .ny-arch{border-radius:94px 94px 22px 22px}
+  .ny-modal[lang="ko"] .ny-title{font-size:26px}
+  .ny-title{font-size:31px}
+  .ny-greet{font-size:19px; margin-top:9px}
+  .ny-rule{margin-top:13px}
+  .ny-verse{font-size:14px; line-height:1.78; margin-top:12px; max-width:none}
+  .ny-sign{margin-top:16px; gap:8px}
+  .ny-logo{height:17px}
+  .ny-by{font-size:13px}
+  .ny-foot{padding:11px 16px 12px}
+  .ny-today{font-size:12.5px}
+  .ny-btn{padding:8px 19px; font-size:13px}
+  .ny-x{top:11px; right:11px; width:34px; height:34px}
+  .ny-spark--l{left:-10px}
+  .ny-spark--r{right:-9px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ny-card,.ny-backdrop,.ny-spark{animation:none}
+}

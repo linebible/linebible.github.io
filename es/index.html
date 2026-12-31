@@ -2306,6 +2306,8 @@
     .support-badge{white-space:normal;text-align:left;font-size:13px}
   }
 </style>
+
+<link rel="stylesheet" href="../assets/newyear-2027/newyear-popup.css">
 </head>
 <body>
 
@@ -3504,5 +3506,37 @@
 })();
 </script>
 
+
+<!-- ===== Popup de saludo de Año Nuevo 2027 (Español /es/) — visible del 2026-12-31 al 2027-01-07, se cierra solo ===== -->
+<div class="ny-modal" id="nyModal" lang="es" role="dialog" aria-modal="true" aria-labelledby="nyTitle" aria-describedby="nyVerse" hidden>
+  <div class="ny-backdrop" data-ny-close></div>
+  <div class="ny-card">
+    <button class="ny-x" type="button" aria-label="Cerrar" data-ny-close>
+      <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M1.5 1.5l11 11M12.5 1.5l-11 11"/></svg>
+    </button>
+    <div class="ny-body">
+      <div class="ny-frame">
+        <svg class="ny-spark ny-spark--l" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.6l2.4 7.9 7.9 2.5-7.9 2.5L12 22.4l-2.4-7.9L1.7 12l7.9-2.5z"/></svg>
+        <svg class="ny-spark ny-spark--r" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.6l2.4 7.9 7.9 2.5-7.9 2.5L12 22.4l-2.4-7.9L1.7 12l7.9-2.5z"/></svg>
+        <div class="ny-arch">
+          <img src="../assets/newyear-2027/newyear-character-2027-clean.gif" alt="Personaje con hanbok azul celeste saludando por el Año Nuevo" width="368" height="400">
+        </div>
+      </div>
+      <h2 class="ny-title" id="nyTitle">¡Feliz Año Nuevo <span class="ny-year">2027</span>!</h2>
+      <div class="ny-rule" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.6l2.4 7.9 7.9 2.5-7.9 2.5L12 22.4l-2.4-7.9L1.7 12l7.9-2.5z"/></svg></div>
+      <p class="ny-verse" id="nyVerse">Que la luz y la paz del Señor guarden tu salida y tu entrada durante todo este nuevo año. <span class="ny-ref">(Salmo 121:8)</span></p>
+      <div class="ny-sign">
+        <img class="ny-logo" src="../assets/logo-wide-transparent.png" alt="LineBible" width="102" height="19">
+        <div class="ny-by">— Kang-Hyun Kim, LineBible</div>
+      </div>
+    </div>
+    <div class="ny-foot">
+      <label class="ny-today"><input type="checkbox" id="nyToday"><span>No mostrar hoy</span></label>
+      <button class="ny-btn" type="button" data-ny-close>Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<script src="../assets/newyear-2027/newyear-popup.js"></script>
 </body>
 </html>
